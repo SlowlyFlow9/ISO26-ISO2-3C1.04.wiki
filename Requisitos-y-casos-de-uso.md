@@ -1,7 +1,7 @@
-Requisitos y casos de usos
+_**Para Paciente**_
 
 | RF   | Descripción            | Actor        |
 |------|------------------------|--------------|
-| RF01 | Dar de alta a un socio | Recepcionista |
+| RF01 | Consultar cita | Recepcionista |
 | RF02 | Reservar una clase     | Socio        |
 | RF03 | Consultar mis reservas | Socio        |
