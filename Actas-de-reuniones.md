@@ -1,6 +1,7 @@
 _**Reunión 8 Octubre**_
 
 Finalización de la configuración del entorno de trabajo de GitHub
+
 Reparto de la especificación de requisitos:
 - Pacientes --> Natalia
 - Médicos --> Carlos y Juan
