@@ -1,4 +1,4 @@
-_**Para Paciente**_
+**Requisitos**
 
 | RF   | Descripción            | Actor        |
 |------|------------------------|--------------|
