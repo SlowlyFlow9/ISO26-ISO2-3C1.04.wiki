@@ -7,3 +7,8 @@ _**Para Paciente**_
 | RF03 | Cambiar cita           | Paciente     |
 | RF04 | Cancelar cita          | Paciente     |
 | RF05 | Consultar notificaciones | Paciente   |
+| RF06 | Consultar historial de pruebas realizadas | Paciente |
+| RF07 | Comunicar incidencias | Paciente |
+| RF08 | Realizar encuesta de satisfacción | Paciente |
+| RF09 | Ver pruebas de seguimiento | Paciente |
+| RF10 | Ver revisiones periódicas | Paciente |
