@@ -22,3 +22,10 @@
 | RF18 | Modificar agendas de realización | Médico |
 | RF19 | Eliminar agendas de realización | Médico |
 | RF20 | Crear agendas de realización | Médico |
+| RF21 | Crear informe de paciente | Médico |
+| RF22 | Consultar informes de pacientes | Médico |
+| RF23 | Consultar imágenes de pruebas | Médico |
+| RF24 | Crear imágenes de pruebas | Médico |
+| RF25 | Marcar prueba como realizada | Médico |
+| RF26 | Registrar incidencia en prueba | Médico |
+| RF27 | Consultar estadísticas de solicitudes | Médico |
