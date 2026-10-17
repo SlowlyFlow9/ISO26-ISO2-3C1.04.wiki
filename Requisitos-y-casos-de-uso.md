@@ -29,3 +29,13 @@
 | RF25 | Marcar prueba como realizada | Médico |
 | RF26 | Registrar incidencia en prueba | Médico |
 | RF27 | Consultar estadísticas de solicitudes | Médico |
+| RF28 | Dar de alta paciente | Administración |
+| RF29 | Modificar datos del paciente | Administración |
+| RF30 | Dar de baja paciente | Administración |
+| RF31 | Asignar cita del paciente | Administración |
+| RF32 | Reprogramar cita del paciente | Administración |
+| RF33 | Cancelar cita del paciente | Administración |
+| RF34 | Consultar agenda médica diaria | Administración |
+| RF35 | Crear agenda médica diaria | Administración |
+| RF36 | Modificar agenda médica diaria | Administración |
+| RF37 | Eliminar agenda médica diaria  | Administración |
