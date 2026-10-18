@@ -29,13 +29,27 @@
 | RF25 | Marcar prueba como realizada | Médico |
 | RF26 | Registrar incidencia en prueba | Médico |
 | RF27 | Consultar estadísticas de solicitudes | Médico |
-| RF28 | Dar de alta paciente | Administración |
-| RF29 | Modificar datos del paciente | Administración |
-| RF30 | Dar de baja paciente | Administración |
-| RF31 | Asignar cita del paciente | Administración |
-| RF32 | Reprogramar cita del paciente | Administración |
-| RF33 | Cancelar cita del paciente | Administración |
-| RF34 | Consultar agenda médica diaria | Administración |
-| RF35 | Crear agenda médica diaria | Administración |
-| RF36 | Modificar agenda médica diaria | Administración |
-| RF37 | Eliminar agenda médica diaria  | Administración |
+| RF28 | Dar de alta paciente | Personal Administrativo |
+| RF29 | Modificar datos del paciente | Personal Administrativo |
+| RF30 | Dar de baja paciente | Personal Administrativo |
+| RF31 | Asignar cita del paciente | Personal Administrativo |
+| RF32 | Reprogramar cita del paciente | Personal Administrativo |
+| RF33 | Cancelar cita del paciente | Personal Administrativo |
+| RF34 | Consultar agenda médica diaria | Personal Administrativo |
+| RF35 | Crear agenda médica diaria | Personal Administrativo |
+| RF36 | Modificar agenda médica diaria | Personal Administrativo |
+| RF37 | Eliminar agenda médica diaria  | Personal Administrativo |
+| RF38 | Consultar lista de espera | Personal Administrativo |
+| RF39 | Consultar huecos disponibles | Personal Administrativo |
+| RF40 | Asignar paciente a hueco disponible | Personal Administrativo |
+| RF41 | Añadir paciente a lista de espera | Personal Administrativo |
+| RF42 | Actualizar prioridad de paciente | Personal Administrativo |
+| RF43 | Eliminar paciente de lista de espera | Personal Administrativo |
+| RF44 | Generar informe de ocupación de agendas | Personal Administrativo |
+| RF45 | Generar informe de tiempos de espera | Personal Administrativo |
+| RF46 | Generar informe de cancelaciones de citas | Personal Administrativo |
+| RF47 | Gestionar tipos de pruebas diagnósticas | Administrador del Sistema |
+| RF48 | Gestionar protocolos de pruebas | Administrador del Sistema |
+| RF49 | Configurar horarios del servicio | Administrador del Sistema |
+| RF50 | Configurar políticas de citación | Administrador del Sistema |
+| RF51 | Configurar reglas de prioridad | Administrador del Sistema |
