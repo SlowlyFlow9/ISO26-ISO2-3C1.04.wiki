@@ -53,3 +53,16 @@
 | RF49 | Configurar horarios del servicio | Administrador del Sistema |
 | RF50 | Configurar políticas de citación | Administrador del Sistema |
 | RF51 | Configurar reglas de prioridad | Administrador del Sistema |
+| RF52 | Añadir rol | Administrador del Sistema |
+| RF53 | Modificar rol | Administrador del Sistema |
+| RF54 | Consultar rol | Administrador del Sistema |
+| RF55 | Eliminar rol | Administrador del Sistema |
+| RF56 | Añadir permisos | Administrador del Sistema |
+| RF57 | Modificar permisos | Administrador del Sistema |
+| RF58 | Consultar permisos | Administrador del Sistema |
+| RF59 | Eliminar permisos | Administrador del Sistema |
+| RF60 | Auditar las actividades de los usuarios | Administrador del Sistema |
+| RF61 | Auditar los accesos a datos clínicos | Administrador del Sistema |
+| RF62 | Configurar otros sistemas hospitalarios | Administrador del Sistema |
+| RF63 | Generar estadísticas globales del sistema | Administrador del Sistema |
+| RF64 | Generar reportes de uso | Administrador del Sistema |
