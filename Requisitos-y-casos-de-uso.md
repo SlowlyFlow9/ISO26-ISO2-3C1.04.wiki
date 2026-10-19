@@ -1,3 +1,5 @@
+_**Paciente**_
+
 | RF   | Descripción                                                                                   |
 |------|-----------------------------------------------------------------------------------------------|
 | RF01 | El sistema debe permitir al paciente consultar sus citas.                                     |
@@ -10,6 +12,11 @@
 | RF08 | El sistema debe permitir al paciente realizar encuestas de satisfacción.                      |
 | RF09 | El sistema debe permitir al paciente ver sus pruebas de seguimiento.                          |
 | RF10 | El sistema debe permitir al paciente ver sus revisiones periódicas.                           |
+
+_**Médicos**_
+
+| RF   | Descripción                                                                                   |
+|------|-----------------------------------------------------------------------------------------------|
 | RF11 | El sistema debe permitir al médico prescribir pruebas diagnósticas.                           |
 | RF12 | El sistema debe permitir al médico prescribir pruebas de seguimiento.                         |
 | RF13 | El sistema debe permitir al médico consultar solicitudes.                                     |
@@ -27,6 +34,11 @@
 | RF25 | El sistema debe permitir al médico marcar una prueba como realizada.                          |
 | RF26 | El sistema debe permitir al médico registrar incidencias en una prueba.                       |
 | RF27 | El sistema debe permitir al médico consultar estadísticas de solicitudes.                     |
+
+_**Personal Administrativo**_
+
+| RF   | Descripción                                                                                   |
+|------|-----------------------------------------------------------------------------------------------|
 | RF28 | El sistema debe permitir al personal administrativo dar de alta a pacientes.                  |
 | RF29 | El sistema debe permitir al personal administrativo modificar los datos del paciente.         |
 | RF30 | El sistema debe permitir al personal administrativo dar de baja a pacientes.                  |
@@ -46,6 +58,11 @@
 | RF44 | El sistema debe permitir al personal administrativo generar informes de ocupación de agendas. |
 | RF45 | El sistema debe permitir al personal administrativo generar informes de tiempos de espera.    |
 | RF46 | El sistema debe permitir al personal administrativo generar informes de cancelaciones de citas.|
+
+_**Administrador**_
+
+| RF   | Descripción                                                                                   |
+|------|-----------------------------------------------------------------------------------------------|
 | RF47 | El sistema debe permitir al administrador gestionar los tipos de pruebas diagnósticas.        |
 | RF48 | El sistema debe permitir al administrador gestionar los protocolos de pruebas.                |
 | RF49 | El sistema debe permitir al administrador configurar los horarios del servicio.               |
