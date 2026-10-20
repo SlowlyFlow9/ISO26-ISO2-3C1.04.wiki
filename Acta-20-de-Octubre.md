@@ -5,4 +5,6 @@ Cada uno tiene que:
 - Modificar el diagrama de casos de uso del cliente 
 - Hacer diagrama de casos de uso del servidor 
 
+Además, hay que cambiar el formato del Decisions.md
+
 Para la siguiente reunión organizaremos la planificación de las iteraciones
