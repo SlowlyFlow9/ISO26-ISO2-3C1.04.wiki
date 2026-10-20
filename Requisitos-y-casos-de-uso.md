@@ -39,23 +39,25 @@ _**Personal Administrativo**_
 | RF25 | El sistema debe permitir al personal administrativo gestionar las citas de un paciente.        |
 | RF26 | El sistema debe permitir al personal administrativo gestionar la agenda médica diaria.        |
 | RF27 | El sistema debe permitir al personal administrativo gestionar la lista de espera.             |
-| RF28 | El sistema debe permitir al personal administrativo generar informes de ocupación de agendas. |
-| RF29 | El sistema debe permitir al personal administrativo generar informes de tiempos de espera.    |
-| RF30 | El sistema debe permitir al personal administrativo generar informes de cancelaciones de citas.|
+| RF28 | El sistema debe permitir al personal administrativo gestionar prioridades.             |
+| RF29 | El sistema debe permitir al personal administrativo gestionar huecos de agenda.             |
+| RF30 | El sistema debe permitir al personal administrativo generar informes de ocupación de agendas. |
+| RF31 | El sistema debe permitir al personal administrativo generar informes de tiempos de espera.    |
+| RF32 | El sistema debe permitir al personal administrativo generar informes de cancelaciones de citas.|
 
 _**Administrador**_
 
 | RF   | Descripción                                                                                   |
 |------|-----------------------------------------------------------------------------------------------|
-| RF31 | El sistema debe permitir al administrador gestionar los tipos de pruebas diagnósticas.        |
-| RF32 | El sistema debe permitir al administrador gestionar los protocolos de pruebas.                |
-| RF33 | El sistema debe permitir al administrador configurar los horarios del servicio.               |
-| RF34 | El sistema debe permitir al administrador configurar las políticas de citación.               |
-| RF35 | El sistema debe permitir al administrador configurar las reglas de prioridad.                 |
-| RF36 | El sistema debe permitir al administrador gestionar roles.                                       |
-| RF37 | El sistema debe permitir al administrador gestionar permisos.                                    |
-| RF38 | El sistema debe permitir al administrador auditar las actividades de los usuarios.            |
-| RF39 | El sistema debe permitir al administrador auditar los accesos a datos clínicos.               |
-| RF40 | El sistema debe permitir al administrador configurar otros sistemas hospitalarios.            |
-| RF41 | El sistema debe permitir al administrador generar estadísticas globales del sistema.          |
-| RF42 | El sistema debe permitir al administrador generar reportes de uso.                            |
+| RF33 | El sistema debe permitir al administrador gestionar los tipos de pruebas diagnósticas.        |
+| RF34 | El sistema debe permitir al administrador gestionar los protocolos de pruebas.                |
+| RF35 | El sistema debe permitir al administrador configurar los horarios del servicio.               |
+| RF36 | El sistema debe permitir al administrador configurar las políticas de citación.               |
+| RF37 | El sistema debe permitir al administrador configurar las reglas de prioridad.                 |
+| RF38 | El sistema debe permitir al administrador gestionar roles.                                       |
+| RF39 | El sistema debe permitir al administrador gestionar permisos.                                    |
+| RF40 | El sistema debe permitir al administrador auditar las actividades de los usuarios.            |
+| RF41 | El sistema debe permitir al administrador auditar los accesos a datos clínicos.               |
+| RF42 | El sistema debe permitir al administrador configurar otros sistemas hospitalarios.            |
+| RF43 | El sistema debe permitir al administrador generar estadísticas globales del sistema.          |
+| RF44 | El sistema debe permitir al administrador generar reportes de uso.                            |
