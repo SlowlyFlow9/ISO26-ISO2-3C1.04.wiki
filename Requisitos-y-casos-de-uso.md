@@ -38,7 +38,7 @@ _**Personal Administrativo**_
 | RF24 | El sistema debe permitir al personal administrativo dar de baja a pacientes.                  |
 | RF25 | El sistema debe permitir al personal administrativo gestionar las citas de un paciente.        |
 | RF26 | El sistema debe permitir al personal administrativo gestionar la agenda médica diaria.        |
-| RF27 | El sistema debe permitir al personal administrativo gestionar la lista de espera.             |
+| RF27 | El sistema debe permitir al personal administrativo gestionar listas de espera.             |
 | RF28 | El sistema debe permitir al personal administrativo gestionar prioridades.             |
 | RF29 | El sistema debe permitir al personal administrativo gestionar huecos de agenda.             |
 | RF30 | El sistema debe permitir al personal administrativo generar informes de ocupación de agendas. |
