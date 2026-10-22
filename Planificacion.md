@@ -11,8 +11,8 @@ _**Planificación**_
 |---|---|---|
 | 0 | Inicio | Visión, casos de uso y plan |
 | 1 | Elaboración | CU22 Dar de alta a pacientes<br>CU23 Modificar los datos del paciente<br>CU24 Dar de baja a pacientes |
-| 2 | Elaboración | **Pruebas y protocolos (2)**<br>CU33 Gestionar los tipos de pruebas diagnósticas<br>CU34 Gestionar los protocolos de pruebas |
-| 3 | Elaboración | **Prescripción y solicitudes (3)**<br>CU11 Prescribir pruebas diagnósticas<br>CU12 Prescribir pruebas de seguimiento<br>CU13 Gestionar solicitudes |
+| 2 | Elaboración | CU33 Gestionar los tipos de pruebas diagnósticas<br>CU34 Gestionar los protocolos de pruebas |
+| 3 | Elaboración | CU11 Prescribir pruebas diagnósticas<br>CU12 Prescribir pruebas de seguimiento<br>CU13 Gestionar solicitudes |
 | 4 | Construcción | CU35 Configurar los horarios del servicio<br>CU14 Gestionar agendas de realización<br>CU26 Gestionar la agenda médica diaria<br>CU29 Gestionar huecos de agenda |
 | 5 | Construcción | CU25 Gestionar las citas de un paciente<br>CU36 Configurar las políticas de citación |
 | 6 | Construcción | CU27 Gestionar listas de espera<br>CU28 Gestionar prioridades<br>CU37 Configurar las reglas de prioridad |
