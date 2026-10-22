@@ -62,5 +62,6 @@ _**Administrador**_
 | RF43 | El sistema debe permitir al administrador generar estadísticas globales del sistema.          |
 | RF44 | El sistema debe permitir al administrador generar reportes de uso.                            |
 
+<img width="1289" height="934" alt="Diagrama_trabajo" src="https://github.com/user-attachments/assets/36a49343-423d-4dfe-a6c2-080b7d42d5f6" />
 
-![Diagrama Cliente](/Volumes/1TB/Documents/Universidad/3er AÑO/ISO 2/PRACTICAS/Proyecto)
+
