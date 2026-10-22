@@ -8,4 +8,4 @@ Para la siguiente reunión tenemos que:
     - Juan --> CU24
     - Natalia --> CU33
     - Adrian --> CU34
-    - Aitana --> CU 11
+    - Aitana --> CU11
