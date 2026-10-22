@@ -1,0 +1,1 @@
+Hemos estado terminando los diagramas del cliente y del servidor.
