@@ -61,4 +61,6 @@ _**Administrador**_
 | RF42 | El sistema debe permitir al administrador configurar otros sistemas hospitalarios.            |
 | RF43 | El sistema debe permitir al administrador generar estadísticas globales del sistema.          |
 | RF44 | El sistema debe permitir al administrador generar reportes de uso.                            |
+
+
 ![Diagrama Cliente](/Volumes/1TB/Documents/Universidad/3er AÑO/ISO 2/PRACTICAS/Proyecto)
