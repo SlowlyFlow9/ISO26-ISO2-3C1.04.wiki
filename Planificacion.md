@@ -10,18 +10,18 @@ _**Planificación**_
 | It. | Fase | Casos de uso (prioridad) |
 |---|---|---|
 | 0 | Inicio | Visión, casos de uso y plan |
-| 1 | Elaboración | **Pacientes (1)**<br>CU22 Dar de alta a pacientes<br>CU23 Modificar los datos del paciente<br>CU24 Dar de baja a pacientes |
+| 1 | Elaboración | CU22 Dar de alta a pacientes<br>CU23 Modificar los datos del paciente<br>CU24 Dar de baja a pacientes |
 | 2 | Elaboración | **Pruebas y protocolos (2)**<br>CU33 Gestionar los tipos de pruebas diagnósticas<br>CU34 Gestionar los protocolos de pruebas |
 | 3 | Elaboración | **Prescripción y solicitudes (3)**<br>CU11 Prescribir pruebas diagnósticas<br>CU12 Prescribir pruebas de seguimiento<br>CU13 Gestionar solicitudes |
-| 4 | Construcción | **Horarios y agendas (4)**<br>CU35 Configurar los horarios del servicio<br>CU14 Gestionar agendas de realización<br>CU26 Gestionar la agenda médica diaria<br>CU29 Gestionar huecos de agenda |
-| 5 | Construcción | **Citas desde administración (5)**<br>CU25 Gestionar las citas de un paciente<br>CU36 Configurar las políticas de citación |
-| 6 | Construcción | **Listas de espera y prioridades (6)**<br>CU27 Gestionar listas de espera<br>CU28 Gestionar prioridades<br>CU37 Configurar las reglas de prioridad |
-| 7 | Construcción | **Citas del paciente (7)**<br>CU01 Consultar cita<br>CU02 Confirmar cita<br>CU03 Cambiar cita<br>CU04 Cancelar cita |
-| 8 | Construcción | **Realización de pruebas (8)**<br>CU19 Marcar una prueba como realizada<br>CU20 Registrar incidencias en una prueba<br>CU17 Consultar imágenes de pruebas<br>CU18 Crear imágenes de pruebas |
-| 9 | Construcción | **Informes de paciente (9)**<br>CU15 Crear informes de paciente<br>CU16 Consultar informes de pacientes |
-| 10 | Construcción | **Seguimiento y comunicación del paciente (10)**<br>CU05 Consultar notificaciones<br>CU06 Consultar historial de pruebas<br>CU07 Comunicar incidencias<br>CU08 Hacer encuesta de satisfacción<br>CU09 Ver pruebas de seguimiento<br>CU10 Ver revisiones periódicas |
-| 11 | Construcción | **Informes y estadísticas (11)**<br>CU21 Consultar estadísticas de solicitudes<br>CU30 Generar informes de ocupación de agendas<br>CU31 Generar informes de tiempos de espera<br>CU32 Generar informes de cancelaciones de citas<br>CU43 Generar estadísticas globales del sistema<br>CU44 Generar reportes de uso |
-| 12 | Construcción | **Seguridad e integraciones (12)**<br>CU38 Gestionar roles<br>CU39 Gestionar permisos<br>CU40 Auditar las actividades de los usuarios<br>CU41 Auditar los accesos a datos clínicos<br>CU42 Configurar otros sistemas hospitalarios |
+| 4 | Construcción | CU35 Configurar los horarios del servicio<br>CU14 Gestionar agendas de realización<br>CU26 Gestionar la agenda médica diaria<br>CU29 Gestionar huecos de agenda |
+| 5 | Construcción | CU25 Gestionar las citas de un paciente<br>CU36 Configurar las políticas de citación |
+| 6 | Construcción | CU27 Gestionar listas de espera<br>CU28 Gestionar prioridades<br>CU37 Configurar las reglas de prioridad |
+| 7 | Construcción | CU01 Consultar cita<br>CU02 Confirmar cita<br>CU03 Cambiar cita<br>CU04 Cancelar cita |
+| 8 | Construcción | CU19 Marcar una prueba como realizada<br>CU20 Registrar incidencias en una prueba<br>CU17 Consultar imágenes de pruebas<br>CU18 Crear imágenes de pruebas |
+| 9 | Construcción |CU15 Crear informes de paciente<br>CU16 Consultar informes de pacientes |
+| 10 | Construcción |CU05 Consultar notificaciones<br>CU06 Consultar historial de pruebas<br>CU07 Comunicar incidencias<br>CU08 Hacer encuesta de satisfacción<br>CU09 Ver pruebas de seguimiento<br>CU10 Ver revisiones periódicas |
+| 11 | Construcción | CU21 Consultar estadísticas de solicitudes<br>CU30 Generar informes de ocupación de agendas<br>CU31 Generar informes de tiempos de espera<br>CU32 Generar informes de cancelaciones de citas<br>CU43 Generar estadísticas globales del sistema<br>CU44 Generar reportes de uso |
+| 12 | Construcción |CU38 Gestionar roles<br>CU39 Gestionar permisos<br>CU40 Auditar las actividades de los usuarios<br>CU41 Auditar los accesos a datos clínicos<br>CU42 Configurar otros sistemas hospitalarios |
 | N | Transición | Integración, despliegue y manual |
 
 
