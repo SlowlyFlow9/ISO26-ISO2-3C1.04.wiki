@@ -4,7 +4,7 @@ Secretario: Carlos López Martín
 
 Colaboradores: 
 
-Natalia López Burgos
-Juan Moraga García
-Aitana Nerea Macías Espinosas
+Natalia López Burgos,
+Juan Moraga García,
+Aitana Nerea Macías Espinosas y
 Adrián Gutiérrez Carrión
