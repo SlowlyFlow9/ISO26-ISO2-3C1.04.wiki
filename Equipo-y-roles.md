@@ -6,5 +6,5 @@ Colaboradores:
 
 Natalia López Burgos,
 Juan Moraga García,
-Aitana Nerea Macías Espinosas y
+Aitana Nerea Macías Espinoza y
 Adrián Gutiérrez Carrión
