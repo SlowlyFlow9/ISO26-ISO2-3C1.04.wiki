@@ -1,3 +1,5 @@
+_**Reunión 20 Octubre**_
+
 Hemos realizado una tutoría vía Teams con la profesora para resolver algunas de las dudas que teníamos, tales como, metodología de cada caso uso, diagrama de la parte del servidor, etc.
 De cara a la próxima reunión, hemos asignado las siguientes tareas:
 Cada uno tiene que:
