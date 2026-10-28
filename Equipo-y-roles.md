@@ -16,7 +16,6 @@ Para facilitar la organización y coordinación del trabajo, se han establecido 
 ## 2. Organización del trabajo colaborativo
 
 El equipo sigue el **Proceso Unificado de Desarrollo (PUD)**, utilizando un enfoque iterativo e incremental dirigido por casos de uso.
-
 Para organizar el trabajo se emplean las siguientes herramientas:
 
 - **GitHub:** control de versiones, ramas de trabajo, issues y pull requests.
