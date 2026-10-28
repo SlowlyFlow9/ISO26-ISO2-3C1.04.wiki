@@ -20,7 +20,7 @@ Para organizar el trabajo se emplean las siguientes herramientas:
 
 - **GitHub:** control de versiones, ramas de trabajo, issues y pull requests.
 - **GitHub Wiki:** documentación del proyecto, requisitos, planificación, actas y decisiones.
-- **GitHub Projects:** seguimiento de tareas mediante un tablero Kanban.
+- **GitHub Projects:** seguimiento de tareas.
 - **Visual Paradigm:** elaboración de diagramas UML y modelos del sistema.
 
 Las reuniones y los acuerdos alcanzados se registran en las actas correspondientes. Las decisiones relevantes del proyecto se documentan en el archivo `DECISIONS.md`.
