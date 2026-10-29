@@ -1,8 +1,8 @@
 Personas que han asistido al acta:
-Natalia 
-Aitana 
-Carlos
-Adrian
+Natalia, 
+Aitana, 
+Carlos y
+Adrián.
 
 En este acta hemos revisado el diagrama del servidor y hemos añadido a los requisitos los nuevos que tenia el servidor.
 
