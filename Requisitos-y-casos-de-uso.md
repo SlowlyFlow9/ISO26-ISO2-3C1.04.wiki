@@ -63,6 +63,7 @@ _**Administrador**_
 | RF44 | El sistema debe permitir al administrador generar reportes de uso.                            |
 
 Los requisitos que tiene el servidor además de los anteriores son los siguientes
+
 _**Sistema SSO**_
 
 | RF   | Descripción                                                                                  |
