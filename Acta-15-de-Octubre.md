@@ -1,6 +1,7 @@
 _**Reunión 15 Octubre**_
 
 En el día de hoy hemos consensuado los requisitos funcionales del sistema hechos por todos los miembros del equipo.
+
 Personas que han asistido:  
 Natalia, 
 Fernando, 
