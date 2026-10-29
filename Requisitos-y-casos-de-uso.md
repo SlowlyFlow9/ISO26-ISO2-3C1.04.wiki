@@ -62,6 +62,47 @@ _**Administrador**_
 | RF43 | El sistema debe permitir al administrador generar estadísticas globales del sistema.          |
 | RF44 | El sistema debe permitir al administrador generar reportes de uso.                            |
 
+Los requisitos que tiene el servidor además de los anteriores son los siguientes
+_**Sistema SSO**_
+
+| RF   | Descripción                                                                                  |
+|------|-----------------------------------------------------------------------------------------------|
+| RF45 | El sistema debe permitir validar la identidad operativa a través del Sistema SSO.             |
+
+_**Historia clínica electrónica**_
+
+| RF   | Descripción                                                                                  |
+|------|-----------------------------------------------------------------------------------------------|
+| RF46 | El sistema debe permitir el intercambio de información clínica con la Historia clínica electrónica. |
+
+_**Sistema de admisión**_
+
+| RF   | Descripción                                                                                  |
+|------|-----------------------------------------------------------------------------------------------|
+| RF47 | El sistema debe permitir sincronizar los datos de los pacientes con el Sistema de admisión[cite: 1]. |
+
+_**Sistema RIS**_
+
+| RF   | Descripción                                                                                  |
+|------|-----------------------------------------------------------------------------------------------|
+| RF48 | El sistema debe permitir el intercambio de estudios e imágenes con el Sistema RIS.   |
+
+_**Temporizador**_
+
+| RF   | Descripción                                                                                  |
+|------|-----------------------------------------------------------------------------------------------|
+| RF49 | El sistema debe permitir al temporizador generar recordatorios automáticos.                  |
+| RF50 | El sistema debe permitir al temporizador generar las necesidades de citas periódicas.        |
+
+**DIAGRAMA DEL CLIENTE**
+
 <img width="1289" height="934" alt="Diagrama_trabajo" src="https://github.com/user-attachments/assets/36a49343-423d-4dfe-a6c2-080b7d42d5f6" />
+
+**DIAGRAMA DEL SERVIDOR**
+
+<img width="1798" height="1166" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/8eea68ba-6931-4e8f-818a-e8a3ab7ea4d7" />
+
+
+
 
 
