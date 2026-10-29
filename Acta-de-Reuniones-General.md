@@ -7,3 +7,5 @@
 [Acta 20 de octubre](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/wiki/Acta-20-de-Octubre)
 
 [Acta 22 de octubre](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/wiki/Acta-22-Octubre)
+
+[Acta 29 de octubre](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/wiki/Acta-29-de-octubre)
