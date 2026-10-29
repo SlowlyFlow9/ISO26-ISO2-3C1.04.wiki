@@ -1,8 +1,8 @@
 
 ## 1. Integrantes del equipo
 
-El proyecto de Ingeniería del Software II es desarrollado por el **grupo 3C1.04**, formado por seis integrantes.
-Para facilitar la organización y coordinación del trabajo, se han establecido los siguientes roles:
+El proyecto de Ingeniería del Software II está siendo desarrollado por el **grupo 3C1.04**, cuyo grupo lo formamos seis integrantes.
+Para facilitar la organización y coordinación del trabajo, hemos establecido los siguientes roles:
 
 | Integrante | Rol |
 |---|---|
@@ -15,7 +15,7 @@ Para facilitar la organización y coordinación del trabajo, se han establecido 
 
 ## 2. Organización del trabajo colaborativo
 
-El equipo sigue el **Proceso Unificado de Desarrollo (PUD)**, utilizando un enfoque iterativo e incremental dirigido por casos de uso.
+Nuestro equipo sigue el **Proceso Unificado de Desarrollo (PUD)**, utilizando un enfoque iterativo e incremental dirigido por casos de uso.
 Para organizar el trabajo se emplean las siguientes herramientas:
 
 - **GitHub:** control de versiones, ramas de trabajo, issues y pull requests.
@@ -23,6 +23,6 @@ Para organizar el trabajo se emplean las siguientes herramientas:
 - **GitHub Projects:** seguimiento de tareas.
 - **Visual Paradigm:** elaboración de diagramas UML y modelos del sistema.
 
-Las reuniones y los acuerdos alcanzados se registran en las actas correspondientes. Las decisiones relevantes del proyecto se documentan en el archivo `DECISIONS.md`.
+Las reuniones y los acuerdos alcanzados están registrados en las actas correspondientes. Las decisiones relevantes del proyecto se documentan en el archivo `DECISIONS.md`.
 
 La distribución y el seguimiento de las tareas se realizan mediante GitHub, permitiendo mantener la trazabilidad entre los requisitos, casos de uso, iteraciones y trabajo desarrollado.
