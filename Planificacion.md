@@ -1,4 +1,4 @@
-_**Planificación**_
+_**Planificación inicial**_
 | Fase | Hito | En este proyecto |
 |---|---|---|
 | Inicio | Objetivo de ciclo de vida y plan de proyecto | It0, con visión, casos de uso y plan |
