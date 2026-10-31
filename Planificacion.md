@@ -1,6 +1,6 @@
 ***Planificación***
 
-| Fase         | Hito                                         | En este proyecto                                                                                                                 |
+| Fase         | Hito                                         | Iteraciones                                                                                                                 |
 |--------------|----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
 | Inicio       | Objetivo de ciclo de vida y plan de proyecto | It0, con visión, casos de uso y plan                                                                                             |
 | Elaboración  | Línea base de la arquitectura                | Los CU que crean las entidades centrales (Paciente, Tipo de prueba y protocolo, Solicitud y prueba) y los adaptadores: It1 a It3 |
