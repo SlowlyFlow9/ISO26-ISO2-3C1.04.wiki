@@ -80,7 +80,7 @@ _**Sistema de admisión**_
 
 | RF   | Descripción                                                                                  |
 |------|-----------------------------------------------------------------------------------------------|
-| RF47 | El sistema debe permitir sincronizar los datos de los pacientes con el Sistema de admisión[cite: 1]. |
+| RF47 | El sistema debe permitir sincronizar los datos de los pacientes con el Sistema de admisión. |
 
 _**Sistema RIS**_
 
