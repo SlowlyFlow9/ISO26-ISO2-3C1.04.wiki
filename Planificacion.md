@@ -46,10 +46,14 @@ _**Planificación**_
 
 
 
+_**Planificación actualizada (con características de calidad ISO/IEC 25010)**_
 
+Esta versión mantiene la planificación anterior y la amplía con tres características de calidad del modelo ISO/IEC 25010 (Adecuación funcional, Seguridad y Fiabilidad), según la decisión D-025:
 
-
-***Planificación***
+- Se añade la columna **Calidad**, con la característica de foco de cada iteración, y el plan de calidad.
+- Se añaden las iteraciones **It13** (integración con sistemas externos) e **It14** (procesos automáticos) para los requisitos RF45 a RF50.
+- Se añade la iteración **ItQ**, de evaluación de calidad según ISO/IEC 25040.
+- El total pasa de 426 h, 30 días y 13.650 € a **511 h, 34 días y 15.775 €**.
 
 | Fase         | Hito                                         | Iteraciones                                                                                                                 |
 |--------------|----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
