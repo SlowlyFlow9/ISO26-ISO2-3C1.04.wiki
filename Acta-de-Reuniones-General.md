@@ -56,3 +56,4 @@
 - Hacer el diagrama de casos de uso general con Visual Paradigm, entre todos los componentes del equipo y de manera incremental.
 
 **Próxima reunión:** [20/10/2026]
+
