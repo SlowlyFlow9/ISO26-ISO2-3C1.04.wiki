@@ -1,157 +1,173 @@
-[Decision.md](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md)
+# 📋 Actas de reunión · Grupo 3C1.04
 
-# Acta 1 : Configuración del entorno de GitHub y reparto de requisitos
+> [!NOTE]
+> Registro de las reuniones del equipo de **Ingeniería del Software II**. Las decisiones técnicas completas están en [DECISIONS.md](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md).
 
-*Reunión convocada por: [Fernando Izquierdo Sánchez-Guijaldo] ([Coordinador])*
+## 🗂️ Resumen
 
-**Fecha:** 08/10/2026
+| Nº | Fecha | Tema | Convoca | Duración |
+|:--:|:-----:|------|---------|:--------:|
+| [1](#acta-1) | 08/10/2026 | Entorno de GitHub y reparto de requisitos | Fernando · Coordinador | 1,5 h |
+| [2](#acta-2) | 15/10/2026 | Consenso de requisitos funcionales | Fernando · Coordinador | 1,5 h |
+| [3](#acta-3) | 20/10/2026 | Tutoría con la profesora | Carlos · Secretario | 1,5 h |
+| [4](#acta-4) | 22/10/2026 | Planificación y reparto de casos de uso | Fernando · Coordinador | 1 h |
+| [5](#acta-5) | 29/10/2026 | Diagrama del servidor y replanificación | Carlos · Secretario | 1 h |
 
-**Hora:** [11:30]
+---
 
-**Asistentes:**
+<a id="acta-1"></a>
+## 🟦 Acta 1: Configuración del entorno de GitHub y reparto de requisitos
 
-- Adrián
-- Aitana
-- Juan
-- Carlos
-- Natalia
-- Fernando
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 08/10/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | 15/10/2026 |
 
-**Duración de la reunión:** [1,5 h]
+**👥 Asistentes:** Adrián · Aitana · Juan · Carlos · Natalia · Fernando
 
-**Detalles de la reunión:** Hemos finalizado la configuración del entorno de trabajo de GitHub y, para comprobarlo, hemos hecho un ejemplo. Después hemos repartido la especificación de requisitos:
+**📝 Resumen:** Hemos finalizado la configuración del entorno de trabajo de GitHub y, para comprobarlo, hemos hecho un ejemplo.
 
-- Pacientes: Natalia
-- Médicos: Carlos y Juan
-- Personal administrativo/admisión: Adrián y Aitana
-- Administradores del Sistema: Aitana y Fernando
+**🧩 Reparto de la especificación de requisitos**
 
-**Próxima reunión:** [15/10/2026]
+| Módulo | Responsables |
+|--------|--------------|
+| Pacientes | Natalia |
+| Médicos | Carlos y Juan |
+| Personal administrativo / admisión | Adrián y Aitana |
+| Administradores del sistema | Aitana y Fernando |
 
+[⬆️ Volver al resumen](#-resumen)
 
-# Acta 2 : Consenso de requisitos funcionales
+---
 
-*Reunión convocada por: [Fernando Izquierdo Sánchez-Guijaldo] ([Coordinador])*
+<a id="acta-2"></a>
+## 🟩 Acta 2: Consenso de requisitos funcionales
 
-**Fecha:** 15/10/2026
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 15/10/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | 20/10/2026 |
 
-**Hora:** [11:30]
+**👥 Asistentes:** Natalia · Fernando · Adrián · Aitana · Carlos · Juan
 
-**Asistentes:**
+**📝 Resumen:** Hoy hemos consensuado los requisitos funcionales del sistema, elaborados previamente por todos los miembros del equipo.
 
-- Natalia
-- Fernando
-- Adrián
-- Aitana
-- Carlos
-- Juan
+**✅ Tareas planificadas**
 
-**Duración de la reunión:** [1,5 h]
+- [ ] Actualizar la tabla de requisitos definitivos dentro de la wiki.
+- [ ] Hacer el diagrama de casos de uso general con Visual Paradigm, entre todos y de manera incremental.
 
-**Detalles de la reunión:** Hoy hemos consensuado los requisitos funcionales del sistema, elaborados previamente por todos los miembros del equipo.
+[⬆️ Volver al resumen](#-resumen)
 
-**Tareas planificadas:**
+---
 
-- Actualizar la tabla de requisitos definitivos dentro de la wiki.
-- Hacer el diagrama de casos de uso general con Visual Paradigm, entre todos los componentes del equipo y de manera incremental.
+<a id="acta-3"></a>
+## 🟨 Acta 3: Tutoría con la profesora
 
-**Próxima reunión:** [20/10/2026]
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 20/10/2026 | 11:30 | 1,5 h | Carlos López Martín (Secretario) | 22/10/2026 |
 
-# Acta 3 : Tutoría con la profesora
+**👥 Asistentes:** Carlos · Juan · Aitana · Natalia · Fernando · Adrián
 
-*Reunión convocada por: [Carlos López Martín] ([Secretario])*
+**📝 Resumen:** Tutoría vía Teams con la profesora para resolver dudas, como la metodología de cada caso de uso o el diagrama de la parte del servidor.
 
-**Fecha:** 20/10/2026
+**✅ Tareas (cada miembro)**
 
-**Hora:** [11:30]
+- [ ] Modificar los requisitos dentro de la wiki.
+- [ ] Modificar el diagrama de casos de uso del cliente.
+- [ ] Hacer el diagrama de casos de uso del servidor.
+- [ ] Cambiar el formato de `DECISIONS.md`.
 
-**Asistentes:**
+> [!TIP]
+> En la siguiente reunión se organizará la planificación de las iteraciones.
 
-- Carlos
-- Juan
-- Aitana
-- Natalia
-- Fernando
-- Adrián
+[⬆️ Volver al resumen](#-resumen)
 
-**Duración de la reunión:** [1,5 h]
+---
 
-**Detalles de la reunión:** Hemos realizado una tutoría vía Teams con la profesora para resolver algunas de las dudas que teníamos, como la metodología de cada caso de uso o el diagrama de la parte del servidor.
+<a id="acta-4"></a>
+## 🟧 Acta 4: Planificación del proyecto y reparto de casos de uso
 
-**Tareas para la próxima reunión:** cada uno tiene que:
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 22/10/2026 | 11:30 | 1 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | 29/10/2026 |
 
-- Modificar los requisitos dentro de la wiki.
-- Modificar el diagrama de casos de uso del cliente.
-- Hacer el diagrama de casos de uso del servidor.
+**👥 Asistentes:** Aitana · Juan · Carlos · Natalia · Fernando · Adrián
 
-Además, hay que cambiar el formato de `DECISIONS.md`.
+**📝 Resumen:** Hemos realizado la planificación del proyecto y la hemos añadido a su apartado de la wiki. También hemos añadido la imagen del diagrama de casos de uso del cliente. Queda pendiente terminar el diagrama del servidor y adjuntarlo a la wiki.
 
-**Próxima reunión:** [22/10/2026]. En ella organizaremos la planificación de las iteraciones.
+**✅ Tareas para la próxima reunión**
 
+- [ ] Dejar zanjado el diagrama de casos de uso del servidor.
+- [ ] Empezar con las issues correspondientes, según la planificación:
 
-# Acta 4 : Planificación del proyecto y reparto de casos de uso
+| Responsable | Caso de uso |
+|-------------|:-----------:|
+| Fernando | CU22 |
+| Carlos | CU23 |
+| Juan | CU24 |
+| Natalia | CU33 |
+| Adrián | CU34 |
+| Aitana | CU11 |
 
-*Reunión convocada por: [Fernando Izquierdo Sánzhez-Guijaldo] ([Coordinador])*
+<details>
+<summary><b>⚖️ Decisiones tomadas</b> (ver todas en <a href="https://github.com/SlowlyFlame9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
 
-**Fecha:** 22/10/2026
+<br>
 
-**Hora:** [11:30]
+**Planificación**
 
-**Asistentes:**
+| ID | Decisión |
+|:--:|----------|
+| D-019 | Agrupar varios casos de uso en una iteración, porque no hay tiempo para una iteración por caso de uso. |
 
-- Aitana
-- Juan
-- Carlos
-- Natalia
-- Fernando
-- Adrián
+**Pacientes (CU22, CU23, CU24)**
 
-**Duración de la reunión:** [ 1 h]
+| ID | Decisión |
+|:--:|----------|
+| D-005 | La entidad Paciente tiene los mismos atributos en los tres casos de uso, y la baja es lógica con `activo`. |
+| D-006 | El DNI/NIE y la tarjeta sanitaria son únicos. |
+| D-007 | El alta de paciente no crea cuenta de acceso. |
+| D-010 | La baja de paciente es un borrado lógico y no hay reactivación en ese caso de uso. |
 
-**Detalles de la reunión:** Hemos realizado la planificación del proyecto y la hemos añadido a su apartado de la wiki. También hemos añadido la imagen del diagrama de casos de uso del cliente. Queda pendiente terminar el diagrama de casos de uso del servidor y adjuntarlo a la wiki.
+**Pruebas y protocolos (CU33, CU34)**
 
-**Tareas para la próxima reunión:**
+| ID | Decisión |
+|:--:|----------|
+| D-008 | Los tipos de prueba se desactivan con baja lógica, sin borrado físico. |
+| D-009 | El nombre del tipo de prueba es único, sin distinguir mayúsculas ni espacios sobrantes. |
+| D-011 | Cada protocolo se asocia a un tipo de prueba existente. |
+| D-012 | Los datos generales se quedan en el tipo de prueba y el protocolo guarda la información de realización. |
+| D-013 | El cliente valida el formato y el servidor valida siempre las reglas de negocio. |
+| D-014 | Desactivar un tipo de prueba pide confirmación en un diálogo. |
 
-- Dejar zanjado el diagrama de casos de uso del servidor.
-- Empezar con las issues correspondientes, teniendo en cuenta la planificación:
-  - Fernando: CU22
-  - Carlos: CU23
-  - Juan: CU24
-  - Natalia: CU33
-  - Adrián: CU34
-  - Aitana: CU11
+**Transversales y prescripción (CU11)**
 
-**Decisiones tomadas** (recogidas en [DECISIONS.md](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md)):
+| ID | Decisión |
+|:--:|----------|
+| D-016 | Control de rol sencillo hasta la iteración 12. |
+| D-017 | Cada modificación guarda quién la hizo y cuándo. |
+| D-018 | La solicitud de prueba es la entidad `SolicitudPrueba`, y el médico prescribe mientras administración gestiona la cita. |
 
-*Planificación*
+</details>
 
-- D-019: agrupar varios casos de uso en una iteración, porque no hay tiempo para una iteración por caso de uso.
+> [!WARNING]
+> **Pendiente de cerrar**
+> - **D-015:** los textos de los mensajes de error de la interfaz.
+> - **D-018:** el estado inicial de la solicitud y los campos definitivos de `SolicitudPrueba`, que se concretan en la iteración 3.
 
-*Pacientes (CU22, CU23, CU24)*
+[⬆️ Volver al resumen](#-resumen)
 
-- D-005: la entidad Paciente tiene los mismos atributos en los tres casos de uso, y la baja es lógica con `activo`.
-- D-006: el DNI/NIE y la tarjeta sanitaria son únicos.
-- D-007: el alta de paciente no crea cuenta de acceso.
-- D-010: la baja de paciente es un borrado lógico y no hay reactivación en ese caso de uso.
+---
 
-*Pruebas y protocolos (CU33, CU34)*
+<a id="acta-5"></a>
+## 🟪 Acta 5: Revisión del diagrama del servidor y replanificación
 
-- D-008: los tipos de prueba se desactivan con baja lógica, sin borrado físico.
-- D-009: el nombre del tipo de prueba es único, sin distinguir mayúsculas ni espacios sobrantes.
-- D-011: cada protocolo se asocia a un tipo de prueba existente.
-- D-012: los datos generales se quedan en el tipo de prueba y el protocolo guarda la información de realización.
-- D-013: el cliente valida el formato y el servidor valida siempre las reglas de negocio.
-- D-014: desactivar un tipo de prueba pide confirmación en un diálogo.
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 29/10/2026 | 11:30 | 1 h | Carlos López Martín (Secretario) | Por determinar |
 
-*Transversales y prescripción (CU11)*
+**👥 Asistentes:** Natalia · Aitana · Carlos · Adrián
 
-- D-016: control de rol sencillo hasta la iteración 12.
-- D-017: cada modificación guarda quién la hizo y cuándo.
-- D-018: la solicitud de prueba es la entidad `SolicitudPrueba`, y el médico prescribe mientras administración gestiona la cita.
+**📝 Resumen:** Hemos revisado el diagrama del servidor y hemos añadido a los requisitos los nuevos que tenía el servidor. También hemos replanteado la planificación teniendo en cuenta estos requisitos y los tres modelos de calidad.
 
-*Pendiente de cerrar*
-
-- D-015: los textos de los mensajes de error de la interfaz.
-- D-018: el estado inicial de la solicitud y los campos definitivos de `SolicitudPrueba`, que se concretan en la iteración 3.
-
-**Próxima reunión:** [/mm/aaaa]
+[⬆️ Volver al resumen](#-resumen)
