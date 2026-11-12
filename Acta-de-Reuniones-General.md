@@ -183,7 +183,13 @@
 
 **👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
 
-**📝 Resumen:** 
+**📝 Resumen:** Hemos revisado la documentación del trabajo teórico y hemos repartido los casos de uso de la iteración 2. Antes de empezar con los nuevos casos de uso asignados, cada miembro debe dejar terminados los tests de su caso de uso anterior, siguiendo la forma que se indica en los apuntes de clase.
+
+**✅ Tareas**
+
+- [ ] Antes de empezar con los nuevos casos de uso asignados, cada miembro deja hechos los tests de sus casos de uso de la iteración 1 siguiendo la forma que viene dada en los apuntes de clase (estructura, nomenclatura y organización de los tests).
+- [ ] Una vez cerrados los tests, empezar con las issues de los nuevos casos de uso según el siguiente reparto:
+
 
 | Responsable | Caso de uso |
 |-------------|:-----------:|
