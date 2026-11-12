@@ -171,3 +171,26 @@
 **📝 Resumen:** Hemos revisado el diagrama del servidor y hemos añadido a los requisitos los nuevos que tenía el servidor. También hemos replanteado la planificación teniendo en cuenta estos requisitos y los tres modelos de calidad.
 
 [⬆️ Volver al resumen](#-resumen)
+---
+
+<a id="acta-6"></a>
+## 🟪 Acta 6: Revisión de la documentación del trabajo teórico y reparto de casos de uso it2
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 12/11/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | Por determinar |
+
+**👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
+
+**📝 Resumen:** 
+
+| Responsable | Caso de uso |
+|-------------|:-----------:|
+| Fernando | CU22 |
+| Carlos | CU23 |
+| Juan | CU24 |
+| Natalia | CU33 |
+| Adrián | CU34 |
+| Aitana | CU11 |
+
+[⬆️ Volver al resumen](#-resumen)
