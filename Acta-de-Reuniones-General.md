@@ -175,7 +175,7 @@
 ---
 
 <a id="acta-6"></a>
-## :brown_square: Acta 6: Revisión de la documentación del trabajo teórico y reparto de casos de uso it2
+## 🟫 Acta 6: Revisión de la documentación del trabajo teórico y reparto de casos de uso it2
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
@@ -187,12 +187,12 @@
 
 | Responsable | Caso de uso |
 |-------------|:-----------:|
-| Fernando | CU22 |
-| Carlos | CU23 |
-| Juan | CU24 |
-| Natalia | CU33 |
-| Adrián | CU34 |
-| Aitana | CU11 |
+| Fernando | CU12 |
+| Carlos | CU35 |
+| Juan | CU14 |
+| Natalia | CU13 |
+| Adrián | CU26 |
+| Aitana | CU29 |
 
 [⬆️ Volver al resumen](#-resumen)
 ---
