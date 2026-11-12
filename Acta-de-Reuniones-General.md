@@ -175,7 +175,7 @@
 ---
 
 <a id="acta-6"></a>
-## 🟪 Acta 6: Revisión de la documentación del trabajo teórico y reparto de casos de uso it2
+## :brown_square: Acta 6: Revisión de la documentación del trabajo teórico y reparto de casos de uso it2
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
