@@ -12,7 +12,7 @@
 | [3](#acta-3) | 20/10/2026 | Tutoría con la profesora | Carlos · Secretario | 1,5 h |
 | [4](#acta-4) | 22/10/2026 | Planificación y reparto de casos de uso | Fernando · Coordinador | 1 h |
 | [5](#acta-5) | 29/10/2026 | Diagrama del servidor y replanificación | Carlos · Secretario | 1 h |
-
+| [6](#acta-6) | 12/11/2026 | Revisión trabajo teórico y el reparto de nuevos casos de uso | Fernando · Coordinador| 1,5 h |
 ---
 
 <a id="acta-1"></a>
