@@ -171,6 +171,7 @@
 **📝 Resumen:** Hemos revisado el diagrama del servidor y hemos añadido a los requisitos los nuevos que tenía el servidor. También hemos replanteado la planificación teniendo en cuenta estos requisitos y los tres modelos de calidad.
 
 [⬆️ Volver al resumen](#-resumen)
+
 ---
 
 <a id="acta-6"></a>
@@ -194,3 +195,4 @@
 | Aitana | CU11 |
 
 [⬆️ Volver al resumen](#-resumen)
+---
