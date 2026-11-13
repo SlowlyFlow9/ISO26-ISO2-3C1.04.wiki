@@ -110,7 +110,7 @@
 | Aitana | CU11 |
 
 <details>
-<summary><b>⚖️ Decisiones tomadas</b> (ver todas en <a href="https://github.com/SlowlyFlame9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
+<summary><b>⚖️ Decisiones tomadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
 
 <br>
 
