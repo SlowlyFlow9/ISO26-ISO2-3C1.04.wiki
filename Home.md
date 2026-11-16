@@ -8,8 +8,8 @@ Bienvenidos al repositorio del proyecto **[nombre]**, un trabajo colaborativo de
 - **[Carlos López Martín]** (Secretario)
 - **[Natalia López Burgos]** (Experto en Github)
 - **[Juan Moraga]** (desarrollador)
-- **[Juan Moraga]** (desarrollador)
-- **[Juan Moraga]** (desarrollador)
+- **[Aitana Nerea Macías Espinoza]** (desarrollador)
+- **[Adrián Gutiérrez Carrión]** (desarrollador)
 
 ## Roles de trabajo
 
