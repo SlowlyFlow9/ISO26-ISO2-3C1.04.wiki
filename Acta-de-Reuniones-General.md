@@ -204,7 +204,7 @@
 
 ---
 <a id="acta-7"></a>
-## 🟫 Acta 7: Revisión casos de uso, subida de version y reparto de casos de uso
+## 🟦 Acta 7: Revisión casos de uso, subida de version y reparto de casos de uso
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
@@ -222,9 +222,9 @@
 
 | Responsable | Caso de uso |
 |-------------|:-----------:|
-| Fernando | CU12 |
-| Carlos | CU35 |
-| Juan | CU14 |
-| Natalia | CU13 |
-| Adrián | CU26 |
-| Aitana | CU29 |
+| Fernando | CU25 |
+| Carlos | CU36 |
+| Juan | CU27 |
+| Natalia | CU28 |
+| Adrián | CU01 |
+| Aitana | CU02 |
