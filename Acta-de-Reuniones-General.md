@@ -179,7 +179,7 @@
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
-| 12/11/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | Por determinar |
+| 12/11/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | 19/11/2026 |
 
 **👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
 
@@ -201,4 +201,30 @@
 | Aitana | CU29 |
 
 [⬆️ Volver al resumen](#-resumen)
+
 ---
+<a id="acta-7"></a>
+## 🟫 Acta 7: Revisión casos de uso, subida de version y reparto de casos de uso
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 19/11/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | Por determinar |
+
+**👥 Asistentes:** Fernando · Natalia · Carlos 
+
+**📝 Resumen:** Hemos revisado los test y casos de uso realizados en nuestra primera versión y lo hemos subido al main. También nos hemos repartido los casos de uso de la siguiente iteracion it4
+
+**✅ Tareas**
+
+- [ ] Realizar isuues de los casos de uso
+- [ ] Implementación de estos casos de uso
+- [ ] Revisión, test y pr
+
+| Responsable | Caso de uso |
+|-------------|:-----------:|
+| Fernando | CU12 |
+| Carlos | CU35 |
+| Juan | CU14 |
+| Natalia | CU13 |
+| Adrián | CU26 |
+| Aitana | CU29 |
