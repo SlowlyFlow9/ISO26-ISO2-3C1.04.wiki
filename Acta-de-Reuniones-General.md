@@ -228,3 +228,49 @@
 | Natalia | CU28 |
 | Adrián | CU01 |
 | Aitana | CU02 |
+
+---
+
+## 🟥 Acta 8: Reparto de parejas del segundo trabajo de teoría (testing)
+
+| 📅 Fecha    | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima     |
+| ---------- | ------ | ----------- | --------- | -------------- |
+| 23/11/2026 | <12:00> | <30 min>  | <Carlos López Martín (Secretario)> | Por determinar |
+
+**👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián
+
+**📝 Resumen:** Hemos organizado las tres parejas para el segundo ejercicio de teoría y la segunda parte de las prácticas (testing), siguiendo el enunciado. Cada pareja realiza los tres pasos, uno en cada problema, de modo que nadie prueba el código que ha escrito.
+
+**🧩 Parejas**
+
+| Pareja   | Integrantes       |
+| -------- | ----------------- |
+| Pareja 1 | Adrián y Aitana   |
+| Pareja 2 | Fernando y Carlos |
+| Pareja 3 | Natalia y Juan    |
+
+**🧩 Reparto de trabajo por parejas**
+
+| Problema   | Pareja 1 (Adrián y Aitana)                  | Pareja 2 (Fernando y Carlos)                | Pareja 3 (Natalia y Juan)                   |
+| ---------- | ------------------------------------------- | ------------------------------------------- | ------------------------------------------- |
+| Problema 1 | Paso 1 (Implementa el programa)             | Paso 2 (Ejercicio teórico: casos de prueba) | Paso 3 (Prácticas: implementa los casos)    |
+| Problema 2 | Paso 2 (Ejercicio teórico: casos de prueba) | Paso 3 (Prácticas: implementa los casos)    | Paso 1 (Implementa el programa)             |
+| Problema 3 | Paso 3 (Prácticas: implementa los casos)    | Paso 1 (Implementa el programa)             | Paso 2 (Ejercicio teórico: casos de prueba) |
+
+**👤 Reparto por pasos**
+
+| Problema   | Paso 1 · Implementación del proyecto | Paso 2 · Creación de casos de prueba | Paso 3 · Implementación de los casos de prueba |
+| ---------- | ------------------------------------ | ------------------------------------ | ---------------------------------------------- |
+| Problema 1 | Adrián y Aitana                      | Fernando y Carlos                    | Natalia y Juan                                 |
+| Problema 2 | Natalia y Juan                       | Adrián y Aitana                      | Fernando y Carlos                              |
+| Problema 3 | Fernando y Carlos                    | Natalia y Juan                       | Adrián y Aitana                                |
+
+**✅ Tareas**
+
+- [ ] Paso 1: crear un repositorio Maven por problema, con rama `develop`, compartido con el equipo y el profesor: `ISO2-2026-Grupo3C104-Testing-P1`, `-P2` y `-P3`.
+- [ ] Crear en la wiki la sección "Parte Testing" con el enlace a los tres repositorios.
+- [ ] Paso 2: redactar el PDF `ISO2-2026-Grupo3C104-Testing-PM.pdf` de cada problema, enlazarlo en la wiki y subir los tres en un único ZIP al Campus Virtual (lo sube solo el coordinador).
+- [ ] Paso 3: implementar los casos en jUnit en la carpeta de test, usando una rama `hotfix`, con cobertura mínima del 80 % (Surefire y Jacoco) y el informe en la wiki del proyecto.
+- [ ] Fecha límite de entrega: 15/12/2026.
+
+[⬆️ Volver al resumen](#-resumen)
