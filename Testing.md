@@ -9,7 +9,7 @@
 |:--:|-------------|
 | 1 | [ISO2-2026-Grupo3C104-Testing-P1](https://github.com/<usuario>/ISO2-2026-Grupo3C104-Testing-P1) |
 | 2 | [ISO2-2026-Grupo3C104-Testing-P2](https://github.com/<usuario>/ISO2-2026-Grupo3C104-Testing-P2) |
-| 3 | [ISO2-2026-Grupo3C104-Testing-P3](https://github.com/<usuario>/ISO2-2026-Grupo3C104-Testing-P3) |
+| 3 | [ISO2-2026-Grupo3C104-Testing-P3](https://github.com/SlowlyFlow9/ISO2-2026-Grupo3C104-Testing-P3) |
 
 ## 👥 Parejas y reparto
 
