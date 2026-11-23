@@ -1,4 +1,4 @@
-# 🧪 Parte Testing · Grupo 3C1.04
+# 🧪 Testing · Grupo 3C1.04
 
 > [!NOTE]
 > Segundo ejercicio de teoría y segunda parte de las prácticas de **Ingeniería del Software II**. Reparto acordado en el [Acta 8](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/wiki/Acta-de-Reuniones-General#acta-8).
