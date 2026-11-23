@@ -13,6 +13,8 @@
 | [4](#acta-4) | 22/10/2026 | Planificación y reparto de casos de uso | Fernando · Coordinador | 1 h |
 | [5](#acta-5) | 29/10/2026 | Diagrama del servidor y replanificación | Carlos · Secretario | 1 h |
 | [6](#acta-6) | 12/11/2026 | Revisión trabajo teórico y el reparto de nuevos casos de uso | Fernando · Coordinador| 1,5 h |
+| [7](#acta-7) | 19/11/2026 | Revisión de casos de uso, subida de versión y reparto de casos de uso | Fernando · Coordinador | 1,5 h |
+| [8](#acta-8) | 23/11/2026 | Reparto de parejas del segundo trabajo de teoría (testing) | Carlos · Secretario | 30 min |
 ---
 
 <a id="acta-1"></a>
@@ -229,13 +231,15 @@
 | Adrián | CU01 |
 | Aitana | CU02 |
 
----
+[⬆️ Volver al resumen](#-resumen)
 
+---
+<a id="acta-8"></a>
 ## 🟥 Acta 8: Reparto de parejas del segundo trabajo de teoría (testing)
 
 | 📅 Fecha    | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima     |
 | ---------- | ------ | ----------- | --------- | -------------- |
-| 23/11/2026 | <12:00> | <30 min>  | <Carlos López Martín (Secretario)> | Por determinar |
+| 23/11/2026 | 12:00 | 30 min | Carlos López Martín (Secretario) | Por determinar |
 
 **👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián
 
