@@ -278,3 +278,34 @@
 - [ ] Fecha límite de entrega: 15/12/2026.
 
 [⬆️ Volver al resumen](#-resumen)
+
+---
+<a id="acta-9"></a>
+## 🟩 Acta 9: Reparto de casos de uso
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| [26/11/2026] | [11:30] | [20 min] | [Carlos López Martín (Secretario)] | Por determinar |
+
+**👥 Asistentes:** [Fernando · Natalia · Aitana · Carlos · Adrián · Juan]
+
+**📝 Resumen:** Hemos asignado los nuevos casos de uso y seguimos con la misma metodología de trabajo.
+
+**✅ Tareas**
+
+- [ ] Realizar issues de los casos de uso
+- [ ] Implementación de estos casos de uso
+- [ ] Revisión, test y PR
+
+| Responsable | Casos de uso |
+|-------------|:-----------:|
+| Fernando | CU03, CU04 |
+| Carlos | CU37, CU05 |
+| Juan | CU19, CU20 |
+| Natalia | CU15, CU16 |
+| Adrián | CU17, CU18 |
+| Aitana | CU06, CU07 |
+
+[⬆️ Volver al resumen](#-resumen)
+
+---
