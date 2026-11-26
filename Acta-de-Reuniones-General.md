@@ -287,7 +287,7 @@
 |:--:|:--:|:--:|:--:|:--:|
 | 26/11/2026 | 11:30 | 20 min | Carlos López Martín (Secretario) | Por determinar |
 
-**👥 Asistentes:** [Fernando · Natalia · Aitana · Carlos · Adrián · Juan]
+**👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
 
 **📝 Resumen:** Hemos asignado los nuevos casos de uso y seguimos con la misma metodología de trabajo.
 
