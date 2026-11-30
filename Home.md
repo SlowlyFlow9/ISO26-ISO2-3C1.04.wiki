@@ -9,6 +9,9 @@ El objetivo es desarrollar un sistema cliente-servidor que automatiza el ciclo d
 - [Equipo y roles](Equipo-y-roles): quiénes somos y cómo nos organizamos.
 - [Requisitos y casos de uso](Requisitos-y-casos-de-uso): los 50 requisitos funcionales y los diagramas de casos de uso (cliente y servidor).
 - [Trazabilidad y calidad](Trazabilidad-y-calidad): para cada requisito, su código, sus pruebas y su medida objetiva (completitud, seguridad y fiabilidad).
+- [Análisis y diseño](Analisis-y-diseno): ciclo de la prueba, modelo de dominio, estados, arquitectura y secuencias de los casos de uso.
+- [Informes de pruebas](Informes-de-pruebas): pruebas y cobertura por módulo y por paquete.
+- [Gestión de configuración](Gestion-de-configuracion): ramas, quién aprueba los cambios, CI, versiones y releases.
 - [Planificación](Planificacion): iteraciones, horas, costes, plan de calidad, fecha de finalización y calendario de liberaciones.
 - [Actas de reuniones](Acta-de-Reuniones-General): reuniones del equipo y acuerdos.
 - [Decisiones](Decisiones): enlace al fichero `DECISIONS.md` del repositorio con todas las decisiones del proyecto.
