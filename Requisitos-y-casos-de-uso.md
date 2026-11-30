@@ -1,3 +1,5 @@
+> Cada requisito (RFxx) corresponde al caso de uso CUxx. Su código, sus pruebas y la medida objetiva con la que se comprueba están en [Trazabilidad y calidad](Trazabilidad-y-calidad).
+
 _**Paciente**_
 
 | RF   | Descripción                                                                                   |
