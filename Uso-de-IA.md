@@ -52,11 +52,11 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | PR | Autor/a | Título | Estado | Herramienta y qué hizo la IA |
 |---|---|---|---|---|
 | [#1](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/1) | Adriaan967 | docs: add initial DECISIONS.md | Declarada por la persona autora | ChatGPT ayudó a preparar la estructura y el contenido inicial de DECISIONS.md; la persona autora incorporó el documento al repositorio. |
-| [#2](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/2) | CarlosLM11 | Agregar archivo Decisions.md con plantilla de decisiones del proyecto | Pendiente de declarar |  |
-| [#3](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/3) | CarlosLM11 | Delete DECISIONS.md | Pendiente de declarar |  |
-| [#4](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/4) | CarlosLM11 | Rename Decisions.md to DECISIONS.md | Pendiente de declarar |  |
-| [#6](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/6) | CarlosLM11 | Delete DECISIONS.md | Pendiente de declarar |  |
-| [#7](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/7) | CarlosLM11 | Create DECISIONS.md | Pendiente de declarar |  |
+| [#2](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/2) | CarlosLM11 | Agregar archivo Decisions.md con plantilla de decisiones del proyecto | Pendiente de declarar | No se utilizó IA |
+| [#3](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/3) | CarlosLM11 | Delete DECISIONS.md | Pendiente de declarar | No se utilizó IA |
+| [#4](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/4) | CarlosLM11 | Rename Decisions.md to DECISIONS.md | Pendiente de declarar | No se utilizó IA |
+| [#6](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/6) | CarlosLM11 | Delete DECISIONS.md | Pendiente de declarar | No se utilizó IA |
+| [#7](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/7) | CarlosLM11 | Create DECISIONS.md | Pendiente de declarar | No se utilizó IA |
 | [#8](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/8) | SlowlyFlow9 | Add issue template for use case documentation | Pendiente de declarar |  |
 | [#10](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/10) | CarlosLM11 | Añadir requisitos para las funcionalidades de citas de pacientes. | Pendiente de declarar |  |
 | [#11](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/11) | NataliaLopez27 | Decisiones 15/10/2026 | Pendiente de declarar |  |
