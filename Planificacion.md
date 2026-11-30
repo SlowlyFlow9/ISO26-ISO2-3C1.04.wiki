@@ -12,11 +12,11 @@ Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 | It6 | CU27, CU28, CU37 | 23/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) |
 | It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) |
 | It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) |
-| It9 | CU15, CU16 | — | 03/12 (a) | — | — | — |
-| It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 (b) | — | — | — |
-| It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 (b) | — | — | — |
-| It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 (b) | — | — | — |
-| It13 | CU45, CU46, CU47, CU48 | — | 11/12 (b) | — | — | — |
+| It9 | CU15, CU16 | — | 03/12 (a) | — | — | v0.9.0 (prevista) |
+| It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 (b) | — | — | v0.10.0 (prevista) |
+| It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 (b) | — | — | v0.11.0 (prevista) |
+| It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 (b) | — | — | v0.12.0 (prevista) |
+| It13 | CU45, CU46, CU47, CU48 | — | 11/12 (b) | — | — | v0.13.0 (prevista) |
 | It14 | CU49, CU50 | — | 12/12 (b) | — | — | v0.14.0 (prevista) |
 | ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 (b) | — | — | — |
 | ItN | Integración, despliegue y manual | — | 15/12 (b) | — | — | v1.0.0 (prevista) |
@@ -31,7 +31,7 @@ Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
   - **(b)** Propuesta, a confirmar en el Acta 10: un día laborable por iteración, como indica el plan, hasta la entrega del 15/12/2026. Desde el Acta 10, el fin previsto de cada iteración se fija al abrirla.
 - **Fin real:** día en que se fusiona el último PR de la iteración, incluidos los PR de pruebas de sus casos de uso. Queda vacío mientras la iteración no está completa.
 - **Versión del módulo:** la que queda en el `pom.xml` al terminar. Hasta el 30/11 servidor y cliente compartían la misma versión. Desde la PR #220 (30/11) cada módulo tiene la suya (`servidor 0.4.0`, `cliente 0.4.0`) y sube un *minor* con cada caso de uso fusionado.
-- **Release:** solo cuando se sube una versión a `main`, en los hitos. La v0.3.0 se publicó el 18/11 como línea base de la arquitectura. Algunas pruebas de la It3 (PR #115) se fusionaron después de la release.
+- **Release:** una por iteración, `v0.N.0` (N es el número de la iteración), con enlace a su release de GitHub. Las de la It1 a la It8 se crearon a posteriori el 30/11; las demás se crean al cerrar cada iteración y hasta entonces figuran como «prevista». La `v0.3.0` se publicó el 18/11 como línea base de la arquitectura y algunas pruebas de la It3 (PR #115) se fusionaron después. Procedimiento y tabla completa en [Gestión de configuración](Gestion-de-configuracion).
 
 **Notas**
 
@@ -132,7 +132,7 @@ Esta versión mantiene la planificación anterior y la amplía con tres caracter
 - **Capacidad:** 6 personas × 40 h/semana = 240 h/semana, es decir, 48 h por día laborable. Los días de cada iteración son sus horas entre 48 h, redondeado hacia arriba; como ninguna iteración supera las 44 h, cada una ocupa 1 día (la It0 y la ItN son fijas, de 5 días). Es una duración teórica: el calendario real depende de la dedicación efectiva.
 - **Coste:** horas × 25 €/h, con la It0 en 1.000 € y la ItN en 2.000 €. A los 15.775 € de personal se suman las licencias de IA (Claude Pro 22 €/mes y ChatGPT Pro 24 €/mes durante 3 meses = 138 €), lo que da **15.913 €**.
 - **Fecha de finalización:** con la capacidad teórica, las 25 jornadas terminarían el 12/11/2026. Como la dedicación efectiva es menor, la fecha de finalización es la de entrega, el **15/12/2026**.
-- **Calendario de liberaciones (Semantic Versioning):** línea base de la arquitectura (It3) = v0.3.0; capacidad operacional inicial (It14) = v0.14.0; entrega del producto final (ItN) = v1.0.0, el 15/12/2026.
+- **Calendario de liberaciones (Semantic Versioning):** una release por iteración, `v0.N.0` (la It3, línea base de la arquitectura, es la v0.3.0 y la It14, capacidad operacional inicial, la v0.14.0), y la entrega del producto final (ItN) es la v1.0.0, el 15/12/2026.
 
 ***Plan de calidad (ISO/IEC 25010)***
 
