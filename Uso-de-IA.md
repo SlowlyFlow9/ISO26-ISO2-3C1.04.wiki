@@ -14,18 +14,18 @@ Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`.
 
 ## Estado de las declaraciones
 
-De las 115 PR fusionadas, **27** tienen alguna información sobre el uso de IA y **88** están pendientes de declarar.
+De las 115 PR fusionadas, **42** tienen alguna información sobre el uso de IA y **73** están pendientes de declarar.
 
 | Estado | PR |
 |---|---|
 | Consta en los commits o en la PR | 18 |
 | Declarada en la PR | 2 |
-| Declarada por la persona autora | 7 |
-| Pendiente de declarar | 88 |
+| Declarada por la persona autora | 22 |
+| Pendiente de declarar | 73 |
 
 | Persona | PR | Con información | Pendientes |
 |---|---|---|---|
-| Adriaan967 | 15 | 0 | 15 |
+| Adriaan967 | 15 | 15 | 0 |
 | CarlosLM11 | 22 | 4 | 18 |
 | JuanMoraga9 | 23 | 6 | 17 |
 | NataliaLopez27 | 13 | 2 | 11 |
@@ -51,7 +51,7 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 
 | PR | Autor/a | Título | Estado | Herramienta y qué hizo la IA |
 |---|---|---|---|---|
-| [#1](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/1) | Adriaan967 | docs: add initial DECISIONS.md | Pendiente de declarar |  |
+| [#1](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/1) | Adriaan967 | docs: add initial DECISIONS.md | Declarada por la persona autora | ChatGPT ayudó a preparar la estructura y el contenido inicial de DECISIONS.md; la persona autora incorporó el documento al repositorio. |
 | [#2](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/2) | CarlosLM11 | Agregar archivo Decisions.md con plantilla de decisiones del proyecto | Pendiente de declarar |  |
 | [#3](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/3) | CarlosLM11 | Delete DECISIONS.md | Pendiente de declarar |  |
 | [#4](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/4) | CarlosLM11 | Rename Decisions.md to DECISIONS.md | Pendiente de declarar |  |
@@ -66,7 +66,7 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#18](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/18) | NataliaLopez27 | Update decisions on requirements and use cases | Pendiente de declarar |  |
 | [#21](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/21) | SlowlyFlow9 | Add decisions D-005 to D-007 regarding patient entity | Pendiente de declarar |  |
 | [#22](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/22) | NataliaLopez27 | Update decision entries and add new decisions | Pendiente de declarar |  |
-| [#27](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/27) | Adriaan967 | docs: add CU34 protocol decisions (#25) | Pendiente de declarar |  |
+| [#27](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/27) | Adriaan967 | docs: add CU34 protocol decisions (#25) | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones D-011 y D-012 de CU34; la persona autora las incorporó a DECISIONS.md. |
 | [#30](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/30) | NataliaLopez27 | Decisiones CU33 | Pendiente de declarar |  |
 | [#31](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/31) | NataliaLopez27 | Decisiones CU33 | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
 | [#32](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/32) | NataliaLopez27 | He creado la clase TipoPrueba  | Pendiente de declarar |  |
@@ -79,8 +79,8 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#49](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/49) | CarlosLM11 | feature/CU23-Servidor | Pendiente de declarar |  |
 | [#50](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/50) | CarlosLM11 | feature/CU23-Cliente | Pendiente de declarar |  |
 | [#51](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/51) | CarlosLM11 | Documentar la decisión sobre las características de calidad ISO 25010 | Pendiente de declarar |  |
-| [#52](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/52) | Adriaan967 | CU34 Servidor: gestionar protocolos de pruebas | Pendiente de declarar |  |
-| [#53](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/53) | Adriaan967 | CU34 Cliente: gestionar protocolos de pruebas | Pendiente de declarar |  |
+| [#52](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/52) | Adriaan967 | CU34 Servidor: gestionar protocolos de pruebas | Declarada por la persona autora | ChatGPT ayudó a generar el código del servidor de CU34 y sus pruebas unitarias; la persona autora incorporó el código y ejecutó las pruebas con Maven. |
+| [#53](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/53) | Adriaan967 | CU34 Cliente: gestionar protocolos de pruebas | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU34, la interfaz Swing y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
 | [#54](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/54) | NataliaLopez27 | CU33 cliente: pantalla de gestión de tipos de prueba (#28) | Pendiente de declarar |  |
 | [#55](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/55) | NataliaLopez27 | CU33 del servidor terminada y compilada | Pendiente de declarar |  |
 | [#56](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/56) | JuanMoraga9 | CU15 Servidor: crear informes de paciente | Pendiente de declarar |  |
@@ -103,16 +103,16 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#84](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/84) | SlowlyFlow9 | Quitar el código de CU15 a CU21 (fuera de alcance) | Pendiente de declarar |  |
 | [#87](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/87) | JuanMoraga9 | CU24 Cliente: dar de baja a pacientes | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
 | [#88](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/88) | JuanMoraga9 | CU24 Servidor: dar de baja a pacientes | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
-| [#89](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/89) | Adriaan967 | CU34 Pruebas: mejorar tests de gestión de protocolos | Pendiente de declarar |  |
+| [#89](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/89) | Adriaan967 | CU34 Pruebas: mejorar tests de gestión de protocolos | Declarada por la persona autora | ChatGPT propuso los casos de prueba de CU34 y ayudó a escribir los tests JUnit; la persona autora aplicó los cambios y comprobó los resultados con Maven. |
 | [#90](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/90) | SlowlyFlow9 | DECISIONS.md: actualizar D-025 y registrar D-027 a D-029 | Pendiente de declarar |  |
 | [#91](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/91) | SlowlyFlow9 | Reestructurar los tests del alta de paciente | Pendiente de declarar |  |
 | [#93](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/93) | SlowlyFlow9 | Registrar D-030: modelado de las pruebas de seguimiento | Pendiente de declarar |  |
 | [#97](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/97) | SlowlyFlow9 | CU12 Cliente: prescribir pruebas de seguimiento | Pendiente de declarar |  |
 | [#98](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/98) | SlowlyFlow9 | CU12 Servidor: prescribir pruebas de seguimiento | Pendiente de declarar |  |
 | [#101](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/101) | SlowlyFlow9 | Añadir informes de pruebas y cobertura (surefire, JaCoCo, site) | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
-| [#105](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/105) | Adriaan967 | CU26 Servidor: gestionar la agenda médica diaria | Pendiente de declarar |  |
-| [#106](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/106) | Adriaan967 | CU26 Cliente: gestionar la agenda médica diaria | Pendiente de declarar |  |
-| [#107](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/107) | Adriaan967 | Testing cliente: ampliar cobertura de pruebas | Pendiente de declarar |  |
+| [#105](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/105) | Adriaan967 | CU26 Servidor: gestionar la agenda médica diaria | Declarada por la persona autora | ChatGPT ayudó a generar el código del servidor de CU26, el repositorio, el servicio y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
+| [#106](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/106) | Adriaan967 | CU26 Cliente: gestionar la agenda médica diaria | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU26, la pantalla de agendas, el servicio simulado y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
+| [#107](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/107) | Adriaan967 | Testing cliente: ampliar cobertura de pruebas | Declarada por la persona autora | ChatGPT ayudó a analizar la cobertura y generar pruebas adicionales del cliente; la persona autora ejecutó Maven y comprobó la cobertura con JaCoCo. |
 | [#108](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/108) | CarlosLM11 | CU23: reestructura las pruebas de buscar, consultar y modificar según  | Pendiente de declarar |  |
 | [#111](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/111) | NataliaLopez27 | CU13 Servidor: gestionar solicitudes | Pendiente de declarar |  |
 | [#112](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/112) | NataliaLopez27 | Feature/cu13 cliente | Pendiente de declarar |  |
@@ -121,8 +121,8 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#115](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/115) | aitanamacias11 | CU11 – Pruebas: Mejorar tests del repositorio y servicio | Pendiente de declarar |  |
 | [#119](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/119) | aitanamacias11 | CU29 – Servidor: Gestión de huecos de agenda | Pendiente de declarar |  |
 | [#120](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/120) | aitanamacias11 | CU29 – Cliente: Gestión de huecos de agenda | Pendiente de declarar |  |
-| [#124](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/124) | Adriaan967 | CU01 Servidor: consultar citas | Pendiente de declarar |  |
-| [#125](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/125) | Adriaan967 | CU01 Cliente: consultar citas | Pendiente de declarar |  |
+| [#124](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/124) | Adriaan967 | CU01 Servidor: consultar citas | Declarada por la persona autora | ChatGPT ayudó a generar el código del servidor de CU01 y sus pruebas de consulta, identidad y permisos; la persona autora incorporó el código y ejecutó Maven. |
+| [#125](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/125) | Adriaan967 | CU01 Cliente: consultar citas | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU01, la pantalla de consulta de citas y sus pruebas; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
 | [#129](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/129) | SlowlyFlow9 | CU25 Servidor: gestionar las citas de un paciente | Declarada por la persona autora | Claude Code escribió el servidor de CU25 y sus pruebas; la persona autora lo revisó y lo subió. |
 | [#130](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/130) | SlowlyFlow9 | CU25 Cliente: gestionar las citas de un paciente | Declarada por la persona autora | Claude Code escribió el cliente de CU25 y sus pruebas; la persona autora lo revisó y lo subió. |
 | [#140](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/140) | SlowlyFlow9 | Ignorar target/ y quitar sus ficheros del repositorio | Pendiente de declarar |  |
@@ -147,11 +147,11 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#178](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/178) | JuanMoraga9 | CU19 cliente: marcar una prueba como realizada | Pendiente de declarar |  |
 | [#179](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/179) | JuanMoraga9 | CU20 servidor: Registrar incidencias en pruebas  | Pendiente de declarar |  |
 | [#180](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/180) | JuanMoraga9 | CU20 cliente: Registrar incidencias en pruebas | Pendiente de declarar |  |
-| [#187](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/187) | Adriaan967 | CU17 Servidor: consultar imágenes de pruebas | Pendiente de declarar |  |
-| [#188](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/188) | Adriaan967 | CU17 Cliente: consultar imágenes de pruebas | Pendiente de declarar |  |
-| [#189](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/189) | Adriaan967 | CU18 Servidor: crear imágenes de pruebas | Pendiente de declarar |  |
-| [#190](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/190) | Adriaan967 | CU18 Cliente: crear imágenes de pruebas | Pendiente de declarar |  |
-| [#191](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/191) | Adriaan967 | CU17 y CU18: decisiones de diseño y gestión de imágenes | Pendiente de declarar |  |
+| [#187](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/187) | Adriaan967 | CU17 Servidor: consultar imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del servidor de CU17 y sus pruebas de repositorio, servicio y HTTP; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
+| [#188](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/188) | Adriaan967 | CU17 Cliente: consultar imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del cliente de CU17, el visor de imágenes y sus pruebas; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
+| [#189](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/189) | Adriaan967 | CU18 Servidor: crear imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del servidor de CU18 y sus pruebas, y ayudó a corregir los fallos de validación de Content-Type; la persona autora aplicó la corrección y volvió a ejecutar Maven. |
+| [#190](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/190) | Adriaan967 | CU18 Cliente: crear imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del cliente de CU18, el selector y cargador de imágenes y sus pruebas; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
+| [#191](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/191) | Adriaan967 | CU17 y CU18: decisiones de diseño y gestión de imágenes | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones D-043 y D-044 de CU17 y CU18; la persona autora las incorporó a DECISIONS.md y creó la PR. |
 | [#198](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/198) | CarlosLM11 | CU37 Cliente: gestionar reglas de prioridad | Pendiente de declarar |  |
 | [#199](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/199) | CarlosLM11 | CU37 Servidor: administrar reglas de prioridad | Pendiente de declarar |  |
 | [#200](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/200) | CarlosLM11 | CU05 Servidor: consultar notificaciones del paciente | Pendiente de declarar |  |
