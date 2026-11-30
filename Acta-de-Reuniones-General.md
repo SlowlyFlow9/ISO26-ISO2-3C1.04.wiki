@@ -291,7 +291,7 @@
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
-| 26/11/2026 | 11:30 | 20 min | Carlos López Martín (Secretario) | 03/12/2026 |
+| 26/11/2026 | 11:30 | 20 min | Carlos López Martín (Secretario) | 30/11/2026 |
 
 **👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
 
