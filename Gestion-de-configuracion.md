@@ -135,6 +135,6 @@ Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto
 
 ## 6. Uso de IA y autoría de los cambios
 
-- Cada PR declara en su descripción si se ha usado IA, qué ha hecho y qué ha revisado la persona autora (sección «Uso de IA» de la plantilla de PR).
+- Cada PR declara en su descripción si se ha usado IA, qué ha hecho y qué ha revisado la persona autora (sección «Uso de IA» de la plantilla de PR). El estado de cada PR está en [Uso de IA](Uso-de-IA).
 - El fichero [`CLAUDE.md`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/CLAUDE.md) del repositorio da contexto a las herramientas de IA y fija sus reglas: no ejecutan `git`, no suben ficheros generados y declaran su uso.
 - Los commits se hacen con la cuenta de la universidad.

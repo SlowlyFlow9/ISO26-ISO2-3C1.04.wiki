@@ -12,6 +12,7 @@ El objetivo es desarrollar un sistema cliente-servidor que automatiza el ciclo d
 - [Análisis y diseño](Analisis-y-diseno): ciclo de la prueba, modelo de dominio, estados, arquitectura y secuencias de los casos de uso.
 - [Informes de pruebas](Informes-de-pruebas): pruebas y cobertura por módulo y por paquete.
 - [Gestión de configuración](Gestion-de-configuracion): ramas, quién aprueba los cambios, CI, versiones y releases.
+- [Uso de IA](Uso-de-IA): reglas de uso de herramientas de IA y qué se sabe de su uso en cada pull request.
 - [Planificación](Planificacion): iteraciones, horas, costes, plan de calidad, fecha de finalización y calendario de liberaciones.
 - [Actas de reuniones](Acta-de-Reuniones-General): reuniones del equipo y acuerdos.
 - [Decisiones](Decisiones): enlace al fichero `DECISIONS.md` del repositorio con todas las decisiones del proyecto.
