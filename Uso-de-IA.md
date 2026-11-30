@@ -14,20 +14,20 @@ Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`.
 
 ## Estado de las declaraciones
 
-De las 115 PR fusionadas, **42** tienen alguna información sobre el uso de IA y **73** están pendientes de declarar.
+De las 115 PR fusionadas, **59** tienen alguna información sobre el uso de IA y **56** están pendientes de declarar.
 
 | Estado | PR |
 |---|---|
-| Consta en los commits o en la PR | 18 |
+| Consta en los commits o en la PR | 12 |
 | Declarada en la PR | 2 |
-| Declarada por la persona autora | 22 |
-| Pendiente de declarar | 73 |
+| Declarada por la persona autora | 45 |
+| Pendiente de declarar | 56 |
 
 | Persona | PR | Con información | Pendientes |
 |---|---|---|---|
 | Adriaan967 | 15 | 15 | 0 |
 | CarlosLM11 | 22 | 4 | 18 |
-| JuanMoraga9 | 23 | 6 | 17 |
+| JuanMoraga9 | 23 | 23 | 0 |
 | NataliaLopez27 | 13 | 2 | 11 |
 | SlowlyFlow9 | 29 | 15 | 14 |
 | aitanamacias11 | 13 | 0 | 13 |
@@ -83,26 +83,26 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#53](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/53) | Adriaan967 | CU34 Cliente: gestionar protocolos de pruebas | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU34, la interfaz Swing y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
 | [#54](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/54) | NataliaLopez27 | CU33 cliente: pantalla de gestión de tipos de prueba (#28) | Pendiente de declarar |  |
 | [#55](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/55) | NataliaLopez27 | CU33 del servidor terminada y compilada | Pendiente de declarar |  |
-| [#56](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/56) | JuanMoraga9 | CU15 Servidor: crear informes de paciente | Pendiente de declarar |  |
-| [#57](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/57) | JuanMoraga9 | CU15 Cliente: pantalla crear informe | Pendiente de declarar |  |
-| [#61](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/61) | JuanMoraga9 | CU16 Servidor: consultar informes | Pendiente de declarar |  |
-| [#62](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/62) | JuanMoraga9 | CU16 Cliente: pantalla consultar informes | Pendiente de declarar |  |
-| [#63](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/63) | JuanMoraga9 | CU17 Servidor: consultar imágenes | Pendiente de declarar |  |
-| [#64](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/64) | JuanMoraga9 | CU17 Cliente: pantalla consultar imágenes | Pendiente de declarar |  |
-| [#65](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/65) | JuanMoraga9 | CU18 Servidor: crear imágenes | Pendiente de declarar |  |
-| [#66](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/66) | JuanMoraga9 | CU18 Cliente: pantalla crear imágenes | Pendiente de declarar |  |
-| [#67](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/67) | JuanMoraga9 | CU19 Servidor: marcar prueba como realizada | Pendiente de declarar |  |
-| [#71](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/71) | JuanMoraga9 | CU19 Cliente: pantalla marcar prueba | Pendiente de declarar |  |
-| [#75](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/75) | JuanMoraga9 | CU20 Servidor: registrar incidencia | Pendiente de declarar |  |
-| [#77](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/77) | JuanMoraga9 | CU20 Cliente: pantalla registrar incidencia | Pendiente de declarar |  |
+| [#56](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/56) | JuanMoraga9 | CU15 Servidor: crear informes de paciente | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU15 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#57](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/57) | JuanMoraga9 | CU15 Cliente: pantalla crear informe | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU15 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#61](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/61) | JuanMoraga9 | CU16 Servidor: consultar informes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU16 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#62](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/62) | JuanMoraga9 | CU16 Cliente: pantalla consultar informes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU16 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#63](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/63) | JuanMoraga9 | CU17 Servidor: consultar imágenes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU17 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#64](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/64) | JuanMoraga9 | CU17 Cliente: pantalla consultar imágenes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU17 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#65](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/65) | JuanMoraga9 | CU18 Servidor: crear imágenes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU18 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#66](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/66) | JuanMoraga9 | CU18 Cliente: pantalla crear imágenes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU18 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#67](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/67) | JuanMoraga9 | CU19 Servidor: marcar prueba como realizada | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU19 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#71](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/71) | JuanMoraga9 | CU19 Cliente: pantalla marcar prueba | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU19 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#75](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/75) | JuanMoraga9 | CU20 Servidor: registrar incidencia | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU20 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
+| [#77](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/77) | JuanMoraga9 | CU20 Cliente: pantalla registrar incidencia | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU20 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
 | [#78](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/78) | aitanamacias11 | Add decision D-026 for initial state of test requests | Pendiente de declarar |  |
 | [#79](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/79) | aitanamacias11 | CU11-Servidor: Prescribir pruebas diagnósticas | Pendiente de declarar |  |
 | [#80](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/80) | aitanamacias11 | Revise initial state decision for diagnostic test requests | Pendiente de declarar |  |
 | [#81](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/81) | aitanamacias11 | CU11-Cliente: Prescribir pruebas diagnósticas | Pendiente de declarar |  |
-| [#83](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/83) | JuanMoraga9 | CU21 Cliente: pantalla consultar estadísticas | Pendiente de declarar |  |
+| [#83](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/83) | JuanMoraga9 | CU21 Cliente: pantalla consultar estadísticas | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU21 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
 | [#84](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/84) | SlowlyFlow9 | Quitar el código de CU15 a CU21 (fuera de alcance) | Pendiente de declarar |  |
-| [#87](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/87) | JuanMoraga9 | CU24 Cliente: dar de baja a pacientes | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
-| [#88](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/88) | JuanMoraga9 | CU24 Servidor: dar de baja a pacientes | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
+| [#87](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/87) | JuanMoraga9 | CU24 Cliente: dar de baja a pacientes | Declarada por la persona autora | GitHub Copilot preparó el código del cliente de CU24 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la integración en Git. |
+| [#88](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/88) | JuanMoraga9 | CU24 Servidor: dar de baja a pacientes | Declarada por la persona autora | GitHub Copilot preparó el código del servidor de CU24 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la integración en Git. |
 | [#89](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/89) | Adriaan967 | CU34 Pruebas: mejorar tests de gestión de protocolos | Declarada por la persona autora | ChatGPT propuso los casos de prueba de CU34 y ayudó a escribir los tests JUnit; la persona autora aplicó los cambios y comprobó los resultados con Maven. |
 | [#90](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/90) | SlowlyFlow9 | DECISIONS.md: actualizar D-025 y registrar D-027 a D-029 | Pendiente de declarar |  |
 | [#91](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/91) | SlowlyFlow9 | Reestructurar los tests del alta de paciente | Pendiente de declarar |  |
@@ -127,10 +127,10 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#130](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/130) | SlowlyFlow9 | CU25 Cliente: gestionar las citas de un paciente | Declarada por la persona autora | Claude Code escribió el cliente de CU25 y sus pruebas; la persona autora lo revisó y lo subió. |
 | [#140](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/140) | SlowlyFlow9 | Ignorar target/ y quitar sus ficheros del repositorio | Pendiente de declarar |  |
 | [#141](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/141) | aitanamacias11 | CU02 – Servidor: Confirmar citas | Pendiente de declarar |  |
-| [#149](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/149) | JuanMoraga9 | CU14 cliente: gestionar agendas de realización | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
-| [#150](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/150) | JuanMoraga9 | CU14 servidor: gestionar agendas de realización | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
-| [#151](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/151) | JuanMoraga9 | CU27 servidor: gestionar listas de espera | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
-| [#152](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/152) | JuanMoraga9 | CU27 cliente: gestionar listas de espera | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
+| [#149](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/149) | JuanMoraga9 | CU14 cliente: gestionar agendas de realización | Declarada por la persona autora | GitHub Copilot preparó la implementación del cliente de CU14 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la PR. |
+| [#150](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/150) | JuanMoraga9 | CU14 servidor: gestionar agendas de realización | Declarada por la persona autora | GitHub Copilot preparó la implementación del servidor de CU14 y sus pruebas; la persona autora revisó los cambios, resolvió manualmente los conflictos con develop (Servidor.java y DECISIONS.md) y ejecutó Maven. |
+| [#151](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/151) | JuanMoraga9 | CU27 servidor: gestionar listas de espera | Declarada por la persona autora | GitHub Copilot preparó la implementación del servidor de CU27 y sus pruebas; la persona autora revisó los cambios, resolvió manualmente el conflicto con develop en Servidor.java y ejecutó Maven. |
+| [#152](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/152) | JuanMoraga9 | CU27 cliente: gestionar listas de espera | Declarada por la persona autora | GitHub Copilot preparó la implementación del cliente de CU27 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la PR. |
 | [#153](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/153) | aitanamacias11 | CU02 – Cliente: Confirmar citas | Pendiente de declarar |  |
 | [#154](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/154) | CarlosLM11 | CU35 servidor: configurar horario del servicio en servidor | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
 | [#155](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/155) | CarlosLM11 | CU35 – Cliente: Configurar los horarios del servicio | Consta en los commits o en la PR | Herramienta: Copilot. Falta que la persona autora detalle qué hizo. |
@@ -143,10 +143,10 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#168](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/168) | SlowlyFlow9 | CU04 cliente: cancelar cita | Declarada por la persona autora | Claude Code escribió el cliente de CU04 y sus pruebas; la persona autora lo revisó. |
 | [#173](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/173) | SlowlyFlow9 | CU03 servidor: cambiar cita | Declarada por la persona autora | Claude Code escribió el servidor de CU03, sus pruebas y la decisión D-046; la persona autora lo revisó. |
 | [#176](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/176) | SlowlyFlow9 | CU03 cliente: cambiar cita | Declarada por la persona autora | Claude Code escribió el cliente de CU03 y sus pruebas; la persona autora lo revisó. |
-| [#177](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/177) | JuanMoraga9 | CU19 servidor: marcar una prueba como realizada | Pendiente de declarar |  |
-| [#178](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/178) | JuanMoraga9 | CU19 cliente: marcar una prueba como realizada | Pendiente de declarar |  |
-| [#179](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/179) | JuanMoraga9 | CU20 servidor: Registrar incidencias en pruebas  | Pendiente de declarar |  |
-| [#180](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/180) | JuanMoraga9 | CU20 cliente: Registrar incidencias en pruebas | Pendiente de declarar |  |
+| [#177](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/177) | JuanMoraga9 | CU19 servidor: marcar una prueba como realizada | Declarada por la persona autora | GitHub Copilot guió y preparó parte de la implementación del servidor de CU19 y sus pruebas; la persona autora creó el commit, resolvió conflictos al fusionar develop y comprobó los tests con Maven. |
+| [#178](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/178) | JuanMoraga9 | CU19 cliente: marcar una prueba como realizada | Declarada por la persona autora | GitHub Copilot preparó el código del cliente de CU19 y sus pruebas; la persona autora revisó los cambios, creó el commit y comprobó los tests con Maven. |
+| [#179](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/179) | JuanMoraga9 | CU20 servidor: Registrar incidencias en pruebas  | Declarada por la persona autora | GitHub Copilot preparó el código del servidor de CU20 y sus pruebas; la persona autora creó el commit inicial, se resolvieron conflictos con DECISIONS.md y Servidor.java, y se comprobaron los tests con Maven. |
+| [#180](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/180) | JuanMoraga9 | CU20 cliente: Registrar incidencias en pruebas | Declarada por la persona autora | GitHub Copilot preparó el código del cliente de CU20 y sus pruebas; la persona autora revisó los cambios, creó el commit y comprobó los tests con Maven. |
 | [#187](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/187) | Adriaan967 | CU17 Servidor: consultar imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del servidor de CU17 y sus pruebas de repositorio, servicio y HTTP; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
 | [#188](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/188) | Adriaan967 | CU17 Cliente: consultar imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del cliente de CU17, el visor de imágenes y sus pruebas; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
 | [#189](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/189) | Adriaan967 | CU18 Servidor: crear imágenes de pruebas | Declarada por la persona autora | ChatGPT generó el código del servidor de CU18 y sus pruebas, y ayudó a corregir los fallos de validación de Content-Type; la persona autora aplicó la corrección y volvió a ejecutar Maven. |
