@@ -1,3 +1,43 @@
+## Seguimiento de las iteraciones
+
+Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo, las iteraciones 4 a 8 se solapan entre el 16/11 y el 30/11), porque los casos de uso se han repartido por reuniones y no iteración a iteración.
+
+| Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release |
+|:--:|---|:--:|:--:|:--:|---|:--:|
+| It1 | CU22, CU23, CU24 | 27/10 | 29/10 (a) | 18/11 | 0.3.0 (compartida) | — |
+| It2 | CU33, CU34 | 26/10 | 29/10 (a) | 18/11 | 0.3.0 (compartida) | — |
+| It3 | CU11, CU12, CU13 | 05/11 | 19/11 (a) | 21/11 | 0.3.0 (compartida) | v0.3.0 (18/11) |
+| It4 | CU35, CU14, CU26, CU29 | 16/11 | 19/11 (a) | 27/11 | 0.4.0-SNAPSHOT (compartida) | — |
+| It5 | CU25, CU36 | 21/11 | 26/11 (a) | 24/11 | 0.4.0-SNAPSHOT (compartida) | — |
+| It6 | CU27, CU28, CU37 | 23/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | — |
+| It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | — |
+| It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | — |
+| It9 | CU15, CU16 | — | 03/12 (a) | — | — | — |
+| It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 (b) | — | — | — |
+| It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 (b) | — | — | — |
+| It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 (b) | — | — | — |
+| It13 | CU45, CU46, CU47, CU48 | — | 11/12 (b) | — | — | — |
+| It14 | CU49, CU50 | — | 12/12 (b) | — | — | v0.14.0 (prevista) |
+| ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 (b) | — | — | — |
+| ItN | Integración, despliegue y manual | — | 15/12 (b) | — | — | v1.0.0 (prevista) |
+
+**Cómo se lee la tabla**
+
+- **Inicio:** día del primer commit de la rama del primer caso de uso de la iteración, que es el día en que se crea esa rama.
+- **Fin previsto:** no se borra nunca.
+  - **(a)** Reconstruido a posteriori, porque en su momento no se anotó: es la fecha de la reunión siguiente a aquella en la que se repartieron los casos de uso (columna «Próxima» de las actas). Para los casos de uso repartidos en el Acta 9, es la del Acta 10 (03/12).
+  - **(b)** Propuesta, a confirmar en el Acta 10: un día laborable por iteración, como indica el plan, hasta la entrega del 15/12/2026. Desde el Acta 10, el fin previsto de cada iteración se fija al abrirla.
+- **Fin real:** día en que se fusiona el último PR de la iteración, incluidos los PR de pruebas de sus casos de uso. Queda vacío mientras la iteración no está completa.
+- **Versión del módulo:** la que queda en el `pom.xml` al terminar. Hasta el 30/11 servidor y cliente compartían la misma versión. Desde la PR #220 (30/11) cada módulo tiene la suya (`servidor 0.4.0`, `cliente 0.4.0`) y sube un *minor* con cada caso de uso fusionado.
+- **Release:** solo cuando se sube una versión a `main`, en los hitos. La v0.3.0 se publicó el 18/11 como línea base de la arquitectura. Algunas pruebas de la It3 (PR #115) se fusionaron después de la release.
+
+**Notas**
+
+- **CU15 a CU21:** se implementaron por adelantado el 06 y 07/11, y ese código se retiró el 09/11 (PR #84, decisión D-048). Las fechas de CU17 a CU20 corresponden a su nueva implementación, tras el Acta 9. CU15 y CU16 están asignados a Natalia y aún no tienen rama ni issue.
+- **It10:** CU05, CU06 y CU07 están asignados (Acta 9). CU08, CU09 y CU10 están por asignar.
+
+---
+
 _**Planificación inicial**_
 | Fase | Hito | En este proyecto |
 |---|---|---|

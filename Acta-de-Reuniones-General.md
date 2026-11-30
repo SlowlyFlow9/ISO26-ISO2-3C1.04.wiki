@@ -15,6 +15,11 @@
 | [6](#acta-6) | 12/11/2026 | Revisión trabajo teórico y el reparto de nuevos casos de uso | Fernando · Coordinador| 1,5 h |
 | [7](#acta-7) | 19/11/2026 | Revisión de casos de uso, subida de versión y reparto de casos de uso | Fernando · Coordinador | 1,5 h |
 | [8](#acta-8) | 23/11/2026 | Reparto de parejas del segundo trabajo de teoría (testing) | Carlos · Secretario | 30 min |
+| [9](#acta-9) | 26/11/2026 | Reparto de casos de uso | Carlos · Secretario | 20 min |
+
+> [!NOTE]
+> Desde el Acta 10, cada reparto de casos de uso indica el número de su issue (por ejemplo, «Fernando · CU03 · #161») y cada acta fija la fecha de la próxima reunión. En las actas anteriores, el número de issue se ha añadido a posteriori y la fecha de la próxima reunión es la de la reunión que de hecho se celebró a continuación.
+
 ---
 
 <a id="acta-1"></a>
@@ -102,14 +107,14 @@
 - [ ] Dejar zanjado el diagrama de casos de uso del servidor.
 - [ ] Empezar con las issues correspondientes, según la planificación:
 
-| Responsable | Caso de uso |
+| Responsable | Caso de uso (issue) |
 |-------------|:-----------:|
-| Fernando | CU22 |
-| Carlos | CU23 |
-| Juan | CU24 |
-| Natalia | CU33 |
-| Adrián | CU34 |
-| Aitana | CU11 |
+| Fernando | CU22 (#20) |
+| Carlos | CU23 (#23) |
+| Juan | CU24 (#26) |
+| Natalia | CU33 (#19) |
+| Adrián | CU34 (#25) |
+| Aitana | CU11 (#24) |
 
 <details>
 <summary><b>⚖️ Decisiones tomadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
@@ -166,7 +171,7 @@
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
-| 29/10/2026 | 11:30 | 1 h | Carlos López Martín (Secretario) | Por determinar |
+| 29/10/2026 | 11:30 | 1 h | Carlos López Martín (Secretario) | 12/11/2026 |
 
 **👥 Asistentes:** Natalia · Aitana · Carlos · Adrián
 
@@ -193,14 +198,14 @@
 - [ ] Una vez cerrados los tests, empezar con las issues de los nuevos casos de uso según el siguiente reparto:
 
 
-| Responsable | Caso de uso |
+| Responsable | Caso de uso (issue) |
 |-------------|:-----------:|
-| Fernando | CU12 |
-| Carlos | CU35 |
-| Juan | CU14 |
-| Natalia | CU13 |
-| Adrián | CU26 |
-| Aitana | CU29 |
+| Fernando | CU12 (#92) |
+| Carlos | CU35 (#134) |
+| Juan | CU14 (#142) |
+| Natalia | CU13 (#99) |
+| Adrián | CU26 (#102) |
+| Aitana | CU29 (#116) |
 
 [⬆️ Volver al resumen](#-resumen)
 
@@ -210,7 +215,7 @@
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
-| 19/11/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | Por determinar |
+| 19/11/2026 | 11:30 | 1,5 h | Fernando Izquierdo Sánchez-Guijaldo (Coordinador) | 23/11/2026 |
 
 **👥 Asistentes:** Fernando · Natalia · Carlos 
 
@@ -222,14 +227,14 @@
 - [ ] Implementación de estos casos de uso
 - [ ] Revisión, test y pr
 
-| Responsable | Caso de uso |
+| Responsable | Caso de uso (issue) |
 |-------------|:-----------:|
-| Fernando | CU25 |
-| Carlos | CU36 |
-| Juan | CU27 |
-| Natalia | CU28 |
-| Adrián | CU01 |
-| Aitana | CU02 |
+| Fernando | CU25 (#126) |
+| Carlos | CU36 (#137) |
+| Juan | CU27 (#145) |
+| Natalia | CU28 (#202) |
+| Adrián | CU01 (#121) |
+| Aitana | CU02 (#131) |
 
 [⬆️ Volver al resumen](#-resumen)
 
@@ -239,7 +244,7 @@
 
 | 📅 Fecha    | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima     |
 | ---------- | ------ | ----------- | --------- | -------------- |
-| 23/11/2026 | 12:00 | 30 min | Carlos López Martín (Secretario) | Por determinar |
+| 23/11/2026 | 12:00 | 30 min | Carlos López Martín (Secretario) | 26/11/2026 |
 
 **👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián
 
@@ -285,7 +290,7 @@
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
-| 26/11/2026 | 11:30 | 20 min | Carlos López Martín (Secretario) | Por determinar |
+| 26/11/2026 | 11:30 | 20 min | Carlos López Martín (Secretario) | 03/12/2026 |
 
 **👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
 
@@ -297,14 +302,14 @@
 - [ ] Implementación de estos casos de uso
 - [ ] Revisión, test y PR
 
-| Responsable | Casos de uso |
+| Responsable | Casos de uso (issue) |
 |-------------|:-----------:|
-| Fernando | CU03, CU04 |
-| Carlos | CU37, CU05 |
-| Juan | CU19, CU20 |
-| Natalia | CU15, CU16 |
-| Adrián | CU17, CU18 |
-| Aitana | CU06, CU07 |
+| Fernando | CU03 (#161), CU04 (#162) |
+| Carlos | CU37 (#192), CU05 (#195) |
+| Juan | CU19 (#169), CU20 (#170) |
+| Natalia | CU15 (issue por crear), CU16 (issue por crear) |
+| Adrián | CU17 (#181), CU18 (#184) |
+| Aitana | CU06 (#208), CU07 (#211) |
 
 [⬆️ Volver al resumen](#-resumen)
 
