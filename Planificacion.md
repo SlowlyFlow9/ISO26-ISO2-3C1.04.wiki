@@ -4,14 +4,14 @@ Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 
 | Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release |
 |:--:|---|:--:|:--:|:--:|---|:--:|
-| It1 | CU22, CU23, CU24 | 27/10 | 29/10 (a) | 18/11 | 0.3.0 (compartida) | — |
-| It2 | CU33, CU34 | 26/10 | 29/10 (a) | 18/11 | 0.3.0 (compartida) | — |
-| It3 | CU11, CU12, CU13 | 05/11 | 19/11 (a) | 21/11 | 0.3.0 (compartida) | v0.3.0 (18/11) |
-| It4 | CU35, CU14, CU26, CU29 | 16/11 | 19/11 (a) | 27/11 | 0.4.0-SNAPSHOT (compartida) | — |
-| It5 | CU25, CU36 | 21/11 | 26/11 (a) | 24/11 | 0.4.0-SNAPSHOT (compartida) | — |
-| It6 | CU27, CU28, CU37 | 23/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | — |
-| It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | — |
-| It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | — |
+| It1 | CU22, CU23, CU24 | 27/10 | 29/10 (a) | 18/11 | 0.3.0 (compartida) | [v0.1.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.1.0) |
+| It2 | CU33, CU34 | 26/10 | 29/10 (a) | 18/11 | 0.3.0 (compartida) | [v0.2.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.2.0) |
+| It3 | CU11, CU12, CU13 | 05/11 | 19/11 (a) | 21/11 | 0.3.0 (compartida) | [v0.3.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.3.0) |
+| It4 | CU35, CU14, CU26, CU29 | 16/11 | 19/11 (a) | 27/11 | 0.4.0-SNAPSHOT (compartida) | [v0.4.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.4.0) |
+| It5 | CU25, CU36 | 21/11 | 26/11 (a) | 24/11 | 0.4.0-SNAPSHOT (compartida) | [v0.5.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.5.0) |
+| It6 | CU27, CU28, CU37 | 23/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) |
+| It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) |
+| It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 (a) | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) |
 | It9 | CU15, CU16 | — | 03/12 (a) | — | — | — |
 | It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 (b) | — | — | — |
 | It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 (b) | — | — | — |
@@ -20,6 +20,8 @@ Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 | It14 | CU49, CU50 | — | 12/12 (b) | — | — | v0.14.0 (prevista) |
 | ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 (b) | — | — | — |
 | ItN | Integración, despliegue y manual | — | 15/12 (b) | — | — | v1.0.0 (prevista) |
+
+**Releases de las iteraciones 1 a 8:** se crearon a posteriori el 30/11/2026 sobre el último commit de `develop` de cada iteración (`v0.3.0` se hizo el 18/11). Las iteraciones 6, 7 y 8 acabaron el 30/11 y comparten commit; las 1 a 3, la línea base de `v0.3.0`.
 
 **Cómo se lee la tabla**
 
