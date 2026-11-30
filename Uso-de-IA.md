@@ -30,7 +30,7 @@ De las 115 PR fusionadas, **59** tienen alguna información sobre el uso de IA y
 | JuanMoraga9 | 23 | 23 | 0 |
 | NataliaLopez27 | 13 | 2 | 11 |
 | SlowlyFlow9 | 29 | 15 | 14 |
-| aitanamacias11 | 13 | 0 | 13 |
+| aitanamacias11 | 13 | 13 | 0 |
 
 ## Qué significa cada estado
 
