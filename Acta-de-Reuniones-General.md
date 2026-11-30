@@ -16,6 +16,7 @@
 | [7](#acta-7) | 19/11/2026 | Revisión de casos de uso, subida de versión y reparto de casos de uso | Fernando · Coordinador | 1,5 h |
 | [8](#acta-8) | 23/11/2026 | Reparto de parejas del segundo trabajo de teoría (testing) | Carlos · Secretario | 30 min |
 | [9](#acta-9) | 26/11/2026 | Reparto de casos de uso | Carlos · Secretario | 20 min |
+| [10](#acta-10) | 30/11/2026 | Revisión de la valoración de la profesora y correcciones | Carlos · Secretario | 20 min |
 
 > [!NOTE]
 > Desde el Acta 10, cada reparto de casos de uso indica el número de su issue (por ejemplo, «Fernando · CU03 · #161») y cada acta fija la fecha de la próxima reunión. En las actas anteriores, el número de issue se ha añadido a posteriori y la fecha de la próxima reunión es la de la reunión que de hecho se celebró a continuación.
@@ -310,6 +311,38 @@
 | Natalia | CU15 (issue por crear), CU16 (issue por crear) |
 | Adrián | CU17 (#181), CU18 (#184) |
 | Aitana | CU06 (#208), CU07 (#211) |
+
+[⬆️ Volver al resumen](#-resumen)
+
+---
+<a id="acta-10"></a>
+## 🟧 Acta 10: Revisión de la valoración de la profesora y correcciones
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 30/11/2026 | 18:00 | 20 min | Carlos López Martín (Secretario) | 03/12/2026 |
+
+**👥 Asistentes:** Fernando · Natalia · Aitana · Carlos · Adrián · Juan
+
+**📝 Resumen:** Hemos repasado la valoración de Carmen y las correcciones hechas el 30/11/2026 en el repositorio y en la wiki.
+
+**🔧 Correcciones del 30/11**
+
+- **Repositorio:** integradas 23 PR (CU03, CU04, CU05, CU06, CU07, CU17, CU18, CU19, CU20 y CU28), con las decisiones renumeradas para no duplicarlas. Añadidos el CI, la plantilla de PR con sección de IA, `CODEOWNERS`, `CLAUDE.md` y la versión propia de cada módulo. `develop` y `main` quedan protegidas: cada PR necesita el CI en verde y la aprobación de otra persona.
+- **Wiki:** tabla de iteraciones, issue y próxima reunión en las actas, trazabilidad de requisitos, informes de pruebas (1.669 pruebas sin fallos, 85,9 % de cobertura), gestión de configuración y uso de IA.
+
+**📋 Pendiente de la valoración:** diagramas de análisis y diseño (1.4), declaración de IA en 88 PR y commits con la cuenta de la universidad.
+
+**🤝 Acuerdos**
+
+1. Toda PR se aprueba por otra persona y pasa el CI; `.github/`, los `pom.xml`, `DECISIONS.md` y `CLAUDE.md` los aprueban Fernando o Carlos.
+2. Toda PR de un caso de uso sube el *minor* de la versión de su módulo.
+3. Toda PR declara si se ha usado IA y qué ha hecho.
+4. Los commits se hacen con la cuenta de la universidad.
+5. Fechas previstas de las iteraciones 10 a N: [confirmar o cambiar].
+6. Ratificar las decisiones D-020 a D-048.
+7. Diagramas de análisis y diseño: [decidir dónde se publican].
+8. Alcance hasta el 15/12: [casos de uso que entran].
 
 [⬆️ Volver al resumen](#-resumen)
 
