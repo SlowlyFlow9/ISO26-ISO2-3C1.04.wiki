@@ -7,8 +7,9 @@ El objetivo es desarrollar un sistema cliente-servidor que automatiza el ciclo d
 ## Guía de la wiki
 
 - [Equipo y roles](Equipo-y-roles): quiénes somos y cómo nos organizamos.
-- [Requisitos y casos de uso](Requisitos-y-casos-de-uso): los 50 requisitos funcionales y los diagramas de casos de uso (cliente y servidor).
+- [Requisitos y casos de uso](Requisitos-y-casos-de-uso): los 50 requisitos funcionales.
 - [Trazabilidad y calidad](Trazabilidad-y-calidad): para cada requisito, su código, sus pruebas y su medida objetiva (completitud, seguridad y fiabilidad).
+- [Diagramas por caso de uso](Diagramas-de-casos-de-uso): un diagrama por cada caso de uso y los diagramas generales del cliente y del servidor.
 - [Informes de pruebas](Informes-de-pruebas): pruebas y cobertura por módulo y por paquete.
 - [Gestión de configuración](Gestion-de-configuracion): ramas, quién aprueba los cambios, CI, versiones y releases.
 - [Uso de IA](Uso-de-IA): reglas de uso de herramientas de IA y qué se sabe de su uso en cada pull request.

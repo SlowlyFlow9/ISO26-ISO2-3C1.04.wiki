@@ -97,15 +97,4 @@ _**Temporizador**_
 | RF49 | El sistema debe permitir al temporizador generar recordatorios automáticos.                  |
 | RF50 | El sistema debe permitir al temporizador generar las necesidades de citas periódicas.        |
 
-**DIAGRAMA DEL CLIENTE**
-
-<img width="1289" height="934" alt="Diagrama_trabajo" src="https://github.com/user-attachments/assets/36a49343-423d-4dfe-a6c2-080b7d42d5f6" />
-
-**DIAGRAMA DEL SERVIDOR**
-
-<img width="1798" height="1166" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/8eea68ba-6931-4e8f-818a-e8a3ab7ea4d7" />
-
-
-
-
-
+**Diagramas:** el diagrama de cada caso de uso, y los dos diagramas generales (cliente y servidor), están en [Diagramas por caso de uso](Diagramas-de-casos-de-uso).
