@@ -62,9 +62,8 @@ Usamos versionado semántico (`x.y.z`).
 | Elemento | Versión |
 |---|---|
 | Proyecto (`pom.xml` raíz) | 0.4.0-SNAPSHOT |
-| `servidor` | 0.4.0 |
-| `cliente` | 0.4.0 |
-
+| `servidor` | 0.6.0 |
+| `cliente` | 0.8.0 |
 ### Releases
 
 Cada iteración se cierra con una release `v0.N.0` (N es el número de la iteración) y la entrega final es `v1.0.0`. Cada release es una etiqueta de Git y una [release de GitHub](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases) con la lista de PR que incluye.
@@ -81,7 +80,7 @@ Las releases de las iteraciones 1 a 8 se crearon **a posteriori el 30/11/2026**,
 | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) | It6 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori; comparte commit con v0.7.0 y v0.8.0 |
 | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) | It7 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
 | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) | It8 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
-| [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | <02/12> | [`<commit>`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/<`fb5d654`>) | Es la marcada como *Latest* |
+| [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | 02/12/2026 | [`fb5d654`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/fb5d654) | Es la marcada como *Latest* |
 | v0.9.0 a v0.14.0 | It9 a It14 | Previstas del 03/12 al 12/12/2026 | | Se crean al cerrar cada iteración |
 | v1.0.0 | ItN | Prevista, 15/12/2026 | | Entrega del producto final |
 
