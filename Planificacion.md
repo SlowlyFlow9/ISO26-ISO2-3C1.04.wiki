@@ -12,7 +12,7 @@ Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 | It6 | CU27, CU28, CU37 | 23/11 | 03/12 | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) |
 | It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) |
 | It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) |
-| It9 | CU15, CU16 | 29/11 | 03/12 | 02/12 |  | v0.9.0 (prevista) |
+| It9 | CU15, CU16 | 29/11 | 03/12 | 02/11 | servidor 0.6.0, cliente 0.8.0 | [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) |
 | It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 | — | — | v0.10.0 (prevista) |
 | It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 | — | — | v0.11.0 (prevista) |
 | It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 | — | — | v0.12.0 (prevista) |
