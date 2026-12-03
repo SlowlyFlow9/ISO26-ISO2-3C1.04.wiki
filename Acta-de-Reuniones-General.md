@@ -308,7 +308,7 @@
 | Fernando | CU03 (#161), CU04 (#162) |
 | Carlos | CU37 (#192), CU05 (#195) |
 | Juan | CU19 (#169), CU20 (#170) |
-| Natalia | CU15 (issue por crear), CU16 (issue por crear) |
+| Natalia | CU15 (#221), CU16 (#230) |
 | Adrián | CU17 (#181), CU18 (#184) |
 | Aitana | CU06 (#208), CU07 (#211) |
 
