@@ -425,6 +425,6 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 
 </details>
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
