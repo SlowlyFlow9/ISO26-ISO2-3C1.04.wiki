@@ -341,7 +341,7 @@
 4. Los commits se hacen con la cuenta de la universidad.
 5. Fechas previstas de las iteraciones 10 a N: se aceptan las propuestas de [Planificación](Planificacion): It10 07/12, It11 09/12, It12 10/12, It13 11/12, It14 12/12, ItQ 14/12 y entrega 15/12.
 6. Ratificar las decisiones D-020 a D-048.
-7. Diagramas de análisis y diseño: se publican en la página [Diagramas por caso de uso](Diagramas-de-casos-de-uso), con un diagrama por caso de uso y los diagramas generales.
+7. Diagramas de análisis y diseño: se publican en la página [Diagramas por caso de uso](Diagramas-de-casos-de-uso), con un diagrama por caso de uso y los diagramas generales ([D-052](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md#d-052--publicación-de-los-diagramas-por-caso-de-uso)).
 8. Alcance hasta el 15/12: se implementan los 20 casos de uso que faltan (CU08–CU10, CU21, CU30–CU32, CU38–CU50).
 
 [⬆️ Volver al resumen](#-resumen)
