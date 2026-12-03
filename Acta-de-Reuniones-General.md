@@ -349,7 +349,7 @@
 
 ---
 <a id="acta-11"></a>
-## 🟧 Acta 11: Reparto de casos de uso y resolución de decisiones
+## ⬜ Acta 11: Reparto de casos de uso y resolución de decisiones
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
