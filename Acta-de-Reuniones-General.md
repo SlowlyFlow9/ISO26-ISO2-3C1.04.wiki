@@ -3,6 +3,7 @@
 > [!NOTE]
 > Registro de las reuniones del equipo de **Ingeniería del Software II**. Las decisiones técnicas completas están en [DECISIONS.md](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md).
 
+<a id="resumen"></a>
 ## 🗂️ Resumen
 
 | Nº | Fecha | Tema | Convoca | Duración |
@@ -424,6 +425,6 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 
 </details>
 
-[⬆️ Volver al resumen](#resumen)
+[⬆️ Volver al resumen](#-resumen)
 
 ---
