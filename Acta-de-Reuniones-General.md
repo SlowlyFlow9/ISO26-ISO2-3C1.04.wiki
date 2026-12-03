@@ -347,3 +347,82 @@
 [⬆️ Volver al resumen](#-resumen)
 
 ---
+<a id="acta-11"></a>
+## 🟧 Acta 11: Reparto de casos de uso y resolución de decisiones
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 03/12/2026 | 11:50 | 45 min | Carlos López Martín (Secretario) | 10/12/2026 |
+
+**👥 Asistentes:** Fernando · Aitana · Carlos · Adrián
+
+**📝 Resumen:** Hemos repartido los casos de uso de las iteraciones 10 (CU08, CU09 y CU10), 11 y 12, y hemos resuelto las decisiones que quedaron pendientes en `DECISIONS.md`.
+
+**✅ Tareas**
+
+- [ ] Crear tres issues por caso de uso con la plantilla *Caso de uso* (padre, servidor y cliente), con disciplinas, permisos y criterios de aceptación, e indicar su número en el acta.
+- [ ] Crear las ramas `feature/CUxx-servidor` y `feature/CUxx-cliente` desde `develop` actualizado.
+- [ ] Implementar el servidor (servicio con `ControlAcceso.exigir`, repositorio en memoria si hace falta, rutas HTTP y registro en `Servidor.java`) y el cliente (servicio HTTP, servicio simulado, validación y pantalla con `setName`).
+- [ ] Hacer los tests (un test por criterio de aceptación y por regla de negocio, permisos con 403, errores 400 y 404) y comprobar que `mvn clean verify` termina en verde con cobertura ≥ 75 %.
+- [ ] Registrar las decisiones nuevas en `DECISIONS.md` con el siguiente número libre, como *(propuesta)* y con `Acta: pendiente`.
+- [ ] Subir el *minor* de la versión de cada módulo modificado en su `pom.xml` (no el raíz) cuando se finaliza una iteración.
+- [ ] Abrir la PR contra `develop` con la plantilla completa (`Closes #`, versión, validación, decisiones y uso de IA), pidiendo revisión a otra persona. Si toca `.github/`, un `pom.xml`, `DECISIONS.md` o `CLAUDE.md`, la aprueban Fernando o Carlos.
+- [ ] Fusionar con el CI en verde y la aprobación de otra persona, y borrar la rama.
+- [ ] Actualizar la wiki: Planificación, Trazabilidad (al menos el número de PR), Uso de IA y, si procede, Diagramas por caso de uso.
+
+| Responsable | Casos de uso (issue) |
+|-------------|:-----------:|
+| Fernando | CU08 (#...), CU09 (#...), CU10 (#...) |
+| Carlos | CU21 (#...), CU30 (#...), CU31 (#...) |
+| Aitana | CU32 (#...), CU43 (#...) |
+| Adrián | CU44 (#...), CU38 (#...) |
+| Natalia | CU39 (#...), CU40 (#...) |
+| Juan | CU41 (#...), CU42 (#...) |
+
+<details>
+<summary><b>⚖️ Decisiones ratificadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
+
+<br>
+
+Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D-048 ya se ratificaron en el [Acta 10](#acta-10).
+
+| ID | Decisión | Acta |
+|:--:|----------|:----:|
+| D-020 | Swing como tecnología del cliente | 10 |
+| D-021 | Validaciones del alta de pacientes | 10 |
+| D-022 | Comunicación HTTP/JSON | 10 |
+| D-023 | Identificación del usuario y roles | 10 |
+| D-024 | Almacenamiento de pacientes | 10 |
+| D-025 | Características de calidad ISO 25010 | 10 |
+| D-026 | Estado inicial de las solicitudes | 10 |
+| D-027 | Tarifa y dedicación | 10 |
+| D-028 | Licencias de IA en el presupuesto | 10 |
+| D-029 | Calendario y liberaciones | 10 |
+| D-030 | Modelado de pruebas de seguimiento | 10 |
+| D-031 | Estados gestionables de las solicitudes | 10 |
+| D-032 | Gestión administrativa de citas | 10 |
+| D-033 | Configuración de horarios del servicio | 10 |
+| D-034 | Políticas de citación | 10 |
+| D-035 | Gestión de agendas propias | 10 |
+| D-036 | Modificación y anulación de solicitudes | 10 |
+| D-037 | Rutas HTTP de solicitudes | 10 |
+| D-038 | Cambio de prioridad | 10 |
+| D-039 | Rutas HTTP de prioridades | 10 |
+| D-040 | Marcar pruebas como realizadas | 10 |
+| D-041 | Registro de incidencias | 10 |
+| D-042 | Gestión de reglas de prioridad | 10 |
+| D-043 | Modelo y almacenamiento de imágenes | 10 |
+| D-044 | Validación, permisos y comunicación de imágenes | 10 |
+| D-045 | Cancelación de citas por el paciente | 10 |
+| D-046 | Cambio de cita por el paciente | 10 |
+| D-047 | Consulta de notificaciones | 10 |
+| D-048 | Retirada del código adelantado | 10 |
+| D-049 | Creación de informes de pacientes | 11 |
+| D-050 | Rutas HTTP de creación de informes | 11 |
+| D-051 | Consulta de informes de pacientes | 11 |
+
+</details>
+
+[⬆️ Volver al resumen](#-resumen)
+
+---
