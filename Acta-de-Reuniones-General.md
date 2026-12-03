@@ -45,7 +45,7 @@
 | Personal administrativo / admisión | Adrián y Aitana |
 | Administradores del sistema | Aitana y Fernando |
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 
@@ -65,7 +65,7 @@
 - [ ] Actualizar la tabla de requisitos definitivos dentro de la wiki.
 - [ ] Hacer el diagrama de casos de uso general con Visual Paradigm, entre todos y de manera incremental.
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 
@@ -90,7 +90,7 @@
 > [!TIP]
 > En la siguiente reunión se organizará la planificación de las iteraciones.
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 
@@ -165,7 +165,7 @@
 > - **D-015:** los textos de los mensajes de error de la interfaz.
 > - **D-018:** el estado inicial de la solicitud y los campos definitivos de `SolicitudPrueba`, que se concretan en la iteración 3.
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 
@@ -180,10 +180,9 @@
 
 **📝 Resumen:** Hemos revisado el diagrama del servidor y hemos añadido a los requisitos los nuevos que tenía el servidor. También hemos replanteado la planificación teniendo en cuenta estos requisitos y los tres modelos de calidad.
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
-
 <a id="acta-6"></a>
 ## 🟫 Acta 6: Revisión de la documentación del trabajo teórico y reparto de casos de uso it2
 
@@ -210,7 +209,7 @@
 | Adrián | CU26 (#102) |
 | Aitana | CU29 (#116) |
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 <a id="acta-7"></a>
@@ -239,7 +238,7 @@
 | Adrián | CU01 (#121) |
 | Aitana | CU02 (#131) |
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 <a id="acta-8"></a>
@@ -285,7 +284,7 @@
 - [ ] Paso 3: implementar los casos en jUnit en la carpeta de test, usando una rama `hotfix`, con cobertura mínima del 80 % (Surefire y Jacoco) y el informe en la wiki del proyecto.
 - [ ] Fecha límite de entrega: 15/12/2026.
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 <a id="acta-9"></a>
@@ -314,7 +313,7 @@
 | Adrián | CU17 (#181), CU18 (#184) |
 | Aitana | CU06 (#208), CU07 (#211) |
 
-[⬆️ Volver al resumen](#-resumen)
+[⬆️ Volver al resumen](#resumen)
 
 ---
 <a id="acta-10"></a>
