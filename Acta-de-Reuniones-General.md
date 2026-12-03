@@ -17,6 +17,7 @@
 | [8](#acta-8) | 23/11/2026 | Reparto de parejas del segundo trabajo de teoría (testing) | Carlos · Secretario | 30 min |
 | [9](#acta-9) | 26/11/2026 | Reparto de casos de uso | Carlos · Secretario | 20 min |
 | [10](#acta-10) | 30/11/2026 | Revisión de la valoración de la profesora y correcciones | Carlos · Secretario | 20 min |
+| [11](#acta-11) | 03/12/2026 | Reparto de casos de uso y resolución de decisiones | Carlos · Secretario | 45 min |
 
 > [!NOTE]
 > Desde el Acta 10, cada reparto de casos de uso indica el número de su issue (por ejemplo, «Fernando · CU03 · #161») y cada acta fija la fecha de la próxima reunión. En las actas anteriores, el número de issue se ha añadido a posteriori y la fecha de la próxima reunión es la de la reunión que de hecho se celebró a continuación.
