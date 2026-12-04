@@ -366,7 +366,7 @@
 - [ ] Implementar el servidor (servicio con `ControlAcceso.exigir`, repositorio en memoria si hace falta, rutas HTTP y registro en `Servidor.java`) y el cliente (servicio HTTP, servicio simulado, validación y pantalla con `setName`).
 - [ ] Hacer los tests (un test por criterio de aceptación y por regla de negocio, permisos con 403, errores 400 y 404) y comprobar que `mvn clean verify` termina en verde con cobertura ≥ 75 %.
 - [ ] Registrar las decisiones nuevas en `DECISIONS.md` con el siguiente número libre, como *(propuesta)* y con `Acta: pendiente`.
-- [ ] Subir el *minor* de la versión de cada módulo modificado en su `pom.xml` (no el raíz) cuando se finaliza una iteración.
+- [ ] Subir el *minor* de la versión de cada módulo modificado en su `pom.xml` (no el raíz) en cada PR que modifica su `src/main`, tomando la siguiente versión a la que haya en `develop` justo antes de fusionar.
 - [ ] Abrir la PR contra `develop` con la plantilla completa (`Closes #`, versión, validación, decisiones y uso de IA), pidiendo revisión a otra persona. Si toca `.github/`, un `pom.xml`, `DECISIONS.md` o `CLAUDE.md`, la aprueban Fernando o Carlos.
 - [ ] Fusionar con el CI en verde y la aprobación de otra persona, y borrar la rama.
 - [ ] Actualizar la wiki: Planificación, Trazabilidad (al menos el número de PR), Uso de IA y, si procede, Diagramas por caso de uso.
