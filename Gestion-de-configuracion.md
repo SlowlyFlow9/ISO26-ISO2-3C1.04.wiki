@@ -109,7 +109,7 @@ Las releases de las iteraciones 1 a 8 se crearon **a posteriori el 30/11/2026**,
 Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto (`0.4.0-SNAPSHOT`), así que **no existió una versión propia por módulo** para los casos de uso siguientes. La PR #220 separó las versiones: `servidor` y `cliente` valen `0.4.0` cada uno y suben un *minor* con cada caso de uso fusionado.
 
 <details>
-<summary>Casos de uso fusionados desde la release v0.3.0</summary>
+<summary>Casos de uso fusionados desde la release v0.3.0 (actualizado el 04/12/2026)</summary>
 
 | Fecha de merge | Caso de uso | Módulo | PR | Autor/a | Versión del módulo al fusionar |
 |---|---|---|---|---|---|
@@ -153,6 +153,23 @@ Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto
 | 30/11/2026 | CU18 | servidor | #189 | Adriaan967 | 0.4.0-SNAPSHOT (compartida) |
 | 30/11/2026 | CU04 | servidor | #167 | SlowlyFlow9 | 0.4.0-SNAPSHOT (compartida) |
 | 30/11/2026 | CU03 | servidor | #173 | SlowlyFlow9 | 0.4.0-SNAPSHOT (compartida) |
+| 30/11/2026 | CU15 | cliente | #225 | NataliaLopez27 | 0.5.0 (compartida con #226) |
+| 30/11/2026 | CU14 (pruebas) | cliente | #226 | JuanMoraga9 | 0.5.0 (compartida con #225) |
+| 30/11/2026 | CU26 (pruebas) | cliente | #227 | Adriaan967 | 0.6.0 |
+| 30/11/2026 | CU15 | servidor | #229 | NataliaLopez27 | 0.5.0 |
+| 30/11/2026 | CU34 (pruebas) | cliente | #228 | Adriaan967 | 0.7.0 |
+| 02/12/2026 | CU16 | servidor | #235 | NataliaLopez27 | 0.6.0 |
+| 02/12/2026 | CU16 | cliente | #234 | NataliaLopez27 | 0.8.0 |
+| 04/12/2026 | CU38 | servidor | #246 | Adriaan967 | 0.7.0 |
+| 04/12/2026 | CU38 | cliente | #247 | Adriaan967 | 0.9.0 |
+| 04/12/2026 | CU44 | servidor | #248 | Adriaan967 | 0.8.0 |
+| 04/12/2026 | CU44 | cliente | #249 | Adriaan967 | 0.10.0 (compartida con #254) |
+| 04/12/2026 | CU08 | cliente | #254 | SlowlyFlow9 | 0.10.0 (compartida con #249) |
+| 04/12/2026 | CU08 | servidor | #253 | SlowlyFlow9 | 0.9.0 |
+| 04/12/2026 | CU09 | servidor | #258 | SlowlyFlow9 | 0.10.0 |
+| 04/12/2026 | CU09 | cliente | #260 | SlowlyFlow9 | 0.11.0 |
+
+**Versiones compartidas.** Dos PR que suben la misma versión y se fusionan casi a la vez dejan el módulo con una sola versión para los dos cambios: le pasó al cliente con #225 y #226 (`0.5.0`, 30/11) y con #249 y #254 (`0.10.0`, 04/12, CU44 y CU08). No se ha corregido a posteriori porque el código de `develop` es correcto y la siguiente PR ya sube a la versión libre (#260, cliente `0.11.0`). Para evitarlo, quien fusiona en segundo lugar debe actualizar su rama con `develop` y subir a la siguiente versión antes de fusionar.
 
 </details>
 
