@@ -373,7 +373,7 @@
 
 | Responsable | Casos de uso (issue) |
 |-------------|:-----------:|
-| Fernando | CU08 (#...), CU09 (#...), CU10 (#...) |
+| Fernando | CU08 (#250), CU09 (#255), CU10 (#261) |
 | Carlos | CU21 (#...), CU30 (#...), CU31 (#...) |
 | Aitana | CU32 (#...), CU43 (#...) |
 | Adrián | CU44 (#241), CU38 (#240) |
