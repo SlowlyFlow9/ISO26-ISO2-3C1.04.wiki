@@ -80,8 +80,9 @@ Las releases de las iteraciones 1 a 8 se crearon **a posteriori el 30/11/2026**,
 | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) | It6 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori; comparte commit con v0.7.0 y v0.8.0 |
 | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) | It7 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
 | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) | It8 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
-| [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | 02/12/2026 | [`fb5d654`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/fb5d654) | Es la marcada como *Latest* |
-| v0.10.0 a v0.14.0 | It10 a It14 | Previstas del 07/12 al 12/12/2026 | | Se crean al cerrar cada iteración |
+| [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | 02/12/2026 | [`fb5d654`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/fb5d654) | |
+| [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) | It10 | 04/12/2026 | [`3a02816`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3a02816) | Es la marcada como *Latest*. Incluye también CU38 (It12) y CU44 (It11), fusionados durante la It10 |
+| v0.11.0 a v0.14.0 | It11 a It14 | Previstas del 09/12 al 12/12/2026 | | Se crean al cerrar cada iteración |
 | v1.0.0 | ItN | Prevista, 15/12/2026 | | Entrega del producto final |
 
 ### Procedimiento de release
