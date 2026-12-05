@@ -24,9 +24,3 @@
 | 1 | Adrián y Aitana | Fernando y Carlos | Natalia y Juan |
 | 2 | Natalia y Juan | Adrián y Aitana | Fernando y Carlos |
 | 3 | Fernando y Carlos | Natalia y Juan | Adrián y Aitana |
-
-## 📄 Documentos de casos de prueba (Paso 2)
-
-- Problema 1: pendiente
-- Problema 2: pendiente
-- Problema 3: pendiente
