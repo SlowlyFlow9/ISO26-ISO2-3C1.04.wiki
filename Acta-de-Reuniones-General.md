@@ -465,12 +465,14 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 
 <br>
 
-Se ratifican las decisiones **D-0xx a D-063**. Las D-020 a D-051 ya se ratificaron en las actas [10](#acta-10) y [11](#acta-11).
+Se ratifican las decisiones **D-057 a D-063**. Las D-020 a D-051 ya se ratificaron en las actas [10](#acta-10) y [11](#acta-11).
 
 | ID | Decisión | Acta |
 |:--:|----------|:----:|
-| D-0xx | [título] | 12 |
-| D-0xx | [título] | 12 |
+| D-057 | Encuesta de satisfacción del paciente | 12 |
+| D-058 | Rutas HTTP de las encuestas de satisfacción | 12 |
+| D-059 | Consulta de las pruebas de seguimiento por el paciente | 12 |
+| D-060 | Revisiones periódicas del paciente | 12 |
 | D-061 | Consulta de estadísticas de solicitudes del médico | 12 |
 | D-062 | Generación de informes de ocupación de agendas | 12 |
 | D-063 | Generación de informes de tiempos de espera | 12 |
