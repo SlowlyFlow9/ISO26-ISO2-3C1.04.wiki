@@ -72,5 +72,37 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 
 ## Aitana Macías
 
+### Qué he hecho
+
+| Área | Trabajo |
+|---|---|
+| Casos de uso (servidor y cliente) | CU02, CU06, CU07, CU11, CU29, CU32 y CU43 |
+| Casos de uso (solo servidor) | CU47 |
+| Análisis y diseño | Participación en la elaboración de los diagramas de casos de uso y definición de los requisitos, contratos e interfaces de los casos asignados |
+| Pruebas | Desarrollo de pruebas unitarias, de integración y de interfaces gráficas. Mejora de la cobertura del CU11 ([#115](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/115)) y del CU29 ([#236](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/236)) |
+| Decisiones y documentación | Elaboración y actualización de decisiones en `DECISIONS.md`, especialmente las relativas al estado inicial de las solicitudes, los informes de cancelaciones y la sincronización con el Sistema de admisión ([#78](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/78), [#304](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/304) y [#331](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/331)) |
+| Gestión de configuración | Creación de ramas e issues, elaboración de PR, resolución de conflictos y revisión de las comprobaciones del CI |
+
+### Qué ha ido bien
+
+- La separación de los casos de uso en servidor y cliente ha facilitado la implementación, la realización de pruebas y la integración del código con el trabajo de mis compañeros.
+- El uso de Maven, JUnit y JaCoCo me ha permitido comprobar el funcionamiento de los casos de uso y detectar errores antes de integrar los cambios.
+- La reutilización de clases, servicios y repositorios existentes ha facilitado el desarrollo de los casos de uso de las últimas iteraciones.
+- He mejorado mi manejo de Git y GitHub a lo largo del proyecto, especialmente en la gestión de ramas, pull requests y resolución de conflictos.
+
+### Qué ha ido mal
+
+- Al principio tuve dificultades con Git y la configuración del entorno de desarrollo, lo que hizo que algunas tareas requirieran más tiempo del que tenía previsto.
+- La modificación simultánea de archivos compartidos, como `Servidor.java`, `DECISIONS.md` y los `pom.xml`, provocó conflictos que hubo que resolver antes de integrar los cambios.
+- En algunos casos fue necesario ampliar las pruebas después de la implementación inicial para mejorar la cobertura del código.
+- Algunas decisiones y tareas de documentación quedaron pendientes de actualizar mientras avanzaba el desarrollo.
+
+### Qué cambiaría
+
+- Definiría los contratos entre cliente y servidor antes de comenzar la implementación para evitar modificaciones posteriores.
+- Desarrollaría las pruebas de forma paralela al código, en lugar de dejar parte de ellas para el final.
+- Actualizaría las ramas con mayor frecuencia para reducir los conflictos de integración.
+- Mantendría la documentación y las decisiones actualizadas al finalizar cada caso de uso, sin acumular trabajo para las últimas iteraciones.
+
 ## Adrián Gutiérrez
 
