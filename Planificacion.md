@@ -35,7 +35,7 @@ Estado a 10/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 
 **Notas**
 
-- **CU15 a CU21:** se implementaron por adelantado el 06 y 07/11, y ese código se retiró el 09/11 (PR #84, decisión D-048). Las fechas de CU17 a CU20 corresponden a su nueva implementación, tras el Acta 9. CU15 y CU16 están asignados a Natalia y aún no tienen rama ni issue.
+- **CU15 a CU21:** se implementaron por adelantado el 06 y 07/11, y ese código se retiró el 09/11 (PR #84, decisión D-048). Las fechas de CU15 a CU20 corresponden a su nueva implementación, tras el Acta 9 (CU15 y CU16: PR #225, #229, #234 y #235).
 - **It10:** CU05, CU06 y CU07 se asignaron en el Acta 9, y CU08, CU09 y CU10 en el Acta 11 (Fernando). Cerrada el 04/12 con la etiqueta v0.10.0.
 - **It11 e It12:** se desarrollaron en paralelo y se cerraron el 10/12 con las etiquetas v0.11.0 y v0.12.0, por eso comparten las versiones de módulo.
 
