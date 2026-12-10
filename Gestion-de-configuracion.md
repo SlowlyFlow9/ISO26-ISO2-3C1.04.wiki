@@ -81,8 +81,10 @@ Las releases de las iteraciones 1 a 8 se crearon **a posteriori el 30/11/2026**,
 | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) | It7 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
 | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) | It8 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
 | [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | 02/12/2026 | [`fb5d654`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/fb5d654) | |
-| [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) | It10 | 04/12/2026 | [`3a02816`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3a02816) | Es la marcada como *Latest*. Incluye también CU38 (It12) y CU44 (It11), fusionados durante la It10 |
-| v0.11.0 a v0.14.0 | It11 a It14 | Previstas del 09/12 al 12/12/2026 | | Se crean al cerrar cada iteración |
+| [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) | It10 | 04/12/2026 | [`3a02816`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3a02816) | Incluye también CU38 (It12) y CU44 (It11), fusionados durante la It10 |
+| [v0.11.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.11.0) | It11 | 10/12/2026 | [`1f8b330`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/1f8b330) | CU44 ya estaba en v0.10.0. Incluye también casos de la It12 fusionados en paralelo (CU39, CU41, CU42 y el servidor de CU40) |
+| [v0.12.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.12.0) | It12 | 10/12/2026 | [`e1efbc1`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/e1efbc1) | Es la marcada como *Latest* |
+| v0.13.0 y v0.14.0 | It13 e It14 | Previstas para el 11 y el 12/12/2026 | | Se crean al cerrar cada iteración |
 | v1.0.0 | ItN | Prevista, 15/12/2026 | | Entrega del producto final |
 
 ### Procedimiento de release
@@ -171,8 +173,26 @@ Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto
 | 04/12/2026 | CU09 | cliente | #260 | SlowlyFlow9 | 0.11.0 |
 | 04/12/2026 | CU10 | servidor | #264 | SlowlyFlow9 | 0.11.0 |
 | 04/12/2026 | CU10 | cliente | #265 | SlowlyFlow9 | 0.12.0 |
+| 05/12/2026 | CU21 | servidor | #275 | CarlosLM11 | 0.12.0 |
+| 05/12/2026 | CU21 | cliente | #276 | CarlosLM11 | 0.13.0 |
+| 05/12/2026 | CU30 | servidor | #277 | CarlosLM11 | 0.13.0 |
+| 05/12/2026 | CU30 | cliente | #278 | CarlosLM11 | 0.14.0 |
+| 05/12/2026 | CU31 | servidor | #279 | CarlosLM11 | 0.14.0 |
+| 05/12/2026 | CU31 | cliente | #280 | CarlosLM11 | 0.15.0 |
+| 07/12/2026 | CU41 | servidor | #284 | JuanMoraga9 | 0.15.0 |
+| 07/12/2026 | CU41 | cliente | #285 | JuanMoraga9 | 0.16.0 |
+| 07/12/2026 | CU42 | servidor | #289 | JuanMoraga9 | 0.16.0 |
+| 07/12/2026 | CU42 | cliente | #290 | JuanMoraga9 | 0.17.0 |
+| 09/12/2026 | CU39 | cliente | #301 | NataliaLopez27 | 0.18.0 (compartida con #305) |
+| 09/12/2026 | CU32 | cliente | #305 | aitanamacias11 | 0.18.0 (compartida con #301) |
+| 09/12/2026 | CU39 | servidor | #302 | NataliaLopez27 | 0.17.0 (compartida con #303) |
+| 09/12/2026 | CU32 | servidor | #303 | aitanamacias11 | 0.17.0 (compartida con #302) |
+| 10/12/2026 | CU43 | cliente | #307 | aitanamacias11 | 0.19.0 (compartida con #311) |
+| 10/12/2026 | CU40 | servidor | #312 | NataliaLopez27 | 0.18.0 (compartida con #306) |
+| 10/12/2026 | CU43 | servidor | #306 | aitanamacias11 | 0.18.0 (compartida con #312) |
+| 10/12/2026 | CU40 | cliente | #311 | NataliaLopez27 | 0.19.0 (compartida con #307) |
 
-**Versiones compartidas.** Dos PR que suben la misma versión y se fusionan casi a la vez dejan el módulo con una sola versión para los dos cambios: le pasó al cliente con #225 y #226 (`0.5.0`, 30/11) y con #249 y #254 (`0.10.0`, 04/12, CU44 y CU08). No se ha corregido a posteriori porque el código de `develop` es correcto y la siguiente PR ya sube a la versión libre (#260, cliente `0.11.0`). Para evitarlo, quien fusiona en segundo lugar debe actualizar su rama con `develop` y subir a la siguiente versión antes de fusionar.
+**Versiones compartidas.** Dos PR que suben la misma versión y se fusionan casi a la vez dejan el módulo con una sola versión para los dos cambios: le pasó al cliente con #225 y #226 (`0.5.0`, 30/11) y con #249 y #254 (`0.10.0`, 04/12, CU44 y CU08). Volvió a pasar el 09 y el 10/12 con #301 y #305 (cliente `0.18.0`), #302 y #303 (servidor `0.17.0`), #312 y #306 (servidor `0.18.0`) y #307 y #311 (cliente `0.19.0`). No se ha corregido a posteriori porque el código de `develop` es correcto y la siguiente PR ya sube a la versión libre (#260, cliente `0.11.0`). Para evitarlo, quien fusiona en segundo lugar debe actualizar su rama con `develop` y subir a la siguiente versión antes de fusionar.
 
 </details>
 
