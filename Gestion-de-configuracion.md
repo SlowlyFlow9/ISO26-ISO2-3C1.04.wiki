@@ -2,7 +2,7 @@
 
 Cómo se controlan los cambios del proyecto: qué se versiona, quién aprueba cada cambio, cómo se numeran las versiones y cómo se publica una release.
 
-Generada el 30/11/2026 (commit `3aadb8e`).
+Generada el 30/11/2026 (commit `3aadb8e`). Versionado y releases actualizados el 10/12/2026 ([D-071](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md)).
 
 ## 1. Elementos de configuración
 
@@ -48,71 +48,78 @@ El workflow `.github/workflows/ci.yml` se ejecuta en cada PR hacia `develop` o `
 | Job | Qué hace | ¿Bloquea la fusión? |
 |---|---|---|
 | `build` | Compila y ejecuta `mvn clean verify` con pantalla virtual; falla si una prueba falla o si la cobertura de líneas baja del 75 % | Sí |
-| `version-del-modulo` | Avisa si la PR modifica `src/main` de un módulo sin subir su versión | No: solo avisa |
+| `version-del-modulo` | Avisa si en una PR a `develop` algún `pom.xml` no lleva `-SNAPSHOT`, o si en una PR a `main` alguno lo lleva | No: solo avisa |
 
 ## 5. Versiones
 
 Usamos versionado semántico (`x.y.z`).
 
-- **Cada módulo tiene su propia versión** en su `pom.xml`. Toda PR de un caso de uso que modifica el código de un módulo sube el *minor* de la versión de ese módulo (`0.4.0` pasa a `0.5.0`). La versión que queda al fusionar se anota en la tabla de iteraciones de [Planificación](Planificacion).
-- **El proyecto** tiene la versión del `pom.xml` raíz, que solo cambia en las releases que pasan por `main` (`v0.3.0` y `v1.0.0`). Las releases de iteración (`v0.N.0`) son etiquetas y no lo cambian.
+- **El proyecto** tiene la versión del `pom.xml` raíz: `0.N.0`, donde N es el número de la iteración.
+- **Cada módulo** (`servidor` y `cliente`) tiene su propia versión en su `pom.xml`.
+- **En `develop` las tres versiones llevan `-SNAPSHOT`.** Solo se quita en la release, y en `main` no hay ningún `-SNAPSHOT`.
+- **Las versiones suben una vez por iteración**, no en cada PR. Las PR de casos de uso no tocan los `pom.xml`.
 
 ### Versiones actuales
 
-| Elemento | Versión |
-|---|---|
-| Proyecto (`pom.xml` raíz) | 0.4.0-SNAPSHOT |
-| `servidor` | 0.6.0 |
-| `cliente` | 0.8.0 |
+| Elemento | En `develop` (It13) | En `main` (última release) |
+|---|---|---|
+| Proyecto (`pom.xml` raíz) | 0.13.0-SNAPSHOT | 0.3.0 |
+| `servidor` | 0.21.0-SNAPSHOT | 0.3.0 |
+| `cliente` | 0.20.0-SNAPSHOT | 0.3.0 |
+
 ### Releases
 
-Cada iteración se cierra con una release `v0.N.0` (N es el número de la iteración) y la entrega final es `v1.0.0`. Cada release es una etiqueta de Git y una [release de GitHub](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases) con la lista de PR que incluye.
+Una **release** es una versión cerrada que pasa por `main`: etiqueta `vx.y.z` sobre `main` y [release de GitHub](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases) que indica la versión de `servidor` y de `cliente`.
 
-Las releases de las iteraciones 1 a 8 se crearon **a posteriori el 30/11/2026**, sobre el último commit de `develop` de cada iteración (fecha de «Fin real» de [Planificación](Planificacion)). Como varias iteraciones acabaron el mismo día, comparten commit.
+| Release | Iteración | Fecha | `servidor` | `cliente` |
+|---|:--:|:--:|:--:|:--:|
+| [v0.3.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.3.0) | Línea base de la arquitectura | 18/11/2026 | 0.3.0 | 0.3.0 |
+| v0.13.0 | It13 | Prevista, 11/12/2026 | 0.21.0 | 0.20.0 |
+| v0.14.0 | It14 | Prevista, 12/12/2026 | 0.22.0 | 0.21.0 |
+| v1.0.0 | ItN | Prevista, 15/12/2026 | | |
 
-| Release | Iteración | Fecha del commit | Commit | Nota |
-|---|:--:|:--:|:--:|---|
-| [v0.1.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.1.0) | It1 | 18/11/2026 | [`cd3eb10`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/cd3eb10) | A posteriori; comparte commit con v0.2.0 |
-| [v0.2.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.2.0) | It2 | 18/11/2026 | [`cd3eb10`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/cd3eb10) | A posteriori; comparte commit con v0.1.0 |
-| [v0.3.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.3.0) | It3 | 18/11/2026 | [`c0a69f0`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/c0a69f0) | Línea base de la arquitectura; se publicó el 18/11, antes de cerrar la It3 (21/11) |
-| [v0.4.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.4.0) | It4 | 27/11/2026 | [`d37093b`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/d37093b) | A posteriori |
-| [v0.5.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.5.0) | It5 | 24/11/2026 | [`5bbd131`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/5bbd131) | A posteriori; la It5 acabó antes que la It4, por eso su commit es anterior al de v0.4.0 |
-| [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) | It6 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori; comparte commit con v0.7.0 y v0.8.0 |
-| [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) | It7 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
-| [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) | It8 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | A posteriori |
-| [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | 02/12/2026 | [`fb5d654`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/fb5d654) | |
-| [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) | It10 | 04/12/2026 | [`3a02816`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3a02816) | Incluye también CU38 (It12) y CU44 (It11), fusionados durante la It10 |
-| [v0.11.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.11.0) | It11 | 10/12/2026 | [`1f8b330`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/1f8b330) | CU44 ya estaba en v0.10.0. Incluye también casos de la It12 fusionados en paralelo (CU39, CU41, CU42 y el servidor de CU40) |
-| [v0.12.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.12.0) | It12 | 10/12/2026 | [`e1efbc1`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/e1efbc1) | Es la marcada como *Latest* |
-| v0.13.0 y v0.14.0 | It13 e It14 | Previstas para el 11 y el 12/12/2026 | | Se crean al cerrar cada iteración |
-| v1.0.0 | ItN | Prevista, 15/12/2026 | | Entrega del producto final |
+### Marcas de iteración (no son releases)
+
+Las etiquetas siguientes se pusieron **sobre `develop`**, no pasaron por `main` y por tanto **no son releases**: solo marcan el commit en el que se cerró cada iteración. Se conservan, y no se ponen más etiquetas en `develop`. En GitHub figuran en la pestaña *Releases* porque se publicaron así antes de este cambio.
+
+Las de las iteraciones 1 a 8 se crearon a posteriori el 30/11/2026, sobre el último commit de `develop` de cada iteración (fecha de «Fin real» de [Planificación](Planificacion)). El commit de la `v0.1.0` y la `v0.2.0` ya es posterior a la vuelta de la release `v0.3.0` a `develop`, por eso sus `pom.xml` dicen `0.4.0-SNAPSHOT` y en Planificación esas iteraciones figuran con la `0.3.0`.
+
+| Etiqueta | Iteración | Fecha del commit | Commit | `servidor` | `cliente` | Nota |
+|---|:--:|:--:|:--:|:--:|:--:|---|
+| [v0.1.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.1.0) | It1 | 18/11/2026 | [`cd3eb10`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/cd3eb10) | 0.4.0-SNAPSHOT | 0.4.0-SNAPSHOT | A posteriori; comparte commit con v0.2.0 |
+| [v0.2.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.2.0) | It2 | 18/11/2026 | [`cd3eb10`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/cd3eb10) | 0.4.0-SNAPSHOT | 0.4.0-SNAPSHOT | A posteriori; comparte commit con v0.1.0 |
+| [v0.4.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.4.0) | It4 | 27/11/2026 | [`d37093b`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/d37093b) | 0.4.0-SNAPSHOT | 0.4.0-SNAPSHOT | A posteriori |
+| [v0.5.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.5.0) | It5 | 24/11/2026 | [`5bbd131`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/5bbd131) | 0.4.0-SNAPSHOT | 0.4.0-SNAPSHOT | A posteriori; la It5 acabó antes que la It4, por eso su commit es anterior al de v0.4.0 |
+| [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) | It6 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | 0.4.0 | 0.4.0 | A posteriori; comparte commit con v0.7.0 y v0.8.0 |
+| [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) | It7 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | 0.4.0 | 0.4.0 | A posteriori |
+| [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) | It8 | 30/11/2026 | [`3aadb8e`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3aadb8e) | 0.4.0 | 0.4.0 | A posteriori |
+| [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) | It9 | 02/12/2026 | [`fb5d654`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/fb5d654) | 0.6.0 | 0.8.0 |  |
+| [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) | It10 | 04/12/2026 | [`3a02816`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/3a02816) | 0.11.0 | 0.12.0 | Incluye también CU38 (It12) y CU44 (It11), fusionados durante la It10 |
+| [v0.11.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.11.0) | It11 | 10/12/2026 | [`1f8b330`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/1f8b330) | 0.18.0 | 0.19.0 | CU44 ya estaba en v0.10.0. Incluye también casos de la It12 fusionados en paralelo (CU39, CU41, CU42 y el servidor de CU40) |
+| [v0.12.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.12.0) | It12 | 10/12/2026 | [`e1efbc1`](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/commit/e1efbc1) | 0.18.0 | 0.19.0 |  |
 
 ### Procedimiento de release
 
-**A. Release de iteración (`v0.N.0`)**
+Se hace al cerrar cada iteración, desde la It13, y también para la entrega (`v1.0.0`). La prepara el coordinador o el secretario.
 
-1. **Cuándo:** cuando todos los casos de uso de la iteración están fusionados en `develop` y el CI está en verde. Si falta alguno, la iteración se cierra con lo hecho: los casos de uso que faltan pasan a la siguiente y se anota en la release y en «Fin real» de [Planificación](Planificacion).
-2. Con `develop` actualizado, comprobar `mvn clean verify`.
-3. Etiquetar el commit de cierre: `git tag -a v0.N.0 -m "Iteración N"` y `git push origin v0.N.0`.
-4. Crear la release en GitHub: `gh release create v0.N.0 --title "v0.N.0: iteración N" --verify-tag --generate-notes --notes-start-tag <release anterior>`. La última creada se marca como *Latest*.
-5. Anotarla en la tabla de [Planificación](Planificacion) y en la de arriba.
-6. **Quién:** el coordinador o el secretario (propuesta, a confirmar en el Acta 10). Una etiqueta no pasa por PR ni por el CI, por eso la comprobación del paso 2 es obligatoria.
-7. Estas releases **no cambian los `pom.xml`**: la versión de cada módulo sigue subiendo con sus PR de casos de uso.
-
-**B. Release final a `main` (`v1.0.0`)**
-
-1. Crear `release/x.y.z` desde `develop`.
-2. Subir la versión del proyecto, en la raíz: `mvn versions:set -DnewVersion=x.y.z -DgenerateBackupPoms=false`. Actualiza el `pom.xml` raíz y la referencia al padre de los módulos, y **deja intactas las versiones de los módulos**.
-3. Abrir una PR de `release/x.y.z` a `main`; necesita el CI en verde y la aprobación de otra persona.
-4. Crear la etiqueta `vx.y.z` sobre `main` y su release en GitHub.
-5. Volver a `develop` mediante una PR que pase el proyecto a la siguiente versión `-SNAPSHOT`.
+1. **Cuándo:** cuando los casos de uso de la iteración están fusionados en `develop` y el CI está en verde. Si falta alguno, la iteración se cierra con lo hecho y se anota en la release y en [Planificación](Planificacion).
+2. Crear la rama `release/0.N.0` desde `develop`.
+3. En la raíz, `mvn versions:set -DnewVersion=0.N.0 -DgenerateBackupPoms=false` (cambia el `pom.xml` raíz y la referencia al padre de los módulos) y quitar `-SNAPSHOT` a mano a la versión de `servidor` y de `cliente`.
+4. Comprobar `mvn clean verify`.
+5. Abrir la PR a `main`; necesita el CI en verde y la aprobación de otra persona.
+6. Poner la etiqueta **sobre `main`** (`git tag -a v0.N.0 -m "v0.N.0"` y `git push origin v0.N.0`) y crear la release en GitHub, indicando en la descripción la versión de `servidor` y la de `cliente`.
+7. Abrir la PR de vuelta a `develop`.
+8. En una rama `chore/` con su PR, pasar `develop` a `0.(N+1).0-SNAPSHOT` y cada módulo a su siguiente versión `-SNAPSHOT`.
+9. Anotar la release en la tabla de arriba y en [Planificación](Planificacion).
 
 ### Historial de versiones por caso de uso
+
+Hasta el 10/12/2026 la versión del módulo subía en cada PR; desde [D-071](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md) sube una vez por iteración, así que este historial termina en la PR #319.
 
 Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto (`0.4.0-SNAPSHOT`), así que **no existió una versión propia por módulo** para los casos de uso siguientes. La PR #220 separó las versiones: `servidor` y `cliente` valen `0.4.0` cada uno y suben un *minor* con cada caso de uso fusionado.
 
 <details>
-<summary>Casos de uso fusionados desde la release v0.3.0 (actualizado el 04/12/2026)</summary>
+<summary>Casos de uso fusionados desde la release v0.3.0 (actualizado el 10/12/2026)</summary>
 
 | Fecha de merge | Caso de uso | Módulo | PR | Autor/a | Versión del módulo al fusionar |
 |---|---|---|---|---|---|
@@ -194,7 +201,7 @@ Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto
 | 10/12/2026 | CU48 | servidor | #316 | Adriaan967 | 0.19.0 |
 | 10/12/2026 | CU45 | servidor | #319 | SlowlyFlow9 | 0.20.0 |
 
-**Versiones compartidas.** Dos PR que suben la misma versión y se fusionan casi a la vez dejan el módulo con una sola versión para los dos cambios: le pasó al cliente con #225 y #226 (`0.5.0`, 30/11) y con #249 y #254 (`0.10.0`, 04/12, CU44 y CU08). Volvió a pasar el 09 y el 10/12 con #301 y #305 (cliente `0.18.0`), #302 y #303 (servidor `0.17.0`), #312 y #306 (servidor `0.18.0`) y #307 y #311 (cliente `0.19.0`). No se ha corregido a posteriori porque el código de `develop` es correcto y la siguiente PR ya sube a la versión libre (#260, cliente `0.11.0`). Para evitarlo, quien fusiona en segundo lugar debe actualizar su rama con `develop` y subir a la siguiente versión antes de fusionar.
+**Versiones compartidas.** Dos PR que suben la misma versión y se fusionan casi a la vez dejan el módulo con una sola versión para los dos cambios: le pasó al cliente con #225 y #226 (`0.5.0`, 30/11) y con #249 y #254 (`0.10.0`, 04/12, CU44 y CU08). Volvió a pasar el 09 y el 10/12 con #301 y #305 (cliente `0.18.0`), #302 y #303 (servidor `0.17.0`), #312 y #306 (servidor `0.18.0`) y #307 y #311 (cliente `0.19.0`). No se corrigió a posteriori porque el código de `develop` era correcto. Subir las versiones una vez por iteración evita que vuelva a pasar.
 
 </details>
 

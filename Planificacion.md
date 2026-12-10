@@ -1,27 +1,27 @@
 ## Seguimiento de las iteraciones
 
-Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo, las iteraciones 4 a 8 se solapan entre el 16/11 y el 30/11), porque los casos de uso se han repartido por reuniones y no iteración a iteración.
+Estado a 10/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo, las iteraciones 4 a 8 se solapan entre el 16/11 y el 30/11), porque los casos de uso se han repartido por reuniones y no iteración a iteración.
 
-| Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Release |
+| Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Etiqueta o release |
 |:--:|---|:--:|:--:|:--:|---|:--:|
 | It1 | CU22, CU23, CU24 | 27/10 | 29/10 | 18/11 | 0.3.0 (compartida) | [v0.1.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.1.0) |
 | It2 | CU33, CU34 | 26/10 | 29/10 | 18/11 | 0.3.0 (compartida) | [v0.2.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.2.0) |
 | It3 | CU11, CU12, CU13 | 05/11 | 19/11 | 21/11 | 0.3.0 (compartida) | [v0.3.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.3.0) |
 | It4 | CU35, CU14, CU26, CU29 | 16/11 | 19/11 | 27/11 | 0.4.0-SNAPSHOT (compartida) | [v0.4.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.4.0) |
 | It5 | CU25, CU36 | 21/11 | 26/11 | 24/11 | 0.4.0-SNAPSHOT (compartida) | [v0.5.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.5.0) |
-| It6 | CU27, CU28, CU37 | 23/11 | 03/12 | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) |
-| It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) |
-| It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 | 30/11 | 0.4.0-SNAPSHOT (compartida) | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) |
+| It6 | CU27, CU28, CU37 | 23/11 | 03/12 | 30/11 | servidor 0.4.0, cliente 0.4.0 | [v0.6.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.6.0) |
+| It7 | CU01, CU02, CU03, CU04 | 19/11 | 03/12 | 30/11 | servidor 0.4.0, cliente 0.4.0 | [v0.7.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.7.0) |
+| It8 | CU19, CU20, CU17, CU18 | 27/11 | 03/12 | 30/11 | servidor 0.4.0, cliente 0.4.0 | [v0.8.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.8.0) |
 | It9 | CU15, CU16 | 29/11 | 03/12 | 02/12 | servidor 0.6.0, cliente 0.8.0 | [v0.9.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.9.0) |
 | It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 | 04/12 | servidor 0.11.0, cliente 0.12.0 | [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) |
 | It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 | 10/12 | servidor 0.18.0, cliente 0.19.0 | [v0.11.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.11.0) |
 | It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 | 10/12 | servidor 0.18.0, cliente 0.19.0 | [v0.12.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.12.0) |
-| It13 | CU45, CU46, CU47, CU48 | — | 11/12 | — | — | v0.13.0 (prevista) |
-| It14 | CU49, CU50 | — | 12/12 | — | — | v0.14.0 (prevista) |
+| It13 | CU45, CU46, CU47, CU48 | — | 11/12 | — | servidor 0.21.0-SNAPSHOT, cliente 0.20.0-SNAPSHOT | v0.13.0 (prevista) |
+| It14 | CU49, CU50 | — | 12/12 | — | servidor 0.22.0, cliente 0.21.0 (previstas) | v0.14.0 (prevista) |
 | ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 | — | — | — |
 | ItN | Integración, despliegue y manual | — | 15/12 | — | — | v1.0.0 (prevista) |
 
-**Releases de las iteraciones 1 a 8:** se crearon a posteriori el 30/11/2026 sobre el último commit de `develop` de cada iteración (`v0.3.0` se hizo el 18/11). Las iteraciones 6, 7 y 8 acabaron el 30/11 y comparten commit; las 1 a 3, la línea base de `v0.3.0`.
+**Etiquetas `v0.1.0` a `v0.12.0`:** salvo la `v0.3.0`, que pasó por `main`, están sobre `develop` y son **marcas de iteración, no releases**. Las de la It1 a la It8 se pusieron a posteriori el 30/11/2026. Desde la It13 cada iteración se cierra con una release por `main` ([Gestión de configuración](Gestion-de-configuracion)).
 
 **Cómo se lee la tabla**
 
@@ -30,14 +30,14 @@ Estado a 30/11/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
   - Las de la It1 a la It9 están reconstruidas a posteriori, porque en su momento no se anotó: es la fecha de la reunión siguiente a aquella en la que se repartieron los casos de uso (columna «Próxima» de las actas). Para los casos de uso repartidos en el Acta 9, es la del Acta 10 (03/12).
   - Las de la It10 en adelante son una propuesta, a confirmar en el Acta 10: un día laborable por iteración, como indica el plan, hasta la entrega del 15/12/2026. Desde el Acta 10, el fin previsto de cada iteración se fija al abrirla.
 - **Fin real:** día en que se fusiona el último PR de la iteración, incluidos los PR de pruebas de sus casos de uso. Queda vacío mientras la iteración no está completa.
-- **Versión del módulo:** la que queda en el `pom.xml` al terminar. Hasta el 30/11 servidor y cliente compartían la misma versión. Desde la PR #220 (30/11) cada módulo tiene la suya (`servidor 0.4.0`, `cliente 0.4.0`) y sube un *minor* con cada caso de uso fusionado. «(compartida)» significa que, en esa iteración, `servidor` y `cliente` no tenían versión propia y usaban la del proyecto (`pom.xml` raíz).
-- **Release:** una por iteración, `v0.N.0` (N es el número de la iteración), con enlace a su release de GitHub. Las de la It1 a la It8 se crearon a posteriori el 30/11; las demás se crean al cerrar cada iteración y hasta entonces figuran como «prevista». La `v0.3.0` se publicó el 18/11 como línea base de la arquitectura y algunas pruebas de la It3 (PR #115) se fusionaron después. Procedimiento y tabla completa en [Gestión de configuración](Gestion-de-configuracion).
+- **Versión del módulo:** la que había en los `pom.xml` al cerrar la iteración. Hasta el 30/11 servidor y cliente compartían versión («compartida»); desde la PR #220 cada módulo tiene la suya y subía en cada caso de uso, y desde el 10/12 sube una vez por iteración y en `develop` lleva `-SNAPSHOT`.
+- **Etiqueta o release:** hasta la It12, la etiqueta `v0.N.0` que marca el cierre sobre `develop` (la `v0.3.0` sí es una release). Desde la It13, la release `v0.N.0` publicada en `main`.
 
 **Notas**
 
 - **CU15 a CU21:** se implementaron por adelantado el 06 y 07/11, y ese código se retiró el 09/11 (PR #84, decisión D-048). Las fechas de CU17 a CU20 corresponden a su nueva implementación, tras el Acta 9. CU15 y CU16 están asignados a Natalia y aún no tienen rama ni issue.
-- **It10:** CU05, CU06 y CU07 se asignaron en el Acta 9, y CU08, CU09 y CU10 en el Acta 11 (Fernando). Cerrada el 04/12 con la release v0.10.0.
-- **It11 e It12:** se desarrollaron en paralelo y se cerraron el 10/12 con las releases v0.11.0 y v0.12.0, por eso comparten las versiones de módulo.
+- **It10:** CU05, CU06 y CU07 se asignaron en el Acta 9, y CU08, CU09 y CU10 en el Acta 11 (Fernando). Cerrada el 04/12 con la etiqueta v0.10.0.
+- **It11 e It12:** se desarrollaron en paralelo y se cerraron el 10/12 con las etiquetas v0.11.0 y v0.12.0, por eso comparten las versiones de módulo.
 
 ---
 
@@ -133,7 +133,7 @@ Esta versión mantiene la planificación anterior y la amplía con tres caracter
 - **Capacidad:** 6 personas × 40 h/semana = 240 h/semana, es decir, 48 h por día laborable. Los días de cada iteración son sus horas entre 48 h, redondeado hacia arriba; como ninguna iteración supera las 44 h, cada una ocupa 1 día (la It0 y la ItN son fijas, de 5 días). Es una duración teórica: el calendario real depende de la dedicación efectiva.
 - **Coste:** horas × 25 €/h, con la It0 en 1.000 € y la ItN en 2.000 €. A los 15.775 € de personal se suman las licencias de IA (Claude Pro 22 €/mes y ChatGPT Pro 24 €/mes durante 3 meses = 138 €), lo que da **15.913 €**.
 - **Fecha de finalización:** con la capacidad teórica, las 25 jornadas terminarían el 12/11/2026. Como la dedicación efectiva es menor, la fecha de finalización es la de entrega, el **15/12/2026**.
-- **Calendario de liberaciones (Semantic Versioning):** una release por iteración, `v0.N.0` (la It3, línea base de la arquitectura, es la v0.3.0 y la It14, capacidad operacional inicial, la v0.14.0), y la entrega del producto final (ItN) es la v1.0.0, el 15/12/2026.
+- **Calendario de liberaciones (Semantic Versioning):** una release por iteración, `v0.N.0` (la It3, línea base de la arquitectura, es la v0.3.0 y la It14, capacidad operacional inicial, la v0.14.0), y la entrega del producto final (ItN) es la v1.0.0, el 15/12/2026. Desde la It13 cada release pasa por `main`; las etiquetas anteriores sobre `develop`, salvo la v0.3.0, son marcas de iteración.
 
 ***Plan de calidad (ISO/IEC 25010)***
 
