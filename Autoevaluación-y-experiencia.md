@@ -70,7 +70,7 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 
 ## Juan Moraga
 
-## Aitana Nerea Macías
+## Aitana Macías
 
 ## Adrián Gutiérrez
 
