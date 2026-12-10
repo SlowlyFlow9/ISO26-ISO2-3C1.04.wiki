@@ -36,6 +36,37 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 ## Carlos López (secretario)
 
 ## Natalia López
+### Qué he hecho
+
+| Área | Trabajo |
+|---|---|
+| Casos de uso (servidor y cliente) | CU13, CU15, CU16, CU28, CU33, CU39 y CU40 |
+| Casos de uso (solo servidor) | CU49 |
+| Decisiones | CU13 (D-036 y D-037), CU28 (D-038 y D-039), CU15 y CU16 (D-049 a D-051), CU39 (D-066), CU40 (D-072) y CU49 (D-073) |
+| Releases | Cierre de la iteración 9, v0.9.0 (CU15 y CU16) |
+| Revisión de PR | Revisión de las PR de otros casos de uso antes de aprobarlas, entre ellas las de CU37 ([#198](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/198), [#199](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/199)) |
+| Documentación | Issues de mis casos de uso con sus contratos e interfaces, y actualización de la wiki (actas, trazabilidad y uso de IA) |
+
+### Qué ha ido bien
+
+- Escribir en cada issue los contratos e interfaces (entidades, operaciones del servicio, rutas HTTP y errores) antes de programar hizo que el cliente y el servidor encajaran a la primera.
+- Diseñar las pruebas con clases de equivalencia y valores límite, como en las prácticas de JUnit, encontró errores que con pruebas sueltas no habría visto.
+- Tener un servicio simulado en el cliente me permitió hacer y probar la pantalla antes de que estuviera el servidor.
+- Probar el cliente contra el servidor real antes de abrir la PR confirmó que los dos lados usaban las mismas rutas y los mismos datos.
+
+### Qué ha ido mal
+
+- Los números de las decisiones: la del CU40 acabó con un número ya usado y hubo que cambiarla y corregir las citas en el código.
+- Algún despiste con Git: un cambio de versión que no llegó a guardarse y falló el CI, y unos tests que pasaron a la rama equivocada antes de hacer el commit.
+- Algunos casos de uso necesitaban tocar código de otros compañeros (la auditoría de CU41 o las notificaciones de CU05), lo que obliga a coordinarse más.
+- Una issue se quedó con el texto de otro caso de uso y hubo que corregirla.
+
+### Qué cambiaría
+
+- Comprobar el último número de `DECISIONS.md` justo antes de fusionar, no solo al empezar.
+- Revisar `git status` y la rama en la que estoy antes de cada commit.
+- Avisar al autor de un caso de uso antes de modificar su código y pedirle que revise la PR.
+- Apuntar las horas reales de cada caso de uso según los voy haciendo.
 
 ## Juan Moraga
 
