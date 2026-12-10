@@ -456,7 +456,7 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 | Fernando | CU45 (#...) |
 | Carlos | CU46 (#...) |
 | Aitana | CU47 (#...) |
-| Adrián | CU48 (#...) |
+| Adrián | CU48 (#314) |
 | Natalia | CU49 (#...) |
 | Juan | CU50 (#...) |
 
