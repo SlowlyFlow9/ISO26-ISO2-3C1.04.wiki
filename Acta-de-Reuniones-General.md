@@ -427,3 +427,55 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 [⬆️ Volver al resumen](#resumen)
 
 ---
+<a id="acta-12"></a>
+## 🟦 Acta 12: Reparto de los últimos casos de uso y ratificación de decisiones
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
+|:--:|:--:|:--:|:--:|:--:|
+| 10/12/2026 | 11:15 | 20 min | Carlos López Martín (Secretario) | 17/12/2026 |
+
+**👥 Asistentes:** Fernando · Aitana · Carlos · Adrián · Natalia · Juan
+
+**📝 Resumen:** Hemos repartido los últimos casos de uso que quedaban por asignar: CU45 a CU48 (iteración 13, integración con sistemas externos) y CU49 y CU50 (iteración 14, procesos automáticos). Estos casos solo existen en el servidor, por lo que no tienen parte de cliente. También hemos ratificado las decisiones registradas hasta ahora en `DECISIONS.md`.
+
+**✅ Tareas**
+
+- [ ] Crear dos issues por caso de uso con la plantilla *Caso de uso* (padre y servidor), con disciplinas, permisos y criterios de aceptación, e indicar su número en el acta.
+- [ ] Crear la rama `feature/CUxx-servidor` desde `develop` actualizado.
+- [ ] Implementar el servidor (servicio con las reglas de negocio, repositorio en memoria si hace falta, rutas HTTP si el caso las necesita y registro en `Servidor.java`).
+- [ ] Hacer los tests (un test por criterio de aceptación y por regla de negocio, y los permisos y errores que correspondan) y comprobar que `mvn clean verify` termina en verde con cobertura ≥ 75 %.
+- [ ] Registrar las decisiones nuevas en `DECISIONS.md` con el siguiente número libre, como *(propuesta)* y con `Acta: pendiente`.
+- [ ] Subir el *minor* de la versión del módulo servidor en su `pom.xml` (no el raíz) en cada PR que toque `src/main`.
+- [ ] Abrir la PR contra `develop` con la plantilla completa (`Closes #`, versión, validación, decisiones y uso de IA), pidiendo revisión a otra persona. Si toca `.github/`, un `pom.xml`, `DECISIONS.md` o `CLAUDE.md`, la aprueban Fernando o Carlos.
+- [ ] Fusionar con el CI en verde y la aprobación de otra persona, y borrar la rama.
+- [ ] Actualizar la wiki: Planificación, Trazabilidad (al menos el número de PR), Uso de IA y, si procede, Diagramas por caso de uso.
+
+| Responsable | Caso de uso (issue) |
+|-------------|:-----------:|
+| Fernando | CU45 (#...) |
+| Carlos | CU46 (#...) |
+| Aitana | CU47 (#...) |
+| Adrián | CU48 (#...) |
+| Natalia | CU49 (#...) |
+| Juan | CU50 (#...) |
+
+<details>
+<summary><b>⚖️ Decisiones ratificadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
+
+<br>
+
+Se ratifican las decisiones **D-0xx a D-063**. Las D-020 a D-051 ya se ratificaron en las actas [10](#acta-10) y [11](#acta-11).
+
+| ID | Decisión | Acta |
+|:--:|----------|:----:|
+| D-0xx | [título] | 12 |
+| D-0xx | [título] | 12 |
+| D-061 | Consulta de estadísticas de solicitudes del médico | 12 |
+| D-062 | Generación de informes de ocupación de agendas | 12 |
+| D-063 | Generación de informes de tiempos de espera | 12 |
+
+</details>
+
+[⬆️ Volver al resumen](#resumen)
+
+---
