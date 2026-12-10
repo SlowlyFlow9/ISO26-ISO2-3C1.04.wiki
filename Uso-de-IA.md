@@ -166,3 +166,15 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#218](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/218) | CarlosLM11 | Documenta decisiones de CU37 y CU05 | Declarada por la persona autora | GitHub Copilot ayudó a redactar las decisiones D-042 (CU37) y D-047 (CU05), y a actualizar D-038 para reflejar que se pueden subir y bajar prioridades; revisé e incorporé los cambios en DECISIONS.md. |
 | [#219](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/219) | SlowlyFlow9 | Configuración del repositorio: CI, aprobaciones, plantilla de PR y fic | Declarada en la PR | Claude (Claude Code) ha redactado el workflow, la plantilla, CODEOWNERS, el README, CLAUDE.md y la decisión D-048. |
 | [#220](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/220) | SlowlyFlow9 | Versiones independientes por módulo y aviso en el CI | Declarada en la PR | Claude (Claude Code) ha escrito el job del CI, la documentación y ha probado el procedimiento de versiones. |
+## Actualización de Adrián - 10/12/2026
+
+| PR | Autor/a | Título | Estado | Herramienta y qué hizo la IA |
+|---|---|---|---|---|
+| #227 | Adriaan967 | CU26 Cliente: mejorar pruebas de agendas | Declarada en la PR | ChatGPT ayudó a adaptar la pantalla y ampliar las pruebas JUnit. |
+| #228 | Adriaan967 | CU34 Cliente: mejorar pruebas de protocolos | Declarada en la PR | ChatGPT ayudó a adaptar la pantalla y ampliar las pruebas JUnit. |
+| #239 | Adriaan967 | Ratificación de decisiones | Declarada en la PR | ChatGPT ayudó a revisar las decisiones y las actas. |
+| #246 | Adriaan967 | CU38 Servidor: gestionar roles | Declarada en la PR | ChatGPT ayudó a implementar el servidor, las decisiones y las pruebas. |
+| #247 | Adriaan967 | CU38 Cliente: gestionar roles | Declarada en la PR | ChatGPT ayudó a implementar los servicios, la interfaz Swing y las pruebas. |
+| #248 | Adriaan967 | CU44 Servidor: generar reportes de uso | Declarada en la PR | ChatGPT ayudó a implementar el servidor, los servicios y las pruebas. |
+| #249 | Adriaan967 | CU44 Cliente: generar reportes de uso | Declarada en la PR | ChatGPT ayudó a implementar la interfaz Swing, los servicios y las pruebas. |
+| #259 | Adriaan967 | CU44: corrección de iteración | Declarada en la PR | ChatGPT ayudó a revisar las decisiones y la planificación. |
