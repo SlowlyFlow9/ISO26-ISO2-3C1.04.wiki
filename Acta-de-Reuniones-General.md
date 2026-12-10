@@ -458,7 +458,7 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 | Aitana | CU47 (#...) |
 | Adrián | CU48 (#314) |
 | Natalia | CU49 (#...) |
-| Juan | CU50 (#...) |
+| Juan | CU50 (#320) |
 
 <details>
 <summary><b>⚖️ Decisiones ratificadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
