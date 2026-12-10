@@ -63,8 +63,8 @@
 
 **✅ Tareas planificadas**
 
-- [ ] Actualizar la tabla de requisitos definitivos dentro de la wiki.
-- [ ] Hacer el diagrama de casos de uso general con Visual Paradigm, entre todos y de manera incremental.
+- [x] Actualizar la tabla de requisitos definitivos dentro de la wiki.
+- [x] Hacer el diagrama de casos de uso general con Visual Paradigm, entre todos y de manera incremental.
 
 [⬆️ Volver al resumen](#resumen)
 
@@ -83,10 +83,10 @@
 
 **✅ Tareas (cada miembro)**
 
-- [ ] Modificar los requisitos dentro de la wiki.
-- [ ] Modificar el diagrama de casos de uso del cliente.
-- [ ] Hacer el diagrama de casos de uso del servidor.
-- [ ] Cambiar el formato de `DECISIONS.md`.
+- [x] Modificar los requisitos dentro de la wiki.
+- [x] Modificar el diagrama de casos de uso del cliente.
+- [x] Hacer el diagrama de casos de uso del servidor.
+- [x] Cambiar el formato de `DECISIONS.md`.
 
 > [!TIP]
 > En la siguiente reunión se organizará la planificación de las iteraciones.
@@ -108,8 +108,8 @@
 
 **✅ Tareas para la próxima reunión**
 
-- [ ] Dejar zanjado el diagrama de casos de uso del servidor.
-- [ ] Empezar con las issues correspondientes, según la planificación:
+- [x] Dejar zanjado el diagrama de casos de uso del servidor.
+- [x] Empezar con las issues correspondientes, según la planificación:
 
 | Responsable | Caso de uso (issue) |
 |-------------|:-----------:|
@@ -197,8 +197,8 @@
 
 **✅ Tareas**
 
-- [ ] Antes de empezar con los nuevos casos de uso asignados, cada miembro deja hechos los tests de sus casos de uso de la iteración 1 siguiendo la forma que viene dada en los apuntes de clase (estructura, nomenclatura y organización de los tests).
-- [ ] Una vez cerrados los tests, empezar con las issues de los nuevos casos de uso según el siguiente reparto:
+- [x] Antes de empezar con los nuevos casos de uso asignados, cada miembro deja hechos los tests de sus casos de uso de la iteración 1 siguiendo la forma que viene dada en los apuntes de clase (estructura, nomenclatura y organización de los tests).
+- [x] Una vez cerrados los tests, empezar con las issues de los nuevos casos de uso según el siguiente reparto:
 
 
 | Responsable | Caso de uso (issue) |
@@ -226,9 +226,9 @@
 
 **✅ Tareas**
 
-- [ ] Realizar isuues de los casos de uso
-- [ ] Implementación de estos casos de uso
-- [ ] Revisión, test y pr
+- [x] Realizar isuues de los casos de uso
+- [x] Implementación de estos casos de uso
+- [x] Revisión, test y pr
 
 | Responsable | Caso de uso (issue) |
 |-------------|:-----------:|
@@ -280,7 +280,7 @@
 **✅ Tareas**
 
 - [ ] Paso 1: crear un repositorio Maven por problema, con rama `develop`, compartido con el equipo y el profesor: `ISO2-2026-Grupo3C104-Testing-P1`, `-P2` y `-P3`.
-- [ ] Crear en la wiki la sección "Parte Testing" con el enlace a los tres repositorios.
+- [x] Crear en la wiki la sección "Parte Testing" con el enlace a los tres repositorios.
 - [ ] Paso 2: redactar el PDF `ISO2-2026-Grupo3C104-Testing-PM.pdf` de cada problema, enlazarlo en la wiki y subir los tres en un único ZIP al Campus Virtual (lo sube solo el coordinador).
 - [ ] Paso 3: implementar los casos en jUnit en la carpeta de test, usando una rama `hotfix`, con cobertura mínima del 80 % (Surefire y Jacoco) y el informe en la wiki del proyecto.
 - [ ] Fecha límite de entrega: 15/12/2026.
@@ -301,9 +301,9 @@
 
 **✅ Tareas**
 
-- [ ] Realizar issues de los casos de uso
-- [ ] Implementación de estos casos de uso
-- [ ] Revisión, test y PR
+- [x] Realizar issues de los casos de uso
+- [x] Implementación de estos casos de uso
+- [x] Revisión, test y PR
 
 | Responsable | Casos de uso (issue) |
 |-------------|:-----------:|
@@ -362,12 +362,12 @@
 
 **✅ Tareas**
 
-- [ ] Crear tres issues por caso de uso con la plantilla *Caso de uso* (padre, servidor y cliente), con disciplinas, permisos y criterios de aceptación, e indicar su número en el acta.
-- [ ] Crear las ramas `feature/CUxx-servidor` y `feature/CUxx-cliente` desde `develop` actualizado.
-- [ ] Implementar el servidor (servicio con `ControlAcceso.exigir`, repositorio en memoria si hace falta, rutas HTTP y registro en `Servidor.java`) y el cliente (servicio HTTP, servicio simulado, validación y pantalla con `setName`).
-- [ ] Hacer los tests (un test por criterio de aceptación y por regla de negocio, permisos con 403, errores 400 y 404) y comprobar que `mvn clean verify` termina en verde con cobertura ≥ 75 %.
-- [ ] Registrar las decisiones nuevas en `DECISIONS.md` con el siguiente número libre, como *(propuesta)* y con `Acta: pendiente`.
-- [ ] Subir el *minor* de la versión de cada módulo modificado en su `pom.xml` (no el raíz) en cada PR que modifica su `src/main`, tomando la siguiente versión a la que haya en `develop` justo antes de fusionar.
+- [x] Crear tres issues por caso de uso con la plantilla *Caso de uso* (padre, servidor y cliente), con disciplinas, permisos y criterios de aceptación, e indicar su número en el acta.
+- [x] Crear las ramas `feature/CUxx-servidor` y `feature/CUxx-cliente` desde `develop` actualizado.
+- [x] Implementar el servidor (servicio con `ControlAcceso.exigir`, repositorio en memoria si hace falta, rutas HTTP y registro en `Servidor.java`) y el cliente (servicio HTTP, servicio simulado, validación y pantalla con `setName`).
+- [x] Hacer los tests (un test por criterio de aceptación y por regla de negocio, permisos con 403, errores 400 y 404) y comprobar que `mvn clean verify` termina en verde con cobertura ≥ 75 %.
+- [x] Registrar las decisiones nuevas en `DECISIONS.md` con el siguiente número libre, como *(propuesta)* y con `Acta: pendiente`.
+- [x] Subir el *minor* de la versión de cada módulo modificado en su `pom.xml` (no el raíz) en cada PR que modifica su `src/main`, tomando la siguiente versión a la que haya en `develop` justo antes de fusionar.
 - [ ] Abrir la PR contra `develop` con la plantilla completa (`Closes #`, versión, validación, decisiones y uso de IA), pidiendo revisión a otra persona. Si toca `.github/`, un `pom.xml`, `DECISIONS.md` o `CLAUDE.md`, la aprueban Fernando o Carlos.
 - [ ] Fusionar con el CI en verde y la aprobación de otra persona, y borrar la rama.
 - [ ] Actualizar la wiki: Planificación, Trazabilidad (al menos el número de PR), Uso de IA y, si procede, Diagramas por caso de uso.
@@ -378,7 +378,7 @@
 | Carlos | CU21 (#266), CU30 (#269), CU31 (#272) |
 | Aitana | CU32 (#291), CU43 (#294) |
 | Adrián | CU44 (#241), CU38 (#240) |
-| Natalia | CU39 (#...), CU40 (#...) |
+| Natalia | CU39 (#297), CU40 (#308) |
 | Juan | CU41 (#281), CU42 (#286) |
 
 <details>
