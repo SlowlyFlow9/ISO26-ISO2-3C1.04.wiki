@@ -453,7 +453,7 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 
 | Responsable | Caso de uso (issue) |
 |-------------|:-----------:|
-| Fernando | CU45 (#...) |
+| Fernando | CU45 (#317) |
 | Carlos | CU46 (#...) |
 | Aitana | CU47 (#...) |
 | Adrián | CU48 (#314) |

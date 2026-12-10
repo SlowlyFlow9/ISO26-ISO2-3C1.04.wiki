@@ -191,6 +191,8 @@ Hasta el 30/11/2026, `servidor` y `cliente` compartían la versión del proyecto
 | 10/12/2026 | CU40 | servidor | #312 | NataliaLopez27 | 0.18.0 (compartida con #306) |
 | 10/12/2026 | CU43 | servidor | #306 | aitanamacias11 | 0.18.0 (compartida con #312) |
 | 10/12/2026 | CU40 | cliente | #311 | NataliaLopez27 | 0.19.0 (compartida con #307) |
+| 10/12/2026 | CU48 | servidor | #316 | Adriaan967 | 0.19.0 |
+| 10/12/2026 | CU45 | servidor | #319 | SlowlyFlow9 | 0.20.0 |
 
 **Versiones compartidas.** Dos PR que suben la misma versión y se fusionan casi a la vez dejan el módulo con una sola versión para los dos cambios: le pasó al cliente con #225 y #226 (`0.5.0`, 30/11) y con #249 y #254 (`0.10.0`, 04/12, CU44 y CU08). Volvió a pasar el 09 y el 10/12 con #301 y #305 (cliente `0.18.0`), #302 y #303 (servidor `0.17.0`), #312 y #306 (servidor `0.18.0`) y #307 y #311 (cliente `0.19.0`). No se ha corregido a posteriori porque el código de `develop` es correcto y la siguiente PR ya sube a la versión libre (#260, cliente `0.11.0`). Para evitarlo, quien fusiona en segundo lugar debe actualizar su rama con `develop` y subir a la siguiente versión antes de fusionar.
 
