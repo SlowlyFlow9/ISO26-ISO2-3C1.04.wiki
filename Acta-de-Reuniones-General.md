@@ -379,7 +379,7 @@
 | Aitana | CU32 (#291), CU43 (#294) |
 | Adrián | CU44 (#241), CU38 (#240) |
 | Natalia | CU39 (#...), CU40 (#...) |
-| Juan | CU41 (#...), CU42 (#...) |
+| Juan | CU41 (#281), CU42 (#286) |
 
 <details>
 <summary><b>⚖️ Decisiones ratificadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
