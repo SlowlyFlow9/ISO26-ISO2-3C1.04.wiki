@@ -41,38 +41,40 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 |---|---|
 | Casos de uso (servidor y cliente) | CU23, CU35, CU36, CU37, CU05, CU21, CU30 y CU31 |
 | Casos de uso (solo servidor) | CU46 |
-| Pruebas | Reestructuración y ampliación de las pruebas de CU23, siguiendo las clases de equivalencia y valores límite de JUnit |
+| Pruebas | Desarrollo y reestructuración de pruebas de CU23 siguiendo clases de equivalencia y valores límite de JUnit, además de las pruebas de los demás casos de uso desarrollados |
 | Decisiones | D-025 sobre las características de calidad ISO 25010, D-033 y D-034 para CU35 y CU36, documentación de CU37 y CU05, D-061 a D-063 y D-074 para CU46 |
+| Pull requests | Creación de las PR de los casos de uso asignados y documentación relacionada, incluyendo las de CU21, CU30, CU31, CU35, CU36, CU37, CU05 y CU46 |
 | Actas de reuniones | Elaboración y mantenimiento de las actas de las reuniones del equipo en la wiki |
-| Configuración del proyecto | Creación de la estructura Maven multimódulo ([#15]( https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/15)) y actualización de versiones y releases |
-| Gestión de configuración | Creación de issues y ramas, elaboración de PR, actualización de `develop`, resolución de conflictos y comprobación del CI |
-| Documentación | Elaboración de contratos e interfaces de los casos de uso, actualización de `DECISIONS.md` y revisión de las decisiones relacionadas con CU21, CU30 y CU31 |
+| Gestión de configuración | Creación de issues y ramas, actualización de `develop`, resolución de conflictos y comprobación del CI |
+| Configuración del proyecto | Creación de la estructura Maven multimódulo ([#15]( https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/15)) |
+| Documentación | Elaboración de contratos e interfaces, actualización de `DECISIONS.md` y revisión de decisiones relacionadas con CU21, CU30 y CU31 |
 
 ### Qué ha ido bien
 
-- La separación de cada caso de uso en servidor y cliente ha facilitado el desarrollo y la revisión mediante PR.
-- Definir las decisiones y los contratos antes o durante la implementación ha evitado ambigüedades sobre las reglas de negocio.
-- Las pruebas desarrolladas con JUnit han permitido detectar errores antes de integrar los cambios en `develop`.
-- La reutilización de repositorios, servicios y estructuras existentes ha hecho más sencillo implementar los casos de uso posteriores.
-- He mejorado mi manejo de Git, GitHub y Maven, especialmente en la creación de ramas, PR y resolución de conflictos.
-- El uso de herramientas de inteligencia artificial me ha servido como apoyo para desarrollar código y resolver dudas, revisando siempre los resultados antes de integrarlos.
+* Separar cada caso de uso en servidor y cliente hizo que el trabajo fuera más fácil de organizar, implementar y revisar mediante pull requests.
+* Las pruebas con JUnit, incluyendo las de CU23, permitieron validar las reglas de negocio y detectar errores antes de integrar los cambios.
+* Definir contratos, interfaces y decisiones antes de empezar algunos casos de uso ayudó a evitar ambigüedades.
+* La reutilización de servicios, repositorios y entidades existentes facilitó el desarrollo de casos de uso posteriores.
+* La elaboración de las actas permitió dejar registrados los acuerdos del equipo, las decisiones adoptadas y la asignación de tareas.
+* He mejorado mi manejo de Git, GitHub y Maven, especialmente en la creación de ramas, la elaboración de PR y la resolución de conflictos.
+* El uso de herramientas de inteligencia artificial me ha servido como apoyo para resolver dudas y desarrollar código y pruebas, revisando siempre los resultados antes de integrarlos.
 
 ### Qué ha ido mal
 
-- Al principio tuve dificultades con la separación de ramas y el flujo de trabajo con Git y GitHub.
-- Las modificaciones simultáneas de archivos compartidos, como `Servidor.java` y `DECISIONS.md`, provocaron conflictos que hicieron más lento el proceso de integración.
-- En algunos casos tuve que volver sobre pruebas o documentación que inicialmente habían quedado incompletas.
-- Algunas decisiones y tareas de documentación se actualizaron tarde respecto al avance del código.
-- El uso del repositorio en memoria y de integraciones simuladas supone una limitación frente a una integración real con sistemas externos.
+* Al principio tuve dificultades con la separación de ramas y el procedimiento para integrar servidor y cliente mediante PR.
+* Las modificaciones simultáneas de archivos compartidos, como `Servidor.java` y `DECISIONS.md`, provocaron conflictos que hicieron más lento el proceso de integración.
+* En algunos casos tuve que volver sobre pruebas o documentación que inicialmente habían quedado incompletas.
+* Algunas decisiones y tareas de documentación se actualizaron tarde respecto al avance del código.
+* El uso del repositorio en memoria y de integraciones simuladas supone una limitación frente a integraciones reales con sistemas externos.
 
 ### Qué cambiaría
 
-- Dedicaría más tiempo al aprendizaje inicial del flujo de trabajo y las herramientas antes de empezar a desarrollar.
-- Actualizaría las ramas desde `develop` con mayor frecuencia para reducir los conflictos.
-- Definiría los contratos cliente-servidor y las reglas de prueba antes de comenzar la implementación.
-- Desarrollaría las pruebas de forma paralela al código, en lugar de dejar ampliaciones para el final.
-- Comprobaría el estado de las ramas y los cambios pendientes antes de cada commit.
-- Mantendría `DECISIONS.md`, las actas y la wiki actualizados al finalizar cada caso de uso.
+* Dedicaría más tiempo al aprendizaje inicial de Git, GitHub y Maven antes de comenzar la implementación.
+* Actualizaría las ramas desde `develop` con mayor frecuencia para reducir los conflictos.
+* Definiría los contratos cliente-servidor y las reglas de prueba antes de comenzar la implementación.
+* Desarrollaría las pruebas de forma paralela al código, en lugar de dejar ampliaciones para el final.
+* Comprobaría el estado de las ramas y los cambios pendientes antes de cada commit.
+* Mantendría las actas, `DECISIONS.md` y la wiki actualizadas al finalizar cada caso de uso.
 
 ## Natalia López
 ### Qué he hecho
