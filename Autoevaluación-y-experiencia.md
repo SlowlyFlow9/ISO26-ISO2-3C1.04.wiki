@@ -133,3 +133,37 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 
 ## Adrián Gutiérrez
 
+### Qué he hecho
+
+| Área | Trabajo |
+|---|---|
+| Casos de uso (servidor y cliente) | CU01, CU17, CU18, CU26, CU34, CU38 y CU44 |
+| Casos de uso (solo servidor) | CU48 |
+| Análisis y diseño | Participación en la elaboración de los diagramas de casos de uso y definición de los contratos e interfaces de los casos asignados |
+| Pruebas | Desarrollo de pruebas unitarias, de integración y de interfaces gráficas. Mejora de la cobertura del cliente y ampliación de las pruebas de CU26 ([#227](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/227)) y CU34 ([#228](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/228)) |
+| Decisiones | Elaboración del documento inicial DECISIONS.md, documentación de decisiones de los casos asignados y revisión y ratificación de decisiones anteriores ([#239](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/239)) |
+| Gestión de configuración | Creación de ramas, commits y PR, actualización de versiones de los módulos, resolución de conflictos y comprobación del CI |
+| Documentación | Elaboración de issues y actualización de la wiki de trazabilidad y uso de IA |
+
+### Qué ha ido bien
+
+- He mejorado considerablemente mi manejo de Git y GitHub, especialmente en la gestión de ramas, la creación de PR y la integración del código con el de mis compañeros.
+- El uso de JUnit y JaCoCo me ha permitido detectar errores y mejorar la cobertura de las pruebas, llegando al 100 % de cobertura de líneas en la pantalla del CU26.
+- La reutilización de clases y servicios desarrollados en iteraciones anteriores ha facilitado la implementación de los últimos casos de uso.
+- El uso de la inteligencia artificial me ha ayudado a resolver dudas, desarrollar código y preparar pruebas, revisando y comprobando los resultados antes de integrarlos.
+- A medida que avanzaba el proyecto, he adquirido más autonomía y he comprendido mejor la importancia de seguir un proceso de desarrollo organizado.
+
+### Qué ha ido mal
+
+- Al principio tuve dificultades con Git y con el procedimiento que debíamos seguir para desarrollar e integrar cada caso de uso.
+- Algunos conflictos entre ramas y archivos compartidos hicieron que determinadas tareas llevaran más tiempo del previsto.
+- En los casos de uso CU26 y CU34 fue necesario volver a trabajar sobre las pruebas del cliente para mejorar la cobertura obtenida inicialmente.
+- Parte de la documentación y de la ratificación de decisiones quedó pendiente hasta las últimas iteraciones, lo que supuso trabajo adicional.
+
+### Qué cambiaría
+
+- Dedicaría más tiempo al aprendizaje de las herramientas y al flujo de trabajo con Git antes de comenzar la implementación.
+- Realizaría pruebas más completas desde el principio, especialmente en las interfaces gráficas.
+- Mantendría las ramas actualizadas con mayor frecuencia para evitar conflictos durante la integración.
+- Actualizaría las decisiones y la wiki al finalizar cada caso de uso, en lugar de acumular tareas de documentación.
+- Llevaría un mejor control del tiempo empleado en cada tarea para mejorar las estimaciones de futuras iteraciones.
