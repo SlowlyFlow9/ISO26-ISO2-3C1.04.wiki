@@ -1,6 +1,6 @@
 ## Seguimiento de las iteraciones
 
-Estado a 10/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo, las iteraciones 4 a 8 se solapan entre el 16/11 y el 30/11), porque los casos de uso se han repartido por reuniones y no iteración a iteración.
+Estado a 11/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo, las iteraciones 4 a 8 se solapan entre el 16/11 y el 30/11), porque los casos de uso se han repartido por reuniones y no iteración a iteración.
 
 | Iteración | Casos de uso | Inicio | Fin previsto | Fin real | Versión del módulo | Etiqueta o release |
 |:--:|---|:--:|:--:|:--:|---|:--:|
@@ -16,8 +16,8 @@ Estado a 10/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 | It10 | CU05, CU06, CU07, CU08, CU09, CU10 | 28/11 | 07/12 | 04/12 | servidor 0.11.0, cliente 0.12.0 | [v0.10.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.10.0) |
 | It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 | 10/12 | servidor 0.18.0, cliente 0.19.0 | [v0.11.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.11.0) |
 | It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 | 10/12 | servidor 0.18.0, cliente 0.19.0 | [v0.12.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.12.0) |
-| It13 | CU45, CU46, CU47, CU48 | — | 11/12 | — | servidor 0.21.0-SNAPSHOT, cliente 0.20.0-SNAPSHOT | v0.13.0 (prevista) |
-| It14 | CU49, CU50 | — | 12/12 | — | servidor 0.22.0, cliente 0.21.0 (previstas) | v0.14.0 (prevista) |
+| It13 | CU45, CU46, CU47, CU48 | — | 11/12 | 11/12 | servidor 0.21.0, cliente 0.20.0 | [v0.13.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.13.0) |
+| It14 | CU49, CU50 | — | 12/12 | — | servidor 0.22.0-SNAPSHOT, cliente 0.21.0-SNAPSHOT (en desarrollo) | v0.14.0 (prevista) |
 | ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 | — | — | — |
 | ItN | Integración, despliegue y manual | — | 15/12 | — | — | v1.0.0 (prevista) |
 
@@ -38,6 +38,7 @@ Estado a 10/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 - **CU15 a CU21:** se implementaron por adelantado el 06 y 07/11, y ese código se retiró el 09/11 (PR #84, decisión D-048). Las fechas de CU15 a CU20 corresponden a su nueva implementación, tras el Acta 9 (CU15 y CU16: PR #225, #229, #234 y #235).
 - **It10:** CU05, CU06 y CU07 se asignaron en el Acta 9, y CU08, CU09 y CU10 en el Acta 11 (Fernando). Cerrada el 04/12 con la etiqueta v0.10.0.
 - **It11 e It12:** se desarrollaron en paralelo y se cerraron el 10/12 con las etiquetas v0.11.0 y v0.12.0, por eso comparten las versiones de módulo.
+- **It13:** cerrada el 11/12 con la primera release por `main`, la v0.13.0. CU50 (It14) ya estaba fusionado en `develop` y se dejó fuera de la release (ver [Gestión de configuración](Gestion-de-configuracion)).
 
 ---
 

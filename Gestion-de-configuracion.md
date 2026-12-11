@@ -2,7 +2,7 @@
 
 Cómo se controlan los cambios del proyecto: qué se versiona, quién aprueba cada cambio, cómo se numeran las versiones y cómo se publica una release.
 
-Generada el 30/11/2026 (commit `3aadb8e`). Versionado y releases actualizados el 10/12/2026 ([D-071](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md)).
+Generada el 30/11/2026 (commit `3aadb8e`). Versionado y releases actualizados el 11/12/2026 ([D-071](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md)).
 
 ## 1. Elementos de configuración
 
@@ -61,11 +61,11 @@ Usamos versionado semántico (`x.y.z`).
 
 ### Versiones actuales
 
-| Elemento | En `develop` (It13) | En `main` (última release) |
+| Elemento | En `develop` (It14) | En `main` (última release, v0.13.0) |
 |---|---|---|
-| Proyecto (`pom.xml` raíz) | 0.13.0-SNAPSHOT | 0.3.0 |
-| `servidor` | 0.21.0-SNAPSHOT | 0.3.0 |
-| `cliente` | 0.20.0-SNAPSHOT | 0.3.0 |
+| Proyecto (`pom.xml` raíz) | 0.14.0-SNAPSHOT | 0.13.0 |
+| `servidor` | 0.22.0-SNAPSHOT | 0.21.0 |
+| `cliente` | 0.21.0-SNAPSHOT | 0.20.0 |
 
 ### Releases
 
@@ -74,10 +74,11 @@ Una **release** es una versión cerrada que pasa por `main`: etiqueta `vx.y.z` s
 | Release | Iteración | Fecha | `servidor` | `cliente` |
 |---|:--:|:--:|:--:|:--:|
 | [v0.3.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.3.0) | Línea base de la arquitectura | 18/11/2026 | 0.3.0 | 0.3.0 |
-| v0.13.0 | It13 | Prevista, 11/12/2026 | 0.21.0 | 0.20.0 |
+| [v0.13.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.13.0) | It13 | 11/12/2026 | 0.21.0 | 0.20.0 |
 | v0.14.0 | It14 | Prevista, 12/12/2026 | 0.22.0 | 0.21.0 |
 | v1.0.0 | ItN | Prevista, 15/12/2026 | | |
 
+**Cómo salió la v0.13.0.** Se hizo por `main` siguiendo el procedimiento de abajo (PR [#335](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/335), etiqueta sobre el commit `075ac11` de `main`, PR de vuelta [#336](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/336) y PR de versiones [#337](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/337)). Incluye CU45 a CU48. CU50, de la It14, ya estaba fusionado en `develop`: se dejó fuera creando `release/0.13.0` desde el commit anterior a su fusión (`e401abd`) y copiando con `git cherry-pick -m 1` las fusiones de CU46 y CU47, sin revertir nada en `develop`. CU50 entra en la v0.14.0.
 ### Marcas de iteración (no son releases)
 
 Las etiquetas siguientes se pusieron **sobre `develop`**, no pasaron por `main` y por tanto **no son releases**: solo marcan el commit en el que se cerró cada iteración. Se conservan, y no se ponen más etiquetas en `develop`. En GitHub figuran en la pestaña *Releases* porque se publicaron así antes de este cambio.
