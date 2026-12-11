@@ -70,6 +70,44 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 
 ## Juan Moraga
 
+### Qué he hecho
+
+| Área | Trabajo |
+| --- | --- |
+| Casos de uso (servidor y cliente) | CU14, CU15, CU16, CU17, CU18, CU19, CU20, CU24, CU27, CU41 y CU42. |
+| Casos de uso (solo cliente) | CU21, consulta de estadísticas. |
+| Casos de uso (solo servidor) | CU50, generación de necesidades de citas periódicas. |
+| Pull requests | CU14: cliente ([#149](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/149)) y servidor ([#150](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/150)); ampliación de pruebas del cliente ([#226](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/226)). CU15: [#56](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/56) y [#57](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/57); CU16: [#61](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/61) y [#62](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/62); CU17: [#63](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/63) y [#64](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/64); CU18: [#65](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/65) y [#66](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/66). |
+| Pull requests | CU19: [#67](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/67), [#71](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/71), [#177](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/177) y [#178](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/178); CU20: [#75](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/75), [#77](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/77), [#179](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/179) y [#180](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/180). |
+| Pull requests | CU21 cliente: [#83](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/83); CU24: [#87](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/87) y [#88](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/88); CU27: [#151](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/151) y [#152](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/152). |
+| Pull requests | CU41: [#284](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/284) y [#285](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/285); CU42: [#289](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/289) y [#290](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/290); CU50 servidor: [#322](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/322). |
+| Pruebas | He trabajado en las pruebas de los casos de uso de servidor y cliente y en su validación con Maven. En CU14 amplié las pruebas de la pantalla de agendas de realización. Para CU50 se añadió una prueba de regresión para el comportamiento de las necesidades periódicas anuladas. |
+| Decisiones y documentación | He participado en la documentación de las decisiones relacionadas con los casos de uso. En CU50 se actualizó D-070 para reflejar las issues y el comportamiento acordado. |
+| Gestión de configuración | He creado ramas y pull requests separadas para servidor y cliente cuando correspondía, y he trabajado con issues, actualizaciones desde `develop`, versiones de los módulos y resolución de conflictos. |
+| Uso de IA | He utilizado GitHub Copilot como apoyo para preparar código y pruebas. He revisado los cambios y participado en la ejecución de pruebas y en la gestión de las pull requests; el uso de IA se ha declarado en las PR correspondientes. |
+
+### Qué ha ido bien
+
+* Separar el trabajo de servidor y cliente en pull requests distintas ha facilitado revisar e integrar cada parte.
+* Seguir la estructura de pruebas del proyecto y utilizar Maven me ha ayudado a comprobar el comportamiento de los casos de uso y a detectar errores antes de integrarlos.
+* La revisión de otras personas del equipo ha permitido encontrar aspectos que necesitaban corregirse, como el comportamiento de las solicitudes periódicas anuladas en CU50.
+* He mejorado mi manejo de Git y GitHub, especialmente al crear ramas, abrir pull requests, actualizarme desde `develop` y resolver conflictos.
+
+### Qué ha ido mal
+
+* Al principio tuve dudas sobre cómo separar las issues, ramas y pull requests de cliente y servidor. En CU14 se abrió una primera pull request que se cerró antes de completar la separación en las PR de cliente y servidor.
+* La integración con `develop` provocó conflictos en archivos compartidos, como `Servidor.java`, `DECISIONS.md` y los `pom.xml`. También tuve que revisar las versiones de los módulos antes de completar algunas PR.
+* En CU14 fue necesario ampliar las pruebas de la pantalla después de la implementación inicial.
+* En CU50 la revisión detectó un caso límite relacionado con las solicitudes periódicas anuladas. También hubo que corregir detalles de la descripción de la PR y completar la información de decisión, versión y uso de IA.
+
+### Qué cambiaría
+
+* Antes de empezar cada caso de uso, dejaría confirmados el alcance, las issues de cliente y servidor y sus criterios de aceptación.
+* Actualizaría la rama desde `develop` con más frecuencia y revisaría los conflictos y las versiones antes de llegar al momento de abrir la PR.
+* Prepararía las pruebas junto con la implementación, incluyendo desde el principio los casos límite y las reglas de negocio.
+* Antes de solicitar revisión, comprobaría la plantilla completa de la PR, el texto y sus acentos, los enlaces a las issues, la decisión correspondiente y la declaración del uso de IA.
+* Actualizaría la wiki y la documentación al terminar cada caso de uso para no dejar esas tareas para más adelante.
+
 ## Aitana Macías
 
 ### Qué he hecho
