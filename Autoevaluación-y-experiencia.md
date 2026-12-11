@@ -43,6 +43,7 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 | Casos de uso (solo servidor) | CU46 |
 | Pruebas | Reestructuración y ampliación de las pruebas de CU23, siguiendo las clases de equivalencia y valores límite de JUnit |
 | Decisiones | D-025 sobre las características de calidad ISO 25010, D-033 y D-034 para CU35 y CU36, documentación de CU37 y CU05, D-061 a D-063 y D-074 para CU46 |
+| Actas de reuniones | Elaboración y mantenimiento de las actas de las reuniones del equipo en la wiki |
 | Configuración del proyecto | Creación de la estructura Maven multimódulo ([#15]( https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/15)) y actualización de versiones y releases |
 | Gestión de configuración | Creación de issues y ramas, elaboración de PR, actualización de `develop`, resolución de conflictos y comprobación del CI |
 | Documentación | Elaboración de contratos e interfaces de los casos de uso, actualización de `DECISIONS.md` y revisión de las decisiones relacionadas con CU21, CU30 y CU31 |
