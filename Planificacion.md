@@ -17,7 +17,7 @@ Estado a 11/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 | It11 | CU21, CU30, CU31, CU32, CU43, CU44 | — | 09/12 | 10/12 | servidor 0.18.0, cliente 0.19.0 | [v0.11.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.11.0) |
 | It12 | CU38, CU39, CU40, CU41, CU42 | — | 10/12 | 10/12 | servidor 0.18.0, cliente 0.19.0 | [v0.12.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.12.0) |
 | It13 | CU45, CU46, CU47, CU48 | — | 11/12 | 11/12 | servidor 0.21.0, cliente 0.20.0 | [v0.13.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.13.0) |
-| It14 | CU49, CU50 | — | 12/12 | — | servidor 0.22.0-SNAPSHOT, cliente 0.21.0-SNAPSHOT (en desarrollo) | v0.14.0 (prevista) |
+| It14 | CU49, CU50 | — | 12/12 | 11/12 | servidor 0.22.0, cliente 0.21.0 | [v0.14.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.14.0) |
 | ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 | — | — | — |
 | ItN | Integración, despliegue y manual | — | 15/12 | — | — | v1.0.0 (prevista) |
 
@@ -39,6 +39,7 @@ Estado a 11/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 - **It10:** CU05, CU06 y CU07 se asignaron en el Acta 9, y CU08, CU09 y CU10 en el Acta 11 (Fernando). Cerrada el 04/12 con la etiqueta v0.10.0.
 - **It11 e It12:** se desarrollaron en paralelo y se cerraron el 10/12 con las etiquetas v0.11.0 y v0.12.0, por eso comparten las versiones de módulo.
 - **It13:** cerrada el 11/12 con la primera release por `main`, la v0.13.0. CU50 (It14) ya estaba fusionado en `develop` y se dejó fuera de la release (ver [Gestión de configuración](Gestion-de-configuracion)).
+- **It14:** cerrada el 11/12 con la release v0.14.0 por `main` (CU49 y CU50). Después `develop` pasa a 1.0.0-SNAPSHOT para la entrega del 15/12.
 
 ---
 

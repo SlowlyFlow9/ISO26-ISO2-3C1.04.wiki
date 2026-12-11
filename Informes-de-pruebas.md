@@ -2,15 +2,15 @@
 
 Resultados de las pruebas automáticas y de la cobertura del proyecto. Cada dato sale del informe de **Surefire** (pruebas) y de **JaCoCo** (cobertura de líneas) que genera `mvn clean verify`.
 
-Generada el 11/12/2026 sobre el commit `2f5b2de` de la rama `develop`. Se ha construido en la rama `chore/versiones-0.14.0-snapshot`, que solo se diferencia de ese commit en las versiones de los `pom.xml`.
+Generada el 11/12/2026 sobre el código de la release v0.14.0 (commit `c2f37c6` de `main`). Se ha construido en la rama `chore/versiones-1.0.0-snapshot`, que solo se diferencia en las versiones de los `pom.xml`.
 
 ## Resumen
 
 | Módulo | Clases de prueba | Pruebas | Fallos | Errores | Omitidas | Tiempo (s) | Cobertura de líneas | Umbral del 75 % |
 |---|---|---|---|---|---|---|---|---|
-| servidor | 107 | 1466 | 0 | 0 | 0 | 2 | 5719 de 6210 (92.1 %) | Cumple |
+| servidor | 110 | 1496 | 0 | 0 | 0 | 2 | 5786 de 6280 (92.1 %) | Cumple |
 | cliente | 158 | 1687 | 0 | 0 | 0 | 36 | 9988 de 11262 (88.7 %) | Cumple |
-| **Proyecto** | 265 | **3153** | **0** | **0** | **0** | | **15707 de 17472 (89.9 %)** | |
+| **Proyecto** | 268 | **3183** | **0** | **0** | **0** | | **15774 de 17542 (89.9 %)** | |
 
 El umbral de cobertura (líneas ≥ 75 %) lo exige la construcción de Maven: si un módulo no lo cumple, `mvn verify` falla.
 
@@ -26,8 +26,8 @@ El umbral de cobertura (líneas ≥ 75 %) lo exige la construcción de Maven: si
 | `incidencia` | 29 | 94.5 % | 21 | 75.3 % |
 | `informe` | 114 | 97.1 % | 169 | 94.0 % |
 | `integracion` | 112 | 94.7 % | 30 | 92.9 % |
-| `notificacion` | 12 | 94.0 % | 14 | 80.0 % |
-| `paciente` | 106 | 56.7 % | 124 | 96.6 % |
+| `notificacion` | 42 | 97.0 % | 14 | 80.0 % |
+| `paciente` | 106 | 56.2 % | 124 | 96.6 % |
 | `permiso` | 81 | 98.7 % | 75 | 91.6 % |
 | `protocolo` | 25 | 89.8 % | 60 | 95.5 % |
 | `reporte` | 142 | 98.7 % | 200 | 90.2 % |
@@ -45,15 +45,15 @@ Clasificadas por el nombre de la clase de prueba: `Validador` → validación de
 |---|---|---|
 | Comunicación HTTP | 500 | 487 |
 | Interfaz Swing | 0 | 511 |
-| Repositorios | 106 | 0 |
-| Servicios y modelo | 828 | 446 |
+| Repositorios | 110 | 0 |
+| Servicios y modelo | 854 | 446 |
 | Validación de formato | 32 | 243 |
 
 ## Clases por debajo del umbral
 
 | Módulo | Clase | Líneas cubiertas |
 |---|---|---|
-| servidor | `paciente.Servidor` | 0 de 159 (0.0 %) |
+| servidor | `paciente.Servidor` | 0 de 162 (0.0 %) |
 | servidor | `solicitud.TemporizadorNecesidadesCitas` | 0 de 18 (0.0 %) |
 | servidor | `tipoprueba.SinPruebasPendientes` | 0 de 2 (0.0 %) |
 | servidor | `solicitud.DatosReglaPrioridad` | 10 de 16 (62.5 %) |
@@ -88,7 +88,7 @@ Clasificadas por el nombre de la clase de prueba: `Validador` → validación de
 | cliente | `cita.PantallaIncidenciasCita` | 66 de 89 (74.2 %) |
 | cliente | `agenda.PantallaHuecosAgenda` | 129 de 173 (74.6 %) |
 
-Las clases `App…` y `Servidor` son los puntos de arranque (`main`): las pruebas automáticas no los ejecutan. El resto son pantallas y clases sin pruebas suficientes, entre ellas el temporizador de CU50, y conviene cubrirlas antes de la evaluación de calidad.
+Las clases `App…` y `Servidor` son los puntos de arranque (`main`): las pruebas automáticas no los ejecutan. El resto son pantallas o clases sin pruebas suficientes, y conviene cubrirlas antes de la evaluación de calidad.
 
 ## Dónde ver los informes
 - **En la construcción local:** tras `mvn clean verify`, las pruebas están en `servidor/target/surefire-reports` y `cliente/target/surefire-reports`, y la cobertura en `servidor/target/site/jacoco/index.html` y `cliente/target/site/jacoco/index.html`.
