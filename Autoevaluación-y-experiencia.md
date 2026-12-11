@@ -74,35 +74,28 @@ Cada integrante escribe su apartado: qué ha hecho, qué ha ido bien, qué ha id
 
 | Área | Trabajo |
 | --- | --- |
-| Casos de uso (servidor y cliente) | CU14, gestionar agendas de realización ([cliente #149](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/149), [servidor #150](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/150)); CU27, gestionar listas de espera ([servidor #151](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/151), [cliente #152](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/152)); CU19, marcar una prueba como realizada ([servidor #177](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/177), [cliente #178](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/178)); y CU20, registrar incidencias en una prueba ([servidor #179](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/179), [cliente #180](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/180)). |
-| Casos de uso (servidor y cliente) | CU41, auditar los accesos a datos clínicos ([servidor #284](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/284), [cliente #285](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/285)); y CU42, configurar otros sistemas hospitalarios ([servidor #289](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/289), [cliente #290](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/290)). |
-| Casos de uso (solo servidor) | CU50, generar las necesidades de citas periódicas ([#322](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/322)). |
-| Pruebas | He trabajado en las pruebas de los casos de uso de cliente y servidor. En CU14 amplié las pruebas de la pantalla de agendas de realización ([#226](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/226)). En CU50 se añadió una prueba de regresión para comprobar el comportamiento de las necesidades periódicas anuladas. |
-| Decisiones y documentación | He participado en la documentación de las decisiones relacionadas con los casos asignados. Para CU50 se actualizó D-070 con las issues y el comportamiento acordado. |
-| Gestión de configuración | He creado ramas y pull requests separadas para cliente y servidor, y he trabajado con issues, actualizaciones desde `develop`, versiones de los módulos y resolución de conflictos. |
-| Uso de IA | He utilizado GitHub Copilot como apoyo para preparar código y pruebas. He revisado los cambios y participado en la ejecución de pruebas y en la gestión de las pull requests; el uso de IA se ha declarado en las PR correspondientes. |
+| Casos de uso (servidor y cliente) | CU14, CU19, CU20, CU27, CU41 y CU42 |
+| Casos de uso (solo servidor) | CU50 |
+| Pruebas | Pruebas de los casos asignados y ampliación de las pruebas de CU14 ([#226](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/226)) |
+| Decisiones y documentación | Actualización de D-070 para CU50 y documentación de las PR |
 
 ### Qué ha ido bien
 
-* Separar el trabajo de servidor y cliente en pull requests distintas ha facilitado revisar e integrar cada parte.
-* Seguir la estructura de pruebas del proyecto y utilizar Maven me ha ayudado a comprobar el comportamiento de los casos de uso y a detectar errores antes de integrarlos.
-* La revisión de otras personas del equipo ha permitido encontrar aspectos que necesitaban corregirse, como el comportamiento de las necesidades periódicas anuladas en CU50.
-* He mejorado mi manejo de Git y GitHub, especialmente al crear ramas, abrir pull requests, actualizarme desde `develop` y resolver conflictos.
+* Separar cada caso de uso en servidor y cliente, con su propia PR, facilitó el trabajo y la revisión.
+* Las pruebas y la revisión de otras personas ayudaron a detectar errores antes de integrar los cambios.
+* He mejorado mi manejo de Git, GitHub y Maven.
 
 ### Qué ha ido mal
 
-* Al principio tuve dudas sobre cómo separar las issues, ramas y pull requests de cliente y servidor. En CU14 se cerró una primera pull request antes de completar la separación en las PR de cliente y servidor.
-* La integración con `develop` provocó conflictos en archivos compartidos, como `Servidor.java`, `DECISIONS.md` y los `pom.xml`. También tuve que revisar las versiones de los módulos antes de completar algunas PR.
-* En CU14 fue necesario ampliar las pruebas de la pantalla después de la implementación inicial.
-* En CU50 la revisión detectó un caso límite relacionado con las necesidades periódicas anuladas. También hubo que corregir detalles de la descripción de la PR y completar la información de decisión, versión y uso de IA.
+* Al principio tuve dudas al separar las ramas y PR de cliente y servidor.
+* La actualización desde `develop` provocó conflictos en archivos compartidos.
+* En CU50 la revisión detectó un caso límite que hubo que corregir y probar.
 
 ### Qué cambiaría
 
-* Antes de empezar cada caso de uso, dejaría confirmados el alcance, las issues de cliente y servidor y sus criterios de aceptación.
-* Actualizaría la rama desde `develop` con más frecuencia y revisaría los conflictos y las versiones antes de abrir la PR.
-* Prepararía las pruebas junto con la implementación, incluyendo desde el principio los casos límite y las reglas de negocio.
-* Antes de solicitar revisión, comprobaría la plantilla completa de la PR, el texto y sus acentos, los enlaces a las issues, la decisión correspondiente y la declaración del uso de IA.
-* Actualizaría la wiki y la documentación al terminar cada caso de uso para no dejar esas tareas para más adelante.
+* Aclarar los criterios y las pruebas antes de empezar cada caso de uso.
+* Actualizar las ramas desde `develop` con más frecuencia.
+* Mantener la wiki y la documentación al día al terminar cada caso de uso.
 
 ## Aitana Macías
 
