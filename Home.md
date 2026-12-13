@@ -45,7 +45,8 @@ Somos seis personas sin especialidades fijas: todos participamos en todas las fa
 - **Swing:** interfaz gráfica del cliente de escritorio.
 - **HTTP y JSON (con Gson):** comunicación entre cliente y servidor.
 - **Git y GitHub:** control de versiones, ramas, issues, pull requests, wiki y tablero de proyecto.
-- **Visual Paradigm:** diagramas UML (casos de uso, análisis y diseño).
+- **Mermaid:** diagramas UML de la wiki (un diagrama de casos de uso por caso de uso, clases de análisis y secuencia de diseño).
+- **Visual Paradigm:** los dos diagramas generales de casos de uso (cliente y servidor).
 - **Visual Studio Code y Eclipse:** entornos de desarrollo.
 - **Herramientas de IA:** Claude Code, ChatGPT y GitHub Copilot, como apoyo bajo la responsabilidad del equipo.
 
