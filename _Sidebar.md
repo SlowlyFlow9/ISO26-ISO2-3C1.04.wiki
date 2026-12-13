@@ -19,7 +19,7 @@
 - [🔗 Trazabilidad y calidad](Trazabilidad-y-calidad)
 - [🧪 Testing](Testing)
 - [📊 Informes de pruebas](Informes-de-pruebas)
-- [🏅 Evaluación de calidad](Evaluacion-de-calidad)
+- [🏅 Evaluación de calidad](Evaluacion-de-calidad%28ISO-IEC-25040%29)
 
 **🚀 Entrega**
 - [📘 Manual y despliegue](Manual-y-despliegue)
