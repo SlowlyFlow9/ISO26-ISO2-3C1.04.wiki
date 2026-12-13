@@ -157,7 +157,7 @@ Leyenda de la columna "Calidad": **AF** = Adecuación funcional, **SEG** = Segur
 | 4    | Llevar a cabo la evaluación        | Ejecutar las pruebas y registrar los resultados                                                       |
 | 5    | Finalizar la evaluación            | Redactar el informe con resultados y acciones correctivas                                             |
 
-**Tiempos finales
+## Tiempos finales
 A continuación adjuntamos el excel con los tiempos finales de lo que realmente hemos tardado en cada caso de uso:
 
 [Tiempos Casos de Uso.xlsx](https://github.com/user-attachments/files/36280292/Tiempos.Casos.de.Uso.xlsx)
