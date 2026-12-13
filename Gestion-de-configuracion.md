@@ -61,11 +61,11 @@ Usamos versionado semántico (`x.y.z`).
 
 ### Versiones actuales
 
-| Elemento | En `develop` (entrega final) | En `main` (última release, v0.14.0) |
+| Elemento | En `develop` (entrega final) | En `main` (última release, v1.0.0) |
 |---|---|---|
-| Proyecto (`pom.xml` raíz) | 1.0.0-SNAPSHOT | 0.14.0 |
-| `servidor` | 0.23.0-SNAPSHOT | 0.22.0 |
-| `cliente` | 0.22.0-SNAPSHOT | 0.21.0 |
+| Proyecto (`pom.xml` raíz) | 1.0.0-SNAPSHOT | 1.0.0 |
+| `servidor` | 0.23.0-SNAPSHOT | 0.23.0 |
+| `cliente` | 0.22.0-SNAPSHOT | 0.22.0 |
 
 ### Releases
 
@@ -76,11 +76,14 @@ Una **release** es una versión cerrada que pasa por `main`: etiqueta `vx.y.z` s
 | [v0.3.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.3.0) | Línea base de la arquitectura | 18/11/2026 | 0.3.0 | 0.3.0 |
 | [v0.13.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.13.0) | It13 | 11/12/2026 | 0.21.0 | 0.20.0 |
 | [v0.14.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.14.0) | It14 | 11/12/2026 | 0.22.0 | 0.21.0 |
-| v1.0.0 | ItN | Prevista, 15/12/2026 | | |
+| [v1.0.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v1.0.0) | ItN | 13/12/2026 | 0.23.0 | 0.22.0 |
 
 **Cómo salió la v0.13.0.** Se hizo por `main` siguiendo el procedimiento de abajo (PR [#335](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/335), etiqueta sobre el commit `075ac11` de `main`, PR de vuelta [#336](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/336) y PR de versiones [#337](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/337)). Incluye CU45 a CU48. CU50, de la It14, ya estaba fusionado en `develop`: se dejó fuera creando `release/0.13.0` desde el commit anterior a su fusión (`e401abd`) y copiando con `git cherry-pick -m 1` las fusiones de CU46 y CU47, sin revertir nada en `develop`. CU50 entra en la v0.14.0.
 
 **Cómo salió la v0.14.0.** Incluye CU49 y CU50. La PR [#339](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/339) se abrió por error contra `develop` y se fusionó ahí; la release llegó a `main` con una PR nueva desde la misma rama, [#340](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/340), y la etiqueta se puso sobre su commit de fusión (`c2f37c6`). Como `develop` ya tenía el contenido, no hizo falta PR de vuelta. Después la PR [#341](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/341) dejó `develop` en 1.0.0-SNAPSHOT (proyecto), 0.23.0-SNAPSHOT (`servidor`) y 0.22.0-SNAPSHOT (`cliente`). La `v1.0.0` es la entrega del 15/12/2026.
+
+**Cómo salió la v1.0.0.** Incluye la PR [#342](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/342). La release entró en `main` con la PR [#343](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/343) y la etiqueta está sobre su commit de fusión (`efd1381`). Al ser la entrega final no se ha hecho PR de vuelta ni se han subido las versiones de `develop`, que conserva los `-SNAPSHOT`.
+
 ### Marcas de iteración (no son releases)
 
 Las etiquetas siguientes se pusieron **sobre `develop`**, no pasaron por `main` y por tanto **no son releases**: solo marcan el commit en el que se cerró cada iteración. Se conservan, y no se ponen más etiquetas en `develop`. En GitHub figuran en la pestaña *Releases* porque se publicaron así antes de este cambio.

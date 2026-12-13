@@ -19,7 +19,7 @@ Estado a 11/12/2026. Hay iteraciones que se han trabajado a la vez (por ejemplo,
 | It13 | CU45, CU46, CU47, CU48 | — | 11/12 | 11/12 | servidor 0.21.0, cliente 0.20.0 | [v0.13.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.13.0) |
 | It14 | CU49, CU50 | — | 12/12 | 11/12 | servidor 0.22.0, cliente 0.21.0 | [v0.14.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v0.14.0) |
 | ItQ | Evaluación de calidad (ISO/IEC 25040) | — | 14/12 | — | — | — |
-| ItN | Integración, despliegue y manual | — | 15/12 | — | — | v1.0.0 (prevista) |
+| ItN | Integración, despliegue y manual | — | 15/12 | 13/12 | servidor 0.23.0, cliente 0.22.0 | [v1.0.0](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/releases/tag/v1.0.0) |
 
 **Etiquetas `v0.1.0` a `v0.12.0`:** salvo la `v0.3.0`, que pasó por `main`, están sobre `develop` y son **marcas de iteración, no releases**. Las de la It1 a la It8 se pusieron a posteriori el 30/11/2026. Desde la It13 cada iteración se cierra con una release por `main` ([Gestión de configuración](Gestion-de-configuracion)).
 
