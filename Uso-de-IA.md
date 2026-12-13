@@ -14,14 +14,14 @@ Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`. Actu
 
 ## Estado de las declaraciones
 
-De las 178 PR registradas en la tabla, **156** tienen alguna información sobre el uso de IA y **22** están pendientes de declarar.
+De las 178 PR registradas en la tabla, **170** tienen alguna información sobre el uso de IA y **8** están pendientes de declarar.
 
 | Estado | PR |
 |---|---|
 | Consta en los commits o en la PR | 11 |
 | Declarada en la PR | 61 |
-| Declarada por la persona autora | 84 |
-| Pendiente de declarar | 22 |
+| Declarada por la persona autora | 98 |
+| Pendiente de declarar | 8 |
 
 | Persona | PR | Con información | Pendientes |
 |---|---|---|---|
@@ -29,7 +29,7 @@ De las 178 PR registradas en la tabla, **156** tienen alguna información sobre 
 | CarlosLM11 | 30 | 30 | 0 |
 | JuanMoraga9 | 29 | 29 | 0 |
 | NataliaLopez27 | 25 | 18 | 7 |
-| SlowlyFlow9 | 49 | 35 | 14 |
+| SlowlyFlow9 | 49 | 49 | 0 |
 | aitanamacias11 | 21 | 20 | 1 |
 
 ## Qué significa cada estado
@@ -57,14 +57,14 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#4](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/4) | CarlosLM11 | Rename Decisions.md to DECISIONS.md | Declarada por la persona autora | No se utilizó IA |
 | [#6](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/6) | CarlosLM11 | Delete DECISIONS.md | Declarada por la persona autora | No se utilizó IA |
 | [#7](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/7) | CarlosLM11 | Create DECISIONS.md | Declarada por la persona autora | No se utilizó IA |
-| [#8](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/8) | SlowlyFlow9 | Add issue template for use case documentation | Pendiente de declarar |  |
+| [#8](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/8) | SlowlyFlow9 | Add issue template for use case documentation | Declarada por la persona autora | No se usó IA. |
 | [#10](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/10) | CarlosLM11 | Añadir requisitos para las funcionalidades de citas de pacientes. | Declarada por la persona autora | Claude ayudó a formular los requisitos para consultar, confirmar, cancelar y cambiar citas de pacientes; revisé la propuesta e incorporé los requisitos al proyecto. |
 | [#11](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/11) | NataliaLopez27 | Decisiones 15/10/2026 | Pendiente de declarar |  |
 | [#15](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/15) | CarlosLM11 | build(maven): estructura multimódulo (#12) | Declarada por la persona autora | No se utilizó IA |
-| [#16](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/16) | SlowlyFlow9 | Nuevo formato del DECISIONS.md, (es una prueba) | Pendiente de declarar |  |
-| [#17](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/17) | SlowlyFlow9 | Actualizar decisiones del proyecto y unificar requisitos | Pendiente de declarar |  |
+| [#16](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/16) | SlowlyFlow9 | Nuevo formato del DECISIONS.md, (es una prueba) | Declarada por la persona autora | No se usó IA. |
+| [#17](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/17) | SlowlyFlow9 | Actualizar decisiones del proyecto y unificar requisitos | Declarada por la persona autora | No se usó IA. |
 | [#18](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/18) | NataliaLopez27 | Update decisions on requirements and use cases | Pendiente de declarar |  |
-| [#21](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/21) | SlowlyFlow9 | Add decisions D-005 to D-007 regarding patient entity | Pendiente de declarar |  |
+| [#21](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/21) | SlowlyFlow9 | Add decisions D-005 to D-007 regarding patient entity | Declarada por la persona autora | No se usó IA. |
 | [#22](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/22) | NataliaLopez27 | Update decision entries and add new decisions | Pendiente de declarar |  |
 | [#27](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/27) | Adriaan967 | docs: add CU34 protocol decisions (#25) | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones D-011 y D-012 de CU34; la persona autora las incorporó a DECISIONS.md. |
 | [#30](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/30) | NataliaLopez27 | Decisiones CU33 | Pendiente de declarar |  |
@@ -74,8 +74,8 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#34](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/34) | SlowlyFlow9 | DECISIONS.md: renumerar D-004 duplicado como D-019 | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
 | [#35](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/35) | SlowlyFlow9 | DECISIONS.md: citar el Acta 22 en D-005 a D-019 | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
 | [#46](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/46) | SlowlyFlow9 | CU22 Cliente: alta de pacientes | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
-| [#47](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/47) | SlowlyFlow9 | CU22 Servidor: alta de pacientes | Pendiente de declarar |  |
-| [#48](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/48) | SlowlyFlow9 | Decisiones D-020 a D-024: alta de pacientes (CU22) | Pendiente de declarar |  |
+| [#47](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/47) | SlowlyFlow9 | CU22 Servidor: alta de pacientes | Declarada por la persona autora | Claude Code se usó para el código; la persona autora lo revisó. |
+| [#48](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/48) | SlowlyFlow9 | Decisiones D-020 a D-024: alta de pacientes (CU22) | Declarada por la persona autora | Claude Code escribió en `DECISIONS.md`; la persona autora lo revisó. |
 | [#49](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/49) | CarlosLM11 | feature/CU23-Servidor | Declarada por la persona autora | Claude ayudó a implementar el servidor de CU23 para buscar, consultar y modificar pacientes, y sus pruebas; revisé los cambios y ejecuté las pruebas con Maven. |
 | [#50](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/50) | CarlosLM11 | feature/CU23-Cliente | Declarada por la persona autora | Claude ayudó a implementar el cliente de CU23 para buscar, consultar y modificar pacientes, y sus pruebas; revisé los cambios y ejecuté las pruebas con Maven. |
 | [#51](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/51) | CarlosLM11 | Documentar la decisión sobre las características de calidad ISO 25010 | Declarada por la persona autora | Claude ayudó a redactar la decisión D-025 sobre las características de calidad ISO 25010; revisé el texto y lo incorporé a DECISIONS.md. |
@@ -100,15 +100,15 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#80](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/80) | aitanamacias11 | Revise initial state decision for diagnostic test requests | Declarada por la persona autora | ChatGPT ayudó a revisar la redacción de la decisión sobre el estado inicial de las solicitudes y la autora actualizó la documentación. |
 | [#81](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/81) | aitanamacias11 | CU11-Cliente: Prescribir pruebas diagnósticas | Declarada por la persona autora | ChatGPT ayudó a desarrollar el cliente de prescripción de pruebas, la interfaz Swing y las pruebas y la autora integró el código y comprobó su funcionamiento. |
 | [#83](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/83) | JuanMoraga9 | CU21 Cliente: pantalla consultar estadísticas | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU21 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
-| [#84](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/84) | SlowlyFlow9 | Quitar el código de CU15 a CU21 (fuera de alcance) | Pendiente de declarar |  |
+| [#84](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/84) | SlowlyFlow9 | Quitar el código de CU15 a CU21 (fuera de alcance) | Declarada por la persona autora | Claude Code se usó para el cambio de código; la persona autora lo revisó. |
 | [#87](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/87) | JuanMoraga9 | CU24 Cliente: dar de baja a pacientes | Declarada por la persona autora | GitHub Copilot preparó el código del cliente de CU24 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la integración en Git. |
 | [#88](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/88) | JuanMoraga9 | CU24 Servidor: dar de baja a pacientes | Declarada por la persona autora | GitHub Copilot preparó el código del servidor de CU24 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la integración en Git. |
 | [#89](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/89) | Adriaan967 | CU34 Pruebas: mejorar tests de gestión de protocolos | Declarada por la persona autora | ChatGPT propuso los casos de prueba de CU34 y ayudó a escribir los tests JUnit; la persona autora aplicó los cambios y comprobó los resultados con Maven. |
-| [#90](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/90) | SlowlyFlow9 | DECISIONS.md: actualizar D-025 y registrar D-027 a D-029 | Pendiente de declarar |  |
-| [#91](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/91) | SlowlyFlow9 | Reestructurar los tests del alta de paciente | Pendiente de declarar |  |
-| [#93](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/93) | SlowlyFlow9 | Registrar D-030: modelado de las pruebas de seguimiento | Pendiente de declarar |  |
-| [#97](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/97) | SlowlyFlow9 | CU12 Cliente: prescribir pruebas de seguimiento | Pendiente de declarar |  |
-| [#98](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/98) | SlowlyFlow9 | CU12 Servidor: prescribir pruebas de seguimiento | Pendiente de declarar |  |
+| [#90](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/90) | SlowlyFlow9 | DECISIONS.md: actualizar D-025 y registrar D-027 a D-029 | Declarada por la persona autora | Claude Code escribió en `DECISIONS.md`; la persona autora lo revisó. |
+| [#91](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/91) | SlowlyFlow9 | Reestructurar los tests del alta de paciente | Declarada por la persona autora | Claude Code reestructuró los tests; la persona autora lo revisó. |
+| [#93](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/93) | SlowlyFlow9 | Registrar D-030: modelado de las pruebas de seguimiento | Declarada por la persona autora | No se usó IA. |
+| [#97](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/97) | SlowlyFlow9 | CU12 Cliente: prescribir pruebas de seguimiento | Declarada por la persona autora | Claude Code escribió código y pruebas; la persona autora lo revisó. |
+| [#98](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/98) | SlowlyFlow9 | CU12 Servidor: prescribir pruebas de seguimiento | Declarada por la persona autora | Claude Code escribió código y pruebas; la persona autora lo revisó. |
 | [#101](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/101) | SlowlyFlow9 | Añadir informes de pruebas y cobertura (surefire, JaCoCo, site) | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
 | [#105](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/105) | Adriaan967 | CU26 Servidor: gestionar la agenda médica diaria | Declarada por la persona autora | ChatGPT ayudó a generar el código del servidor de CU26, el repositorio, el servicio y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
 | [#106](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/106) | Adriaan967 | CU26 Cliente: gestionar la agenda médica diaria | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU26, la pantalla de agendas, el servicio simulado y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
@@ -117,7 +117,7 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#111](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/111) | NataliaLopez27 | CU13 Servidor: gestionar solicitudes | Declarada por la persona autora | Claude Code (Claude Opus 5.5) generó el código del servidor de CU13 y sus pruebas; la autora lo revisó, lo probó con Maven e hizo los commits. |
 | [#112](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/112) | NataliaLopez27 | Feature/cu13 cliente | Declarada por la persona autora | Claude Code (Claude Opus 5.5) generó el código del cliente de CU13 y sus pruebas; la autora lo revisó, lo probó con Maven e hizo los commits. |
 | [#113](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/113) | SlowlyFlow9 | Release 0.3.0: línea base de la arquitectura | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5, Copilot. Falta que la persona autora detalle qué hizo. |
-| [#114](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/114) | SlowlyFlow9 | Volver la release 0.3.0 a develop y pasar a 0.4.0-SNAPSHOT | Pendiente de declarar |  |
+| [#114](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/114) | SlowlyFlow9 | Volver la release 0.3.0 a develop y pasar a 0.4.0-SNAPSHOT | Declarada por la persona autora | No se usó IA. |
 | [#115](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/115) | aitanamacias11 | CU11 – Pruebas: Mejorar tests del repositorio y servicio | Declarada por la persona autora | ChatGPT ayudó a ampliar los casos de prueba JUnit del repositorio y del servicio de solicitudes y la autora ejecutó las pruebas y verificó los resultados. |
 | [#119](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/119) | aitanamacias11 | CU29 – Servidor: Gestión de huecos de agenda | Declarada por la persona autora | ChatGPT ayudó a desarrollar el servidor de gestión de huecos, sus validaciones y pruebas y la autora incorporó el código y comprobó su funcionamiento. |
 | [#120](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/120) | aitanamacias11 | CU29 – Cliente: Gestión de huecos de agenda | Declarada por la persona autora | ChatGPT ayudó a desarrollar la pantalla Swing de gestión de huecos, la comunicación HTTP y las pruebas y la autora incorporó los cambios y realizó las comprobaciones. |
@@ -125,7 +125,7 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#125](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/125) | Adriaan967 | CU01 Cliente: consultar citas | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU01, la pantalla de consulta de citas y sus pruebas; la persona autora incorporó el código y comprobó los resultados de Maven y JaCoCo. |
 | [#129](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/129) | SlowlyFlow9 | CU25 Servidor: gestionar las citas de un paciente | Declarada por la persona autora | Claude Code escribió el servidor de CU25 y sus pruebas; la persona autora lo revisó y lo subió. |
 | [#130](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/130) | SlowlyFlow9 | CU25 Cliente: gestionar las citas de un paciente | Declarada por la persona autora | Claude Code escribió el cliente de CU25 y sus pruebas; la persona autora lo revisó y lo subió. |
-| [#140](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/140) | SlowlyFlow9 | Ignorar target/ y quitar sus ficheros del repositorio | Pendiente de declarar |  |
+| [#140](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/140) | SlowlyFlow9 | Ignorar target/ y quitar sus ficheros del repositorio | Declarada por la persona autora | Claude Code editó el `.gitignore`; la persona autora lo revisó. |
 | [#141](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/141) | aitanamacias11 | CU02 – Servidor: Confirmar citas | Declarada por la persona autora | ChatGPT ayudó a desarrollar la confirmación de citas en el servidor, sus validaciones y pruebas y la autora incorporó el código y comprobó los resultados. |
 | [#149](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/149) | JuanMoraga9 | CU14 cliente: gestionar agendas de realización | Declarada por la persona autora | GitHub Copilot preparó la implementación del cliente de CU14 y sus pruebas; la persona autora revisó los cambios, ejecutó Maven y gestionó la PR. |
 | [#150](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/150) | JuanMoraga9 | CU14 servidor: gestionar agendas de realización | Declarada por la persona autora | GitHub Copilot preparó la implementación del servidor de CU14 y sus pruebas; la persona autora revisó los cambios, resolvió manualmente los conflictos con develop (Servidor.java y DECISIONS.md) y ejecutó Maven. |
