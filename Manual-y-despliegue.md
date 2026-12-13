@@ -1,6 +1,5 @@
 # Manual de instalación, despliegue y uso
 
-> **Borrador (13/12/2026), pendiente de revisar por el equipo.** Iteración **ItN** de la [Planificación](Planificacion). Corresponde a la release `v1.0.0`.
 
 El sistema tiene dos programas:
 - el **servidor**, que guarda los datos en memoria y atiende las peticiones HTTP/JSON;
