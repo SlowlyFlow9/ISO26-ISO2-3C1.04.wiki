@@ -78,7 +78,7 @@ java -cp "cliente/target/classes;$GSON" <clase> <argumentos>
 
 **Identidad y roles.** La identidad del usuario se manda al servidor en las cabeceras `X-Usuario` y `X-Rol` (D-023). No hay inicio de sesión: cada ventana usa el rol de su actor. Por ejemplo, abrir la ventana de un médico es entrar como `MEDICO`.
 
-**Argumentos.** Hay tres formas, según la ventana. La columna «Argumentos» de las tablas dice cuál usa cada una:
+**Argumentos.** Hay dos formas, según la ventana. La columna «Argumentos» de las tablas dice cuál usa cada una:
 - **A:** `[url] [usuario]`.
   - `url` es la dirección del servidor, por defecto `http://localhost:8080`.
   - `usuario` es el nombre del usuario, por defecto el usuario del sistema operativo.
@@ -86,7 +86,6 @@ java -cp "cliente/target/classes;$GSON" <clase> <argumentos>
 - **B:** `[ROL] [url]`.
   - El rol va primero (`MEDICO`, `PACIENTE`…), y con un rol que no es el del actor, la ventana avisa de que no tiene permiso.
   - **Sin `url`, la ventana usa datos simulados**, sin servidor.
-- **S:** solo datos simulados. La ventana no se conecta al servidor.
 
 ### Paciente
 
@@ -106,7 +105,7 @@ java -cp "cliente/target/classes;$GSON" <clase> <argumentos>
 |---|---|---|
 | CU11 y CU12 Prescribir pruebas | `solicitud.PantallaPrescribirPrueba` | B (con `url` por defecto) |
 | CU13 Gestionar solicitudes | `solicitud.PantallaGestionSolicitudes` | B |
-| CU14 Agendas de realización | `agenda.AppAgendasRealizacion` | `[url] [idMédico]` |
+| CU14, CU19 y CU20 Agendas de realización, marcar la prueba como realizada e incidencias de la prueba | `agenda.AppAgendasRealizacion` | `[url] [idMédico]` |
 | CU15 Crear informes | `informe.PantallaCrearInforme` | B |
 | CU16 Consultar informes | `informe.PantallaConsultarInformes` | B |
 | CU17 Consultar imágenes | `imagen.AppConsultarImagenes` | A, más `[idMédico]` |
@@ -119,7 +118,8 @@ java -cp "cliente/target/classes;$GSON" <clase> <argumentos>
 |---|---|---|
 | CU22 Alta de pacientes | `paciente.PantallaAltaPaciente` | B (con `url` por defecto) |
 | CU23 y CU24 Modificar y dar de baja | `paciente.PantallaModificarPaciente` | B (con `url` por defecto) |
-| CU25 Citas de un paciente | `cita.AppGestionCitas` | S |
+| CU25 Citas de un paciente | `cita.AppGestionCitas` | `[url]` |
+| CU26 Agenda médica diaria | `agenda.AppAgendasMedicas` | `[url]` |
 | CU27 Lista de espera | `solicitud.AppListaEspera` | `[url]` |
 | CU28 Prioridades | `solicitud.PantallaGestionPrioridades` | B |
 | CU29 Huecos de agenda | `agenda.AppHuecosAgenda` | `[url]` |
@@ -131,8 +131,9 @@ java -cp "cliente/target/classes;$GSON" <clase> <argumentos>
 
 | Casos de uso | Clase | Argumentos |
 |---|---|---|
-| CU33 Tipos de pruebas | `tipoprueba.AppTiposPrueba` | S |
-| CU34 Protocolos de pruebas | `protocolo.PantallaProtocolosPrueba` | S |
+| CU33 Tipos de pruebas | `tipoprueba.AppTiposPrueba` | `[url]` |
+| CU34 Protocolos de pruebas | `protocolo.PantallaProtocolosPrueba` | `[url]` |
+| CU35 Horarios del servicio | `agenda.AppHorarioServicio` | `[url]` |
 | CU36 Políticas de citación | `cita.AppPoliticasCita` | `[url]` |
 | CU37 Reglas de prioridad | `solicitud.AppReglasPrioridad` | `[url]` |
 | CU38 Roles | `rol.AppRoles` | `[url]` |
@@ -142,6 +143,8 @@ java -cp "cliente/target/classes;$GSON" <clase> <argumentos>
 | CU42 Sistemas hospitalarios | `integracion.AppSistemasHospitalarios` | `[url]` |
 | CU43 Estadísticas globales | `reporte.AppEstadisticasGlobales` | `[url]` |
 | CU44 Reportes de uso | `reporte.AppReportesUso` | `[url]` |
+
+**Datos para CU25.** `--demo` no crea solicitudes pendientes de citación ni huecos libres. Antes de dar una cita hay que prescribir una prueba (CU11) y crear un hueco (CU29).
 
 **Sin ventana.** Los casos de uso **CU45 a CU50** no tienen ventana:
 - **CU45 a CU48** son intercambios con sistemas externos (SSO, HCE, admisión y RIS) y se usan por sus rutas HTTP del servidor.
@@ -162,7 +165,6 @@ java -cp "cliente/target/classes;$GSON" informe.PantallaCrearInforme MEDICO http
 - **Limitaciones de esta versión:**
   - los datos se pierden al parar el servidor (memoria, D-024);
   - la identidad se manda en cabeceras sin contraseña (D-023);
-  - las ventanas marcadas con **S** no se conectan al servidor.
 
 ## 6. Problemas frecuentes
 

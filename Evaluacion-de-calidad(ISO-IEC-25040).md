@@ -1,7 +1,7 @@
 # Evaluación de calidad del producto (ISO/IEC 25040)
 
 
-**Producto evaluado:** `develop` en el commit `17ad438` (PR #341, versiones `1.0.0-SNAPSHOT`), con los 50 casos de uso implementados.
+**Producto evaluado:** `develop` en el commit `61a8fd1` (PR #342, versiones `1.0.0-SNAPSHOT`), con los 50 casos de uso implementados.
 **Fecha de la medición:** 13/12/2026, con `mvn clean verify` (Java 21, JUnit 5, Surefire y JaCoCo).
 **Relación con otras páginas:** [Trazabilidad y calidad](Trazabilidad-y-calidad) recoge la medida **de cada requisito** y [Informes de pruebas](Informes-de-pruebas) los informes de cada módulo. Esta página aplica los cinco pasos de ISO/IEC 25040 y da el resultado **del producto completo**.
 
@@ -40,15 +40,15 @@
 
 | Módulo | Pruebas | Fallos | Errores | Clases de prueba | Cobertura de líneas | Cobertura de ramas |
 |---|---|---|---|---|---|---|
-| servidor | 1.496 | 0 | 0 | 110 | **92,36 %** (5.800 / 6.280) | 86,58 % |
-| cliente | 1.687 | 0 | 0 | 158 | **88,69 %** (9.988 / 11.262) | 79,68 % |
-| **Total** | **3.183** | **0** | **0** | 268 | **90,00 %** (15.788 / 17.542) | — |
+| servidor | 1.503 | 0 | 0 | 115 | **92,45 %** (6.051 / 6.545) | 86,11 % |
+| cliente | 1.692 | 0 | 0 | 162 | **88,77 %** (10.186 / 11.474) | 79,81 % |
+| **Total** | **3.195** | **0** | **0** | 277 | **90,11 %** (16.237 / 18.019) | — |
 
 ### Adecuación funcional
 
 - **Completitud: cumple.** Los 50 requisitos tienen código y pruebas: 44 con servidor y cliente, y 6 solo con servidor porque su actor es un sistema externo o el temporizador (CU45 a CU50).
-- **Corrección: cumple.** 3.183 pruebas, 0 fallos y 0 errores.
-- **Observación:** las pantallas de CU25 (`AppGestionCitas`), CU33 (`AppTiposPrueba`) y CU34 (`PantallaProtocolosPrueba`) solo arrancan con datos simulados. Sus servicios HTTP existen y están probados, pero estas pantallas no se conectan al servidor.
+- **Corrección: cumple.** 3.195 pruebas, 0 fallos y 0 errores.
+- **Arranque de las pantallas: cumple tras la PR #342.** La revisión detectó que CU26 y CU35 no se podían abrir y que CU25, CU33 y CU34 solo funcionaban con datos simulados. La PR [#342](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/342) añade sus lanzadores, rutas HTTP y clientes (D-077).
 
 ### Seguridad
 
@@ -58,17 +58,14 @@
 
 ### Fiabilidad
 
-- **Madurez, por módulo: cumple.** Servidor 92,36 % y cliente 88,69 %, por encima del 75 %.
-- **Madurez, por caso de uso: cumple en 48 de 50.** No llegan al 75 %:
+- **Madurez, por módulo: cumple.** Servidor 92,45 % y cliente 88,77 %, por encima del 75 %.
+- **Madurez, por caso de uso: cumple en 49 de 50.** No llega al 75 %:
   - **CU41, cliente (71,21 %):** el lanzador `AppAuditoriaAccesos` y `AuditoriaAccesosServiceSimulado` no tienen pruebas.
-  - **CU50 (73,00 %):** `TemporizadorNecesidadesCitas` no tiene pruebas.
-- **Clases por debajo del 75 %:**
-  - **Servidor (5):** `Servidor` y `TemporizadorNecesidadesCitas` (0 %), `SinPruebasPendientes` (0 %), `DatosReglaPrioridad` (62 %) y `ProtocoloPrueba` (73 %).
-  - **Cliente (29):** 24 son los lanzadores `App…`, que las pruebas no ejecutan; el resto son `AuditoriaAccesosServiceSimulado` (0 %), `IntervaloHorario` (67 %), `HorarioServicioServiceHttp` (71 %), `PoliticaCitaServiceHttp` (73 %) y `PantallaIncidenciasCita` (74 %).
+- **Clases por debajo del 75 %** (detalle en [Informes de pruebas](Informes-de-pruebas)):
+  - **Servidor (4):** `Servidor` y `SinPruebasPendientes` (0 %), `DatosReglaPrioridad` (62 %) y `ProtocoloPrueba` (73 %).
+  - **Cliente (31):** 25 son los lanzadores `App…`, que las pruebas no ejecutan; el resto son `AuditoriaAccesosServiceSimulado` (0 %), `IntervaloHorario` (67 %), `HorarioServicioServiceHttp` (71 %), `PoliticaCitaServiceHttp` (73 %), `PantallaIncidenciasCita` (74 %) y `PantallaHuecosAgenda` (74,6 %).
 - **Tolerancia a fallos: cumple.** Los clientes HTTP de HCE, RIS y admisión tienen tiempos de espera (3 s para conectar y 5 s por petición). Si el sistema externo falla o no responde, el servidor devuelve **502** con un mensaje y sigue funcionando. Hay pruebas de estos casos en el paquete `integracion`.
-- **Disponibilidad de los temporizadores: no cumple en CU50.**
-  - El temporizador de CU49 captura las excepciones de cada ejecución y sigue funcionando.
-  - El de CU50 (`TemporizadorNecesidadesCitas`) no las captura. Con `ScheduledExecutorService`, si una ejecución lanza una excepción, **las siguientes no se ejecutan** y el servidor deja de generar necesidades de citas sin avisar.
+- **Disponibilidad de los temporizadores: cumple.** Los de CU49 y CU50 capturan el fallo de una ejecución y siguen con las siguientes; el de CU50 se corrigió en la PR #342 y tiene pruebas.
 
 ## Paso 5. Finalizar la evaluación
 
@@ -76,9 +73,9 @@
 
 | Característica | Resultado | Comentario |
 |---|---|---|
-| Adecuación funcional | **Cumple** | 50 de 50 requisitos y 0 fallos en 3.183 pruebas |
+| Adecuación funcional | **Cumple** | 50 de 50 requisitos y 0 fallos en 3.195 pruebas |
 | Seguridad | **Cumple** | 403 probado en todos los casos de uso con rol; auditoría y SSO implementados |
-| Fiabilidad | **Cumple con observaciones** | Cobertura del 92 % y el 89 %; dos casos de uso por debajo del 75 % y un riesgo de parada en el temporizador de CU50 |
+| Fiabilidad | **Cumple con observaciones** | Cobertura del 92 % y el 89 %; un caso de uso (CU41, cliente) por debajo del 75 % |
 
 **Conclusión:** el producto cumple el plan de calidad para la entrega. Las acciones siguientes corrigen las observaciones de fiabilidad.
 
@@ -86,9 +83,9 @@
 
 | # | Acción | Característica | Responsable | Estado |
 |---|---|---|---|---|
-| 1 | Capturar las excepciones en `TemporizadorNecesidadesCitas`, como en `TemporizadorRecordatorios`, y añadir sus pruebas | Fiabilidad | *(CU50)* | Pendiente |
+| 1 | Capturar las excepciones en `TemporizadorNecesidadesCitas`, como en `TemporizadorRecordatorios`, y añadir sus pruebas | Fiabilidad | *(CU50)* | Hecha (PR #342) |
 | 2 | Añadir pruebas a `AuditoriaAccesosServiceSimulado` para que el cliente de CU41 supere el 75 % | Fiabilidad | *(CU41)* | Pendiente |
-| 3 | Conectar al servidor las pantallas de CU25, CU33 y CU34, o documentar que solo funcionan con datos simulados | Adecuación funcional | *(equipo)* | Pendiente |
+| 3 | Conectar al servidor las pantallas de CU25, CU33 y CU34, o documentar que solo funcionan con datos simulados | Adecuación funcional | *(equipo)* | Hecha (PR #342) |
 | 4 | Revisar las clases del servidor por debajo del 75 % (`DatosReglaPrioridad`, `ProtocoloPrueba`) | Fiabilidad | *(equipo)* | Pendiente |
 
 *(Responsables y fechas pendientes de acordar en el acta final.)*

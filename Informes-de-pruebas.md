@@ -2,15 +2,15 @@
 
 Resultados de las pruebas automáticas y de la cobertura del proyecto. Cada dato sale del informe de **Surefire** (pruebas) y de **JaCoCo** (cobertura de líneas) que genera `mvn clean verify`.
 
-Generada el 11/12/2026 sobre el código de la release v0.14.0 (commit `c2f37c6` de `main`). Se ha construido en la rama `chore/versiones-1.0.0-snapshot`, que solo se diferencia en las versiones de los `pom.xml`.
+Generada el 13/12/2026 sobre el commit `61a8fd1` de `develop` (PR #342). Se ha construido en la rama `fix/pantallas-cliente`, que tiene el mismo contenido.
 
 ## Resumen
 
 | Módulo | Clases de prueba | Pruebas | Fallos | Errores | Omitidas | Tiempo (s) | Cobertura de líneas | Umbral del 75 % |
 |---|---|---|---|---|---|---|---|---|
-| servidor | 110 | 1496 | 0 | 0 | 0 | 2 | 5786 de 6280 (92.1 %) | Cumple |
-| cliente | 158 | 1687 | 0 | 0 | 0 | 36 | 9988 de 11262 (88.7 %) | Cumple |
-| **Proyecto** | 268 | **3183** | **0** | **0** | **0** | | **15774 de 17542 (89.9 %)** | |
+| servidor | 115 | 1503 | 0 | 0 | 0 | 2 | 6051 de 6545 (92.5 %) | Cumple |
+| cliente | 162 | 1692 | 0 | 0 | 0 | 37 | 10186 de 11474 (88.8 %) | Cumple |
+| **Proyecto** | 277 | **3195** | **0** | **0** | **0** | | **16237 de 18019 (90.1 %)** | |
 
 El umbral de cobertura (líneas ≥ 75 %) lo exige la construcción de Maven: si un módulo no lo cumple, `mvn verify` falla.
 
@@ -18,22 +18,22 @@ El umbral de cobertura (líneas ≥ 75 %) lo exige la construcción de Maven: si
 
 | Paquete | Pruebas servidor | Cobertura servidor | Pruebas cliente | Cobertura cliente |
 |---|---|---|---|---|
-| `agenda` | 81 | 89.9 % | 111 | 85.2 % |
+| `agenda` | 82 | 90.5 % | 112 | 84.0 % |
 | `auditoria` | 99 | 95.5 % | 111 | 84.3 % |
-| `cita` | 228 | 92.0 % | 256 | 84.2 % |
+| `cita` | 229 | 92.2 % | 258 | 85.7 % |
 | `encuesta` | 61 | 98.7 % | 27 | 87.2 % |
 | `imagen` | 109 | 98.3 % | 98 | 85.5 % |
 | `incidencia` | 29 | 94.5 % | 21 | 75.3 % |
 | `informe` | 114 | 97.1 % | 169 | 94.0 % |
 | `integracion` | 112 | 94.7 % | 30 | 92.9 % |
 | `notificacion` | 42 | 97.0 % | 14 | 80.0 % |
-| `paciente` | 106 | 56.2 % | 124 | 96.6 % |
+| `paciente` | 106 | 57.7 % | 124 | 95.1 % |
 | `permiso` | 81 | 98.7 % | 75 | 91.6 % |
-| `protocolo` | 25 | 89.8 % | 60 | 95.5 % |
+| `protocolo` | 26 | 92.4 % | 61 | 94.8 % |
 | `reporte` | 142 | 98.7 % | 200 | 90.2 % |
 | `rol` | 38 | 98.4 % | 53 | 92.6 % |
-| `solicitud` | 215 | 93.6 % | 283 | 89.9 % |
-| `tipoprueba` | 14 | 94.6 % | 55 | 97.5 % |
+| `solicitud` | 218 | 95.1 % | 283 | 89.9 % |
+| `tipoprueba` | 15 | 95.6 % | 56 | 97.7 % |
 
 El paquete de una prueba es el mismo que el del código que prueba.
 
@@ -43,27 +43,28 @@ Clasificadas por el nombre de la clase de prueba: `Validador` → validación de
 
 | Tipo | Servidor | Cliente |
 |---|---|---|
-| Comunicación HTTP | 500 | 487 |
+| Comunicación HTTP | 504 | 492 |
 | Interfaz Swing | 0 | 511 |
 | Repositorios | 110 | 0 |
-| Servicios y modelo | 854 | 446 |
+| Servicios y modelo | 857 | 446 |
 | Validación de formato | 32 | 243 |
 
 ## Clases por debajo del umbral
 
 | Módulo | Clase | Líneas cubiertas |
 |---|---|---|
-| servidor | `paciente.Servidor` | 0 de 162 (0.0 %) |
-| servidor | `solicitud.TemporizadorNecesidadesCitas` | 0 de 18 (0.0 %) |
+| servidor | `paciente.Servidor` | 0 de 172 (0.0 %) |
 | servidor | `tipoprueba.SinPruebasPendientes` | 0 de 2 (0.0 %) |
 | servidor | `solicitud.DatosReglaPrioridad` | 10 de 16 (62.5 %) |
 | servidor | `protocolo.ProtocoloPrueba` | 30 de 41 (73.2 %) |
+| cliente | `agenda.AppAgendasMedicas` | 0 de 12 (0.0 %) |
 | cliente | `agenda.AppAgendasRealizacion` | 0 de 27 (0.0 %) |
+| cliente | `agenda.AppHorarioServicio` | 0 de 12 (0.0 %) |
 | cliente | `agenda.AppHuecosAgenda` | 0 de 15 (0.0 %) |
 | cliente | `auditoria.AppAuditoriaAccesos` | 0 de 17 (0.0 %) |
 | cliente | `auditoria.AuditoriaAccesosServiceSimulado` | 0 de 13 (0.0 %) |
 | cliente | `cita.AppCitasPaciente` | 0 de 17 (0.0 %) |
-| cliente | `cita.AppGestionCitas` | 0 de 36 (0.0 %) |
+| cliente | `cita.AppGestionCitas` | 0 de 11 (0.0 %) |
 | cliente | `cita.AppHistorialPruebas` | 0 de 17 (0.0 %) |
 | cliente | `cita.AppPoliticasCita` | 0 de 15 (0.0 %) |
 | cliente | `encuesta.AppEncuestaSatisfaccion` | 0 de 17 (0.0 %) |

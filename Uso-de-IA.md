@@ -2,7 +2,7 @@
 
 Qué herramientas de IA se usan en el proyecto y qué se sabe de su uso en **cada pull request fusionada**.
 
-Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`. Actualizada el 13/12/2026 con las PR fusionadas hasta la #341.
+Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`. Actualizada el 13/12/2026 con las PR fusionadas hasta la #342.
 
 ## Reglas
 
@@ -14,12 +14,12 @@ Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`. Actu
 
 ## Estado de las declaraciones
 
-De las 176 PR registradas en la tabla, **154** tienen alguna información sobre el uso de IA y **22** están pendientes de declarar.
+De las 177 PR registradas en la tabla, **155** tienen alguna información sobre el uso de IA y **22** están pendientes de declarar.
 
 | Estado | PR |
 |---|---|
 | Consta en los commits o en la PR | 11 |
-| Declarada en la PR | 59 |
+| Declarada en la PR | 60 |
 | Declarada por la persona autora | 84 |
 | Pendiente de declarar | 22 |
 
@@ -29,7 +29,7 @@ De las 176 PR registradas en la tabla, **154** tienen alguna información sobre 
 | CarlosLM11 | 30 | 30 | 0 |
 | JuanMoraga9 | 29 | 29 | 0 |
 | NataliaLopez27 | 25 | 18 | 7 |
-| SlowlyFlow9 | 47 | 33 | 14 |
+| SlowlyFlow9 | 48 | 34 | 14 |
 | aitanamacias11 | 21 | 20 | 1 |
 
 ## Qué significa cada estado
@@ -227,3 +227,4 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#339](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/339) | SlowlyFlow9 | Release 0.14.0 (iteración 14) | Declarada en la PR | Claude Sonnet 5.5 quitó -SNAPSHOT de los pom.xml y ejecutó mvn clean verify; la persona autora creó la rama y revisó el cambio. |
 | [#340](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/340) | SlowlyFlow9 | Release 0.14.0 (iteración 14) | Declarada en la PR | Claude Sonnet 5.5 quitó -SNAPSHOT de los pom.xml y ejecutó mvn clean verify; la persona autora creó la rama y revisó el cambio. |
 | [#341](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/341) | SlowlyFlow9 | Versiones 1.0.0-SNAPSHOT en develop (entrega final) | Declarada en la PR | Claude Sonnet 5.5 cambió las versiones de los pom.xml y ejecutó mvn clean verify; la persona autora creó la rama y revisó el diff. |
+| [#342](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/342) | SlowlyFlow9 | Arrancar y conectar al servidor las pantallas de CU25, CU26, CU33, CU34 y CU35 | Declarada en la PR | Claude Code (Claude Sonnet 5.5) escribió el código, las pruebas y la D-077 y ejecutó las comprobaciones; la persona autora creó la rama, revisó los cambios y probó las ventanas |
