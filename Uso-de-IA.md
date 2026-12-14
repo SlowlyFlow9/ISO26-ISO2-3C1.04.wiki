@@ -19,9 +19,9 @@ De las 178 PR registradas en la tabla, **170** tienen alguna información sobre 
 | Estado | PR |
 |---|---|
 | Consta en los commits o en la PR | 11 |
-| Declarada en la PR | 61 |
+| Declarada en la PR | 62 |
 | Declarada por la persona autora | 98 |
-| Pendiente de declarar | 8 |
+| Pendiente de declarar | 7 |
 
 | Persona | PR | Con información | Pendientes |
 |---|---|---|---|
@@ -30,7 +30,7 @@ De las 178 PR registradas en la tabla, **170** tienen alguna información sobre 
 | JuanMoraga9 | 29 | 29 | 0 |
 | NataliaLopez27 | 25 | 18 | 7 |
 | SlowlyFlow9 | 49 | 49 | 0 |
-| aitanamacias11 | 21 | 20 | 1 |
+| aitanamacias11 | 21 | 21 | 0 |
 
 ## Qué significa cada estado
 
@@ -204,7 +204,7 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#301](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/301) | NataliaLopez27 | Feature/cu39 cliente | Declarada en la PR | Claude Code (Claude Opus 5.5) generó el código del cliente de CU39 y sus pruebas; la autora los revisó, los probó y ejecutó Maven. |
 | [#302](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/302) | NataliaLopez27 | Feature/cu39 servidor | Declarada en la PR | Claude Code (Claude Opus 5.5) generó el código del servidor de CU39 y sus pruebas; la autora los revisó y ejecutó Maven. |
 | [#303](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/303) | aitanamacias11 | CU32 Servidor: Generar informes de cancelaciones de citas | Declarada en la PR | ChatGPT (GPT-6.2) propuso el código y las pruebas del servidor de CU32; la autora incorporó las clases finales, revisó el diseño y ejecutó Maven. |
-| [#304](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/304) | aitanamacias11 | Documento de decisión D-067 para la generación de informes de cancelaciones de citas (CU32) | Pendiente de declarar |  |
+| [#304](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/304) | aitanamacias11 | Documento de decisión D-067 para la generación de informes de cancelaciones de citas (CU32) | Declarada en la PR | ChatGPT (GPT-6.2) ayudó a redactar y estructurar la decisión D-067 del CU32; la autora revisó y adaptó su contenido antes de incorporarlo a DECISIONS.md. |
 | [#305](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/305) | aitanamacias11 | CU32 Cliente: Generar informes de cancelaciones de citas | Declarada en la PR | ChatGPT (GPT-6.2) ayudó con el código, los tests y la cobertura del cliente de CU32; la autora incorporó el código y comprobó la compilación y las pruebas. |
 | [#306](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/306) | aitanamacias11 | CU43 Servidor: Generar estadísticas globales del sistema | Declarada en la PR | ChatGPT (GPT-6.2) apoyó el diseño, el código y las pruebas del servidor de CU43; la autora comprobó la compilación, las pruebas y la cobertura con JaCoCo. |
 | [#307](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/307) | aitanamacias11 | CU43 Cliente: Generar estadísticas globales del sistema | Declarada en la PR | ChatGPT (GPT-6.2) ayudó con el código y las pruebas del cliente de CU43; la autora adaptó las clases y verificó la compilación y la cobertura. |
