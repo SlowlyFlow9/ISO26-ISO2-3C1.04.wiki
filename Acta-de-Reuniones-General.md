@@ -20,6 +20,7 @@
 | [10](#acta-10) | 30/11/2026 | Revisión de la valoración de la profesora y correcciones | Carlos · Secretario | 20 min |
 | [11](#acta-11) | 03/12/2026 | Reparto de casos de uso y resolución de decisiones | Carlos · Secretario | 45 min |
 | [12](#acta-12) | 10/12/2026 | Reparto de los últimos casos de uso y ratificación de decisiones | Carlos · Secretario | 20 min |
+| [13](#acta-13) | ‹14/12/2026› | Ratificación de decisiones y cierre del proyecto | Carlos · Secretario | ‹15 min› |
 
 > [!NOTE]
 > Desde el Acta 10, cada reparto de casos de uso indica el número de su issue (por ejemplo, «Fernando · CU03 · #161») y cada acta fija la fecha de la próxima reunión. En las actas anteriores, el número de issue se ha añadido a posteriori y la fecha de la próxima reunión es la de la reunión que de hecho se celebró a continuación.
@@ -433,7 +434,7 @@ Se ratifican las decisiones **D-049 a D-051**, de la iteración 9. Las D-020 a D
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca | ➡️ Próxima |
 |:--:|:--:|:--:|:--:|:--:|
-| 10/12/2026 | 11:15 | 20 min | Carlos López Martín (Secretario) | 17/12/2026 |
+| 10/12/2026 | 11:15 | 20 min | Carlos López Martín (Secretario) | 14/12/2026 |
 
 **👥 Asistentes:** Fernando · Aitana · Carlos · Adrián · Natalia · Juan
 
@@ -476,6 +477,54 @@ Se ratifican las decisiones **D-057 a D-063**. Las D-020 a D-051 ya se ratificar
 | D-061 | Consulta de estadísticas de solicitudes del médico | 12 |
 | D-062 | Generación de informes de ocupación de agendas | 12 |
 | D-063 | Generación de informes de tiempos de espera | 12 |
+
+</details>
+
+[⬆️ Volver al resumen](#resumen)
+
+---
+<a id="acta-13"></a>
+## 🟪 Acta 13: Ratificación de decisiones y cierre del proyecto
+
+| 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca |
+|:--:|:--:|:--:|:--:|:--:|
+| 14/12/2026 | 17:25 | 15 min | Carlos López Martín (Secretario) |
+
+**👥 Asistentes:** Fernando · Carlos 
+
+**📝 Resumen:** Hemos ratificado las decisiones que seguían pendientes en `DECISIONS.md` y hemos revisado la entrega: la release v1.0.0, la autoevaluación y la parte de testing.
+
+**✅ Tareas**
+
+- [ ] Enviar el correo al profesor.
+- [ ] Entregar el trabajo teórico 2.
+- [ ] Preparar la exposición.
+
+<details>
+<summary><b>⚖️ Decisiones ratificadas</b> (ver todas en <a href="https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/blob/develop/DECISIONS.md">DECISIONS.md</a>)</summary>
+
+<br>
+
+Se ratifican las decisiones **D-053 a D-056, D-064 a D-066, D-068 a D-072 y D-074 a D-077**. Las D-057 a D-063 ya se ratificaron en el [Acta 12](#acta-12), y las D-020 a D-051 en las actas [10](#acta-10) y [11](#acta-11).
+
+| ID | Decisión | Acta |
+|:--:|----------|:----:|
+| D-053 | Modelo y almacenamiento de roles (CU38) | 13 |
+| D-054 | Comunicación y permisos de gestión de roles (CU38) | 13 |
+| D-055 | Modelo y generación de reportes de uso (CU44) | 13 |
+| D-056 | Comunicación y permisos de reportes de uso (CU44) | 13 |
+| D-064 | Auditoría de accesos a datos clínicos (CU41) | 13 |
+| D-065 | Catálogo de configuración de sistemas hospitalarios (CU42) | 13 |
+| D-066 | Gestión de permisos de los roles (CU39) | 13 |
+| D-068 | Intercambio de estudios e imágenes con el sistema RIS (CU48) | 13 |
+| D-069 | Validación de la identidad operativa con el sistema SSO (CU45) | 13 |
+| D-070 | Generación automática de necesidades de citas periódicas (CU50) | 13 |
+| D-071 | Versiones -SNAPSHOT en develop y releases por main | 13 |
+| D-072 | Auditoría de las actividades de los usuarios (CU40) | 13 |
+| D-074 | Intercambio de informes clínicos con la HCE (CU46) | 13 |
+| D-075 | Generación de recordatorios automáticos (CU49) | 13 |
+| D-076 | Alcance de los diagramas de análisis y diseño | 13 |
+| D-077 | Rutas HTTP y clientes de CU25, CU26, CU33 y CU34, y arranque de CU35 | 13 |
 
 </details>
 
