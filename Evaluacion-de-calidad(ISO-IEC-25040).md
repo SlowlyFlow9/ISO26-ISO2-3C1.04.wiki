@@ -32,7 +32,6 @@
 - **Medición por requisito:** se cruzan las PR de cada caso de uso con los informes de Surefire y JaCoCo para obtener sus pruebas y la cobertura de sus clases ([Trazabilidad y calidad](Trazabilidad-y-calidad)).
 - **Revisión:** se buscan en las pruebas del servidor las comprobaciones de 403, y se revisa el código de las integraciones y de los temporizadores.
 - **Prueba manual:** se arranca el servidor con datos de demostración (`--demo`) y se consulta una ruta con y sin rol.
-- **Reparto:** *(pendiente de completar por el equipo: quién revisa cada característica.)*
 
 ## Paso 4. Llevar a cabo la evaluación
 
@@ -88,4 +87,3 @@
 | 3 | Conectar al servidor las pantallas de CU25, CU33 y CU34, o documentar que solo funcionan con datos simulados | Adecuación funcional | *(equipo)* | Hecha (PR #342) |
 | 4 | Revisar las clases del servidor por debajo del 75 % (`DatosReglaPrioridad`, `ProtocoloPrueba`) | Fiabilidad | *(equipo)* | Pendiente |
 
-*(Responsables y fechas pendientes de acordar en el acta final.)*
