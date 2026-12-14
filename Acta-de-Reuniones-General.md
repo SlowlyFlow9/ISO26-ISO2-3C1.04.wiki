@@ -20,7 +20,7 @@
 | [10](#acta-10) | 30/11/2026 | Revisión de la valoración de la profesora y correcciones | Carlos · Secretario | 20 min |
 | [11](#acta-11) | 03/12/2026 | Reparto de casos de uso y resolución de decisiones | Carlos · Secretario | 45 min |
 | [12](#acta-12) | 10/12/2026 | Reparto de los últimos casos de uso y ratificación de decisiones | Carlos · Secretario | 20 min |
-| [13](#acta-13) | ‹14/12/2026› | Ratificación de decisiones y cierre del proyecto | Carlos · Secretario | ‹15 min› |
+| [13](#acta-13) | 14/12/2026 | Ratificación de decisiones y cierre del proyecto | Carlos · Secretario | 15 min |
 
 > [!NOTE]
 > Desde el Acta 10, cada reparto de casos de uso indica el número de su issue (por ejemplo, «Fernando · CU03 · #161») y cada acta fija la fecha de la próxima reunión. En las actas anteriores, el número de issue se ha añadido a posteriori y la fecha de la próxima reunión es la de la reunión que de hecho se celebró a continuación.
@@ -487,7 +487,7 @@ Se ratifican las decisiones **D-057 a D-063**. Las D-020 a D-051 ya se ratificar
 ## 🟪 Acta 13: Ratificación de decisiones y cierre del proyecto
 
 | 📅 Fecha | 🕦 Hora | ⏱️ Duración | 👤 Convoca |
-|:--:|:--:|:--:|:--:|:--:|
+|:--:|:--:|:--:|:--:|
 | 14/12/2026 | 17:25 | 15 min | Carlos López Martín (Secretario) |
 
 **👥 Asistentes:** Fernando · Carlos 
