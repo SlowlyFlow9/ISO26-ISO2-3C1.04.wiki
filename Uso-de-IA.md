@@ -28,7 +28,7 @@ De las 178 PR registradas en la tabla, **171** tienen alguna información sobre 
 | Adriaan967 | 24 | 24 | 0 |
 | CarlosLM11 | 30 | 30 | 0 |
 | JuanMoraga9 | 29 | 29 | 0 |
-| NataliaLopez27 | 25 | 18 | 7 |
+| NataliaLopez27 | 25 | 25 | 0 |
 | SlowlyFlow9 | 49 | 49 | 0 |
 | aitanamacias11 | 21 | 21 | 0 |
 
@@ -59,17 +59,17 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#7](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/7) | CarlosLM11 | Create DECISIONS.md | Declarada por la persona autora | No se utilizó IA |
 | [#8](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/8) | SlowlyFlow9 | Add issue template for use case documentation | Declarada por la persona autora | No se usó IA. |
 | [#10](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/10) | CarlosLM11 | Añadir requisitos para las funcionalidades de citas de pacientes. | Declarada por la persona autora | Claude ayudó a formular los requisitos para consultar, confirmar, cancelar y cambiar citas de pacientes; revisé la propuesta e incorporé los requisitos al proyecto. |
-| [#11](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/11) | NataliaLopez27 | Decisiones 15/10/2026 | Pendiente de declarar |  |
+| [#11](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/11) | NataliaLopez27 | Decisiones 15/10/2026 | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones del 15/10/2026; la autora las revisó y las añadió a DECISIONS.md. |
 | [#15](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/15) | CarlosLM11 | build(maven): estructura multimódulo (#12) | Declarada por la persona autora | No se utilizó IA |
 | [#16](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/16) | SlowlyFlow9 | Nuevo formato del DECISIONS.md, (es una prueba) | Declarada por la persona autora | No se usó IA. |
 | [#17](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/17) | SlowlyFlow9 | Actualizar decisiones del proyecto y unificar requisitos | Declarada por la persona autora | No se usó IA. |
-| [#18](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/18) | NataliaLopez27 | Update decisions on requirements and use cases | Pendiente de declarar |  |
+| [#18](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/18) | NataliaLopez27 | Update decisions on requirements and use cases | Declarada por la persona autora | ChatGPT ayudó a redactar la decisión D-004; la autora la revisó y la añadió. | |
 | [#21](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/21) | SlowlyFlow9 | Add decisions D-005 to D-007 regarding patient entity | Declarada por la persona autora | No se usó IA. |
-| [#22](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/22) | NataliaLopez27 | Update decision entries and add new decisions | Pendiente de declarar |  |
+| [#22](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/22) || NataliaLopez27 | Update decision entries and add new decisions | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones D-008 y D-009; la autora las revisó y las añadió. | |
 | [#27](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/27) | Adriaan967 | docs: add CU34 protocol decisions (#25) | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones D-011 y D-012 de CU34; la persona autora las incorporó a DECISIONS.md. |
-| [#30](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/30) | NataliaLopez27 | Decisiones CU33 | Pendiente de declarar |  |
-| [#31](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/31) | NataliaLopez27 | Decisiones CU33 | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
-| [#32](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/32) | NataliaLopez27 | He creado la clase TipoPrueba  | Pendiente de declarar |  |
+| [#30](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/30) | | NataliaLopez27 | Decisiones CU33 | Declarada por la persona autora | ChatGPT ayudó a redactar las decisiones D-013, D-014 y D-015 de CU33; la autora las revisó y las añadió. ||
+| [#31](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/31) | | NataliaLopez27 | Decisiones CU33 | Declarada por la persona autora | Claude Sonnet 5.5 ayudó a redactar las decisiones de CU33 (D-016 a D-018); la autora las revisó y Fernando resolvió el conflicto con develop. |
+| [#32](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/32) | NataliaLopez27 | He creado la clase TipoPrueba | Declarada por la persona autora | ChatGPT ayudó a escribir la clase TipoPrueba con sus atributos, getters y setters; la autora la revisó y la compiló. | |
 | [#33](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/33) | SlowlyFlow9 | Reconciliar DECISIONS.md con las issues (D-010, D-016 a D-018) | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
 | [#34](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/34) | SlowlyFlow9 | DECISIONS.md: renumerar D-004 duplicado como D-019 | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
 | [#35](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/35) | SlowlyFlow9 | DECISIONS.md: citar el Acta 22 en D-005 a D-019 | Consta en los commits o en la PR | Herramienta: Claude Sonnet 5.5. Falta que la persona autora detalle qué hizo. |
@@ -81,8 +81,8 @@ Cada persona completa las filas de sus PR: edita la tabla de abajo y escribe en 
 | [#51](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/51) | CarlosLM11 | Documentar la decisión sobre las características de calidad ISO 25010 | Declarada por la persona autora | Claude ayudó a redactar la decisión D-025 sobre las características de calidad ISO 25010; revisé el texto y lo incorporé a DECISIONS.md. |
 | [#52](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/52) | Adriaan967 | CU34 Servidor: gestionar protocolos de pruebas | Declarada por la persona autora | ChatGPT ayudó a generar el código del servidor de CU34 y sus pruebas unitarias; la persona autora incorporó el código y ejecutó las pruebas con Maven. |
 | [#53](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/53) | Adriaan967 | CU34 Cliente: gestionar protocolos de pruebas | Declarada por la persona autora | ChatGPT ayudó a generar el código del cliente de CU34, la interfaz Swing y sus pruebas; la persona autora incorporó el código y ejecutó Maven. |
-| [#54](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/54) | NataliaLopez27 | CU33 cliente: pantalla de gestión de tipos de prueba (#28) | Pendiente de declarar |  |
-| [#55](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/55) | NataliaLopez27 | CU33 del servidor terminada y compilada | Pendiente de declarar |  |
+| [#54](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/54) | NataliaLopez27 | CU33 cliente: pantalla de gestión de tipos de prueba (#28) | Declarada por la persona autora | Claude Code generó la pantalla Swing de gestión de tipos de prueba de CU33; la autora la revisó, la probó y ejecutó Maven. | |
+| [#55](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/55) | NataliaLopez27 | CU33 del servidor terminada y compilada | Declarada por la persona autora | Claude Code generó el servicio y el repositorio de tipos de prueba de CU33 y sus pruebas; la autora los revisó, los probó y ejecutó Maven. |  |
 | [#56](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/56) | JuanMoraga9 | CU15 Servidor: crear informes de paciente | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU15 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
 | [#57](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/57) | JuanMoraga9 | CU15 Cliente: pantalla crear informe | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del cliente Swing de CU15 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
 | [#61](https://github.com/SlowlyFlow9/ISO26-ISO2-3C1.04/pull/61) | JuanMoraga9 | CU16 Servidor: consultar informes | Declarada por la persona autora | GitHub Copilot ayudó a generar el código del servidor de CU16 y sus pruebas; la persona autora revisó, incorporó los cambios y gestionó los commits y la PR. |
