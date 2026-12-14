@@ -17,7 +17,7 @@
 
 **✅ Calidad y pruebas**
 - [🔗 Trazabilidad y calidad](Trazabilidad-y-calidad)
-- [🧪 Testing](Testing)
+- [🧪 Parte Testing](Testing)
 - [📊 Informes de pruebas](Informes-de-pruebas)
 - [🏅 Evaluación de calidad](Evaluacion-de-calidad%28ISO-IEC-25040%29)
 
