@@ -33,7 +33,7 @@
 
 ## 2. Autoevaluación como grupo
 
-**Nota que creemos que vamos a sacar:** _(pendiente de acordar)_
+**Nota que creemos que vamos a sacar:** 8
 
 ### Justificación
 
@@ -89,11 +89,13 @@
 
 #### Nota que creo merecer
 
-_(pendiente)_
+9
 
 #### Qué he aprendido o en qué he mejorado
 
-_(pendiente)_
+- A llevar el flujo completo de GitHub: ramas, PR con revisión, CI y releases con versionado semántico.
+- A coordinar un equipo de seis: repartir casos de uso, integrar el trabajo y dejar las decisiones registradas.
+- A medir la calidad con datos: pruebas con JUnit, cobertura con JaCoCo y trazabilidad desde el requisito hasta la release.
 
 ### Carlos López (secretario)
 
@@ -140,11 +142,13 @@ _(pendiente)_
 
 #### Nota que creo merecer
 
-_(pendiente)_
+8,5
 
 #### Qué he aprendido o en qué he mejorado
 
-_(pendiente)_
+- Integración completa cliente-servidor: Swing, servicios HTTP, repositorios en memoria y control de errores.
+- Calidad mediante pruebas: JUnit, pruebas HTTP, pruebas de interfaz y cobertura con JaCoCo.
+- Trabajo en equipo y Git: Git Flow, ramas por caso de uso, PR, decisiones técnicas, CI y releases.
 
 ### Natalia López
 #### Qué he hecho
@@ -181,11 +185,11 @@ _(pendiente)_
 
 #### Nota que creo merecer
 
-_(pendiente)_
+9
 
 #### Qué he aprendido o en qué he mejorado
 
-_(pendiente)_
+He aprendido a aplicar la teoría dada en clase sobre el PUD y el testing, a utilizar las funcionalidades de GitHub y a trabajar en equipo a la hora de organizarnos y desarrollar el proyecto.
 
 ### Juan Moraga
 
@@ -218,11 +222,13 @@ _(pendiente)_
 
 #### Nota que creo merecer
 
-_(pendiente)_
+7
 
 #### Qué he aprendido o en qué he mejorado
 
-_(pendiente)_
+- Trabajo con Git Flow: actualización de ramas, integración de cambios y trabajo por casos de uso.
+- Arquitectura cliente-servidor: separación de responsabilidades y comunicación mediante HTTP/JSON.
+- Verificación del software: uso de Maven, JUnit y JaCoCo para validar el resultado antes de entregar.
 
 ### Aitana Macías
 
@@ -260,11 +266,21 @@ _(pendiente)_
 
 #### Nota que creo merecer
 
-_(pendiente)_
+8,5
 
 #### Qué he aprendido o en qué he mejorado
 
-_(pendiente)_
+Al comenzar esta asignatura pensaba que el proyecto estaría más centrado en la programación y el desarrollo de los casos de uso. Sin embargo, a medida que hemos avanzado me he dado cuenta de que la ingeniería del software abarca mucho más, y que la planificación, la documentación, las pruebas y la coordinación del equipo son igual de importantes que la propia implementación.
+
+He aprendido y mejorado principalmente en tres aspectos:
+
+- **Gestión de la configuración:** he mejorado considerablemente mi manejo de Git y GitHub, especialmente en la gestión de ramas, pull requests, resolución de conflictos e integración de cambios de otros compañeros.
+- **Pruebas y calidad del software:** he aprendido a diseñar pruebas unitarias y de integración con JUnit, utilizar Maven y analizar los informes de cobertura de JaCoCo. Ahora entiendo mejor la importancia de comprobar que las nuevas funcionalidades no afectan negativamente al resto del sistema.
+- **Trabajo en equipo y organización:** he aprendido a coordinarme con mis compañeros, respetar las decisiones acordadas, documentar los cambios realizados y adaptar mi trabajo a las necesidades del proyecto.
+
+Aunque en algunos momentos me ha resultado complicado compaginar el proyecto con el resto de las asignaturas, considero que he cumplido con las tareas que tenía asignadas y he sabido corregir los errores que han surgido. Como aspecto a mejorar, intentaría organizar mejor mi tiempo y mantener la documentación actualizada desde el principio de cada iteración.
+
+En general, estoy satisfecha con mi aportación al proyecto y con los conocimientos adquiridos, ya que esta experiencia me ha permitido acercarme a una forma de trabajo más profesional.
 
 ### Adrián Gutiérrez
 
@@ -305,11 +321,13 @@ _(pendiente)_
 
 #### Nota que creo merecer
 
-_(pendiente)_
+8
 
 #### Qué he aprendido o en qué he mejorado
 
-_(pendiente)_
+- Organizar mejor un proyecto Maven y trabajar con ramas y pull requests en GitHub.
+- Diseñar casos de prueba utilizando técnicas como each use, pairwise y MC/DC.
+- Implementar pruebas JUnit y comprobar su funcionamiento y cobertura con Surefire y JaCoCo.
 
 
 ## 4. Evaluación de la asignatura
