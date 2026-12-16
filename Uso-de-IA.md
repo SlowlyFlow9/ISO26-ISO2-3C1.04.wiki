@@ -14,14 +14,14 @@ Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`. Actu
 
 ## Estado de las declaraciones
 
-De las 178 PR registradas en la tabla, **171** tienen alguna información sobre el uso de IA y **7** están pendientes de declarar.
+De las 178 PR registradas en la tabla, **178** tienen alguna información sobre el uso de IA.
 
 | Estado | PR |
 |---|---|
 | Consta en los commits o en la PR | 11 |
 | Declarada en la PR | 62 |
 | Declarada por la persona autora | 98 |
-| Pendiente de declarar | 7 |
+| Pendiente de declarar | 0 |
 
 | Persona | PR | Con información | Pendientes |
 |---|---|---|---|
