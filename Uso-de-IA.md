@@ -14,7 +14,7 @@ Generada el 30/11/2026 a partir de las PR fusionadas en `develop` y `main`. Actu
 
 ## Estado de las declaraciones
 
-De las 178 PR registradas en la tabla, **178** tienen alguna información sobre el uso de IA.
+De las 178 PR registradas en la tabla, **178** tienen alguna información sobre el uso de IA y ninguna está pendiente de declarar.
 
 | Estado | PR |
 |---|---|
