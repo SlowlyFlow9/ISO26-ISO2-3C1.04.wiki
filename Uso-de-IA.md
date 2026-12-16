@@ -20,7 +20,7 @@ De las 178 PR registradas en la tabla, **178** tienen alguna información sobre 
 |---|---|
 | Consta en los commits o en la PR | 11 |
 | Declarada en la PR | 62 |
-| Declarada por la persona autora | 98 |
+| Declarada por la persona autora | 105 |
 | Pendiente de declarar | 0 |
 
 | Persona | PR | Con información | Pendientes |
